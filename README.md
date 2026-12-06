@@ -2,6 +2,10 @@
 
 ## EP11 companion (6 December 2026)
 
+### FrictionLab App 2.0 — expanded browser research companion
+
+[Open the current HTML application](https://shaikhamalkawi-ux.github.io/friction-loop-work-phase-audit/) · [App instructions and verification](verification/browser-app-v2/README.md). The current app provides a guided example, exact-rational small CSV analysis, all-offset sampling sensitivity, refinement controls and result exports. The original EP11 public companion and its original manifest remain pinned at [f8b77c1](https://github.com/shaikhamalkawi-ux/friction-loop-work-phase-audit/tree/f8b77c132bff7ab6f76b16a0501d4bf225f06913); the byte-identical legacy app is retained as [legacy-v1.html](docs/legacy-v1.html). No manuscript results or previous evidence were changed.
+
 [EP12R1 displayed-evidence verification and aggregate tables](verification/ep12r1-tables/README.md) — 946 main/supplementary displayed values and components checked against retained ledgers; selected figure-label checks, source attribution, nine aggregate CSVs, and an executable integrity/precision verifier. This is not a full raw-data reproduction deposit.
 
 [Exact-rational verification for Supplement S3](verification/s3-r45/README.md) — the recovered original R45 checker and byte-identical historical output (76 finite synthetic checks); no third-party measurements or full empirical replay are included.

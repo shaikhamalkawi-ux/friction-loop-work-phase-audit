@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "original_sections": 128,
+  "synthetic_masks": 108,
+  "other_sections": 20,
+  "grid_decisions": 83700,
+  "invalid_csv_controls": 5,
+  "boundary_controls": 2,
+  "embedded_checks": 113,
+  "runtime": "v22.16.0"
+}
