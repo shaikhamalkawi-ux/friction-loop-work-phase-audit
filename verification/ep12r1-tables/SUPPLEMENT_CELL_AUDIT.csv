@@ -1,0 +1,800 @@
+table,row,column,component,printed,recomputed,source,status
+tab:calibration,32,2,1,20186.867082,20186.867082,S4 ARTS ledger; frozen protocol constants,PASS
+tab:calibration,32,3,1,20186.866018,20186.86601824454,S4 ARTS ledger; frozen protocol constants,PASS
+tab:calibration,32,4,1,20186.866018,20186.866018244506,S4 ARTS ledger; frozen protocol constants,PASS
+tab:calibration,128,2,1,18870.931733,18870.931733,S4 ARTS ledger; frozen protocol constants,PASS
+tab:calibration,128,3,1,18870.930738,18870.930737837763,S4 ARTS ledger; frozen protocol constants,PASS
+tab:calibration,128,4,1,18870.930738,18870.93073783773,S4 ARTS ledger; frozen protocol constants,PASS
+tab:crossingnew,Frozen,2,1,18870.931733,18870.931733,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Frozen,3,1,225,225.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Frozen,4,1,1188,1188.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Frozen,5,1,883,883.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Interpolated crossing,2,1,18870.930738,18870.930737837763,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Interpolated crossing,3,1,225,225.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Interpolated crossing,4,1,1188,1188.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Interpolated crossing,5,1,883,883.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,First sample above,2,1,21698.896407,21698.8964074865,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,First sample above,3,1,150,150.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,First sample above,4,1,15,15.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,First sample above,5,1,0,0.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Last sample below,2,1,21995.214504,21995.21450357438,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Last sample below,3,1,150,150.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Last sample below,4,1,1,1.0,S4 crossing and ARTS replay ledgers,PASS
+tab:crossingnew,Last sample below,5,1,0,0.0,S4 crossing and ARTS replay ledgers,PASS
+tab:shiftnew,2,2,1,0.260104,0.2601044790629169,S4 mesh ledger,PASS
+tab:shiftnew,2,3,1,0.451108,0.45110804903677587,S4 mesh ledger,PASS
+tab:shiftnew,2,4,1,1.054442,1.0544418498343902,S4 mesh ledger,PASS
+tab:shiftnew,4,2,1,0.357910,0.357910007342734,S4 mesh ledger,PASS
+tab:shiftnew,4,3,1,0.371679,0.3716788256874091,S4 mesh ledger,PASS
+tab:shiftnew,4,4,1,0.263610,0.26361046245863,S4 mesh ledger,PASS
+tab:shiftnew,8,2,1,0.365983,0.36598335485801364,S4 mesh ledger,PASS
+tab:shiftnew,8,3,1,0.366054,0.3660543763860648,S4 mesh ledger,PASS
+tab:shiftnew,8,4,1,0.065903,0.06590261561463001,S4 mesh ledger,PASS
+tab:shiftnew,16,2,1,0.366025,0.3660254026670968,S4 mesh ledger,PASS
+tab:shiftnew,16,3,1,0.366025,0.3660254045542672,S4 mesh ledger,PASS
+tab:shiftnew,16,4,1,0.016476,0.016475653903680002,S4 mesh ledger,PASS
+tab:shiftnew,32,2,1,0.366025,0.3660254037844383,S4 mesh ledger,PASS
+tab:shiftnew,32,3,1,0.366025,0.3660254037844389,S4 mesh ledger,PASS
+tab:shiftnew,32,4,1,0.004119,0.004118913475921431,S4 mesh ledger,PASS
+tab:crosssource,Felt Raw | 32,3,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Raw | 32,4,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Raw | 32,5,1,0,0.0,S5 summary,PASS
+tab:crosssource,Felt Raw | 32,6,1,0,0.0,S5 summary,PASS
+tab:crossbase,Felt Raw | 32,3,1,19.181,19.18130144748438,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 32,4,1,9.531,9.53079471656646,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 32,5,1,3.185,3.1845746199891702,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 32,6,1,2.562,2.5621698222273297,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 32,7,1,1.614,1.61416489020875,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 32,8,1,2.321,2.3208024094321997,S5 conventional ledger median,PASS
+tab:crosssource,Felt Raw | 128,3,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Raw | 128,4,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Raw | 128,5,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Raw | 128,6,1,0,0.0,S5 summary,PASS
+tab:crossbase,Felt Raw | 128,3,1,19.194,19.19424331546736,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 128,4,1,9.575,9.57526307550124,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 128,5,1,0.480,0.47972240567437996,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 128,6,1,0.319,0.31938354212588,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 128,7,1,0.224,0.22353460476054998,S5 conventional ledger median,PASS
+tab:crossbase,Felt Raw | 128,8,1,0.342,0.34244012255581,S5 conventional ledger median,PASS
+tab:crosssource,Felt Processed | 32,3,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Processed | 32,4,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Processed | 32,5,1,0,0.0,S5 summary,PASS
+tab:crosssource,Felt Processed | 32,6,1,0,0.0,S5 summary,PASS
+tab:crossbase,Felt Processed | 32,3,1,19.135,19.13526981444857,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 32,4,1,9.469,9.46896394166427,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 32,5,1,3.100,3.10028449508639,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 32,6,1,2.519,2.51910784667453,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 32,7,1,1.523,1.52307983633754,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 32,8,1,2.265,2.26490641267343,S5 conventional ledger median,PASS
+tab:crosssource,Felt Processed | 128,3,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Processed | 128,4,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Processed | 128,5,1,2025,2025.0,S5 summary,PASS
+tab:crosssource,Felt Processed | 128,6,1,0,0.0,S5 summary,PASS
+tab:crossbase,Felt Processed | 128,3,1,19.159,19.15923105084936,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 128,4,1,9.548,9.54800586780084,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 128,5,1,0.435,0.43534731304710006,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 128,6,1,0.273,0.27291923303744997,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 128,7,1,0.147,0.14734280908143,S5 conventional ledger median,PASS
+tab:crossbase,Felt Processed | 128,8,1,0.260,0.26024915409706,S5 conventional ledger median,PASS
+tab:crossmesh,Felt Raw,2,1,162,162.0,S5 mesh ledger,PASS
+tab:crossmesh,Felt Raw,3,1,27,27.0,S5 mesh ledger,PASS
+tab:crossmesh,Felt Raw,4,1,7.621,7.620652186900705,S5 mesh ledger,PASS
+tab:crossmesh,Felt Raw,5,1,0.00001773,1.7725220727825358e-05,S5 mesh ledger,PASS
+tab:crossmesh,Felt Processed,2,1,162,162.0,S5 mesh ledger,PASS
+tab:crossmesh,Felt Processed,3,1,27,27.0,S5 mesh ledger,PASS
+tab:crossmesh,Felt Processed,4,1,7.675,7.674546393406818,S5 mesh ledger,PASS
+tab:crossmesh,Felt Processed,5,1,0.00000768,7.683462139031593e-06,S5 mesh ledger,PASS
+tab:hanfull,32,2,1,3200,3200.0,S6 certificate ledger,PASS
+tab:hanfull,32,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hanfull,32,4,1,160,160.0,S6 certificate ledger,PASS
+tab:hanfull,32,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hanfull,32,6,1,0,0.0,S6 certificate ledger,PASS
+tab:hanbase,32,2,1,4.060,4.059577018188721,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,32,3,1,3.715,3.7145730111740347,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,32,4,1,2.409,2.4087794265425626,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,32,5,1,2.000,2.0001904534936776,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,32,6,1,1.902,1.90171450730173,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,32,7,1,2.078,2.0779545100481847,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanfull,128,2,1,3200,3200.0,S6 certificate ledger,PASS
+tab:hanfull,128,3,1,1351,1351.0,S6 certificate ledger,PASS
+tab:hanfull,128,4,1,160,160.0,S6 certificate ledger,PASS
+tab:hanfull,128,5,1,32,32.0,S6 certificate ledger,PASS
+tab:hanfull,128,6,1,148,148.0,S6 certificate ledger,PASS
+tab:hanbase,128,2,1,3.038,3.0378108960795323,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,128,3,1,2.654,2.6544431073518573,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,128,4,1,0.570,0.57018813120762,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,128,5,1,0.553,0.55308925131262,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,128,6,1,0.549,0.5493661697192,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hanbase,128,7,1,0.803,0.8026136261610824,S6 window worst-phase -> recording median -> panel median,PASS
+tab:hangroups,S4,2,1,102,102.0,S6 certificate ledger,PASS
+tab:hangroups,S4,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S4,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S4,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S14,7,1,16,16.0,S6 certificate ledger,PASS
+tab:hangroups,S14,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S14,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S14,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S5,2,1,109,109.0,S6 certificate ledger,PASS
+tab:hangroups,S5,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S5,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S5,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S15,7,1,35,35.0,S6 certificate ledger,PASS
+tab:hangroups,S15,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S15,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S15,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S6,2,1,130,130.0,S6 certificate ledger,PASS
+tab:hangroups,S6,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S6,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S6,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S16,7,1,40,40.0,S6 certificate ledger,PASS
+tab:hangroups,S16,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S16,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S16,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S7,2,1,112,112.0,S6 certificate ledger,PASS
+tab:hangroups,S7,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S7,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S7,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S17,7,1,32,32.0,S6 certificate ledger,PASS
+tab:hangroups,S17,8,1,160,160.0,S6 certificate ledger,PASS
+tab:hangroups,S17,9,1,32,32.0,S6 certificate ledger,PASS
+tab:hangroups,S17,10,1,148,148.0,S6 certificate ledger,PASS
+tab:hangroups,S8,2,1,96,96.0,S6 certificate ledger,PASS
+tab:hangroups,S8,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S8,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S8,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S18,7,1,75,75.0,S6 certificate ledger,PASS
+tab:hangroups,S18,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S18,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S18,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S9,2,1,3,3.0,S6 certificate ledger,PASS
+tab:hangroups,S9,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S9,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S9,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S19,7,1,103,103.0,S6 certificate ledger,PASS
+tab:hangroups,S19,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S19,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S19,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S10,2,1,19,19.0,S6 certificate ledger,PASS
+tab:hangroups,S10,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S10,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S10,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S20,7,1,78,78.0,S6 certificate ledger,PASS
+tab:hangroups,S20,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S20,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S20,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S11,2,1,85,85.0,S6 certificate ledger,PASS
+tab:hangroups,S11,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S11,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S11,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S21,7,1,66,66.0,S6 certificate ledger,PASS
+tab:hangroups,S21,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S21,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S21,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S12,2,1,4,4.0,S6 certificate ledger,PASS
+tab:hangroups,S12,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S12,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S12,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S22,7,1,103,103.0,S6 certificate ledger,PASS
+tab:hangroups,S22,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S22,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S22,10,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S13,2,1,50,50.0,S6 certificate ledger,PASS
+tab:hangroups,S13,3,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S13,4,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S13,5,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S23,7,1,93,93.0,S6 certificate ledger,PASS
+tab:hangroups,S23,8,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S23,9,1,0,0.0,S6 certificate ledger,PASS
+tab:hangroups,S23,10,1,0,0.0,S6 certificate ledger,PASS
+tab:primaryfeas,Imperial late | 32,3,1,900,900.0,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 32,4,1,"1,657",1657.0,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 32,5,1,0.1318,0.1317888710180948,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 32,6,1,900,900.0,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 32,7,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 128,3,1,"1,323",1323.0,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 128,4,1,"1,951",1951.0,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 128,5,1,1.6550,1.6550038653571897,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 128,6,1,"1,275",1275.0,S7 source panel summary,PASS
+tab:primaryfeas,Imperial late | 128,7,1,"1,875",1875.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 32,3,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 32,4,1,"1,994",1994.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 32,5,1,0.0918,0.0918439390620657,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 32,6,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 32,7,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 128,3,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 128,4,1,"2,025",2025.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 128,5,1,1.2356,1.2356035688856175,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 128,6,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Raw | 128,7,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 32,3,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 32,4,1,"2,018",2018.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 32,5,1,0.0909,0.0909493703744119,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 32,6,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 32,7,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 128,3,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 128,4,1,"2,025",2025.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 128,5,1,1.2260,1.2260351185932716,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 128,6,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Felt Processed | 128,7,1,"2,025",2025.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 32,3,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 32,4,1,"3,199",3199.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 32,5,1,0.0943,0.0942868012911066,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 32,6,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 32,7,1,0,0.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 128,3,1,148,148.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 128,4,1,"3,200",3200.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 128,5,1,1.0740,1.073987440628036,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 128,6,1,140,140.0,S7 source panel summary,PASS
+tab:primaryfeas,Hannover | 128,7,1,"3,200",3200.0,S7 source panel summary,PASS
+tab:primarydeletion,Imperial late,2,1,375.61,375.6128389965105,S7 original group deletion ledger,PASS
+tab:primarydeletion,Imperial late,3,1,431.78,431.7782538399273,S7 original group deletion ledger,PASS
+tab:primarydeletion,Imperial late,4,1,24.63,24.63058162187857,S7 original group deletion ledger,PASS
+tab:primarydeletion,Imperial late,5,1,25.39,25.391630465238663,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Raw,2,1,3265.08,3265.081417591004,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Raw,3,1,3650.65,3650.6458817354305,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Raw,4,1,198.80,198.79574793627768,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Raw,5,1,222.00,222.00328228761302,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Processed,2,1,522.23,522.2269963533813,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Processed,3,1,568.46,568.4563393271114,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Processed,4,1,31.84,31.84228245043097,S7 original group deletion ledger,PASS
+tab:primarydeletion,Felt Processed,5,1,34.62,34.6159223735132,S7 original group deletion ledger,PASS
+tab:primarydeletion,Hannover,2,1,186.43,186.42582785280044,S7 original group deletion ledger,PASS
+tab:primarydeletion,Hannover,3,1,196.45,196.45271901756612,S7 original group deletion ledger,PASS
+tab:primarydeletion,Hannover,4,1,11.51,11.51136917588566,S7 original group deletion ledger,PASS
+tab:primarydeletion,Hannover,5,1,12.11,12.1112512508461,S7 original group deletion ledger,PASS
+tab:decisionbudget,Felt Processed | 256,3,1,18,18.0,S8 budget ledger,PASS
+tab:decisionbudget,Felt Processed | 256,4,1,18,18.0,S8 budget ledger,PASS
+tab:decisionbudget,Felt Processed | 256,5,1,0,0.0,S8 budget ledger,PASS
+tab:decisionbudget,Felt Processed | 256,6,1,16,16.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,3,1,44,44.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,4,1,42,42.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,5,1,0,0.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,6,1,44,44.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,3,1,50,50.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,4,1,50,50.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,5,1,0,0.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,6,1,50,50.0,S8 budget ledger,PASS
+tab:decisionbudget,Hannover | 256,3,1,4,4.0,S8 budget ledger,PASS
+tab:decisionbudget,Hannover | 256,4,1,4,4.0,S8 budget ledger,PASS
+tab:decisionbudget,Hannover | 256,5,1,0,0.0,S8 budget ledger,PASS
+tab:decisionbudget,Hannover | 256,6,1,7,7.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,3,1,10,10.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,4,1,24,24.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,5,1,0,0.0,S8 budget ledger,PASS
+tab:decisionbudget, | 384,6,1,18,18.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,3,1,29,29.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,4,1,38,38.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,5,1,3,3.0,S8 budget ledger,PASS
+tab:decisionbudget, | 512,6,1,41,41.0,S8 budget ledger,PASS
+tab:decisionfull,ARTS | Felt PP,3,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull,ARTS | Felt PP,4,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull,ARTS | Felt PP,5,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull,ARTS | Felt PP,6,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull,ARTS | Felt PP,7,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull,ARTS | Felt PP,8,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull,ARTS | Felt PP,9,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull,ARTS | Felt PP,10,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,3,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,4,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,5,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,6,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,7,1,44,44.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,8,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,9,1,53,53.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,10,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,3,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,4,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,5,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,6,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,7,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,8,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,9,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,10,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,3,1,83,83.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,4,1,16,16.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,5,1,140,140.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,6,1,18,18.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,7,1,17,17.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,8,1,5,5.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,9,1,134,134.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,10,1,18,18.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,3,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,4,1,50,50.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,5,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,6,1,50,50.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,7,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,8,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,9,1,54,54.0,S8 first-stop summary,PASS
+tab:decisionfull,Group-excluded | Felt PP,10,1,50,50.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,3,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,4,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,5,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,6,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,7,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,8,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,9,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Felt RR,10,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,3,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,4,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,5,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,6,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,7,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,8,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,9,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Raw/Processed,10,1,0,0.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,3,1,29,29.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,4,1,29,29.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,5,1,38,38.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,6,1,38,38.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,7,1,3,3.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,8,1,3,3.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,9,1,41,41.0,S8 first-stop summary,PASS
+tab:decisionfull, | Hannover,10,1,41,41.0,S8 first-stop summary,PASS
+tab:baseline,16,2,1,4.618,4.618277158388858,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,16,3,1,3.709,3.7086422641957486,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,16,4,1,5.304,5.304118211156712,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,16,5,1,4.182,4.1815251754559455,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,16,6,1,3.801,3.8011331947356335,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,16,7,1,5.242,5.242179894116161,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,16,8,1,--,,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,32,2,1,1.047,1.0470726351777544,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,32,3,1,0.421,0.4206706809565708,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,32,4,1,0.657,0.6565735265666126,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,32,5,1,0.422,0.4218863267904609,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,32,6,1,0.429,0.429296974149272,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,32,7,1,1.378,1.3777433069402516,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,32,8,1,0.518,0.5180125239235217,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,64,2,1,0.697,0.6967388948825789,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,64,3,1,0.299,0.2992959256931817,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,64,4,1,0.315,0.3154524180833784,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,64,5,1,0.234,0.2340644790566359,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,64,6,1,0.233,0.2330712035089835,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,64,7,1,1.418,1.4179538385242414,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,64,8,1,--,,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,128,2,1,0.536,0.5364605423018612,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,128,3,1,0.198,0.1980603735394774,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,128,4,1,0.148,0.1478219533866779,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,128,5,1,0.128,0.1282292626182246,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,128,6,1,0.128,0.1279072712064654,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,128,7,1,0.813,0.8125209120005333,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:baseline,128,8,1,0.124,0.12445235717673622,S11 recomputed conventional summaries; S4 midpoint ledger,PASS
+tab:fracall,Imperial,2,1,54,54.0,S12 matched fraction summary,PASS
+tab:fracall,Imperial,3,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Imperial,4,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Imperial,5,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Imperial,6,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Imperial,7,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Imperial,8,1,10,10.0,S12 matched fraction summary,PASS
+tab:fracall,Imperial,9,1,49,49.0,S12 matched fraction summary,PASS
+tab:fracmethods,Imperial,2,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Imperial,3,1,10,10.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Imperial,4,1,49,49.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Imperial,5,1,8,8.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Imperial,6,1,0,0.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Imperial,7,1,4,4.0,S12 80% matched fraction summary,PASS
+tab:fradius,Imperial,2,1,52,52.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,2,2,49,49.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,3,1,54,54.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,3,2,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,4,1,54,54.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,4,2,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,5,1,36,36.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,5,2,36,36.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,6,1,54,54.0,S12 80% geometry by scenario,PASS
+tab:fradius,Imperial,6,2,52,52.0,S12 80% geometry by scenario,PASS
+tab:fracall,Felt Raw,2,1,54,54.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Raw,3,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Raw,4,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Raw,5,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Raw,6,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Raw,7,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Raw,8,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Raw,9,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracmethods,Felt Raw,2,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Raw,3,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Raw,4,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Raw,5,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Raw,6,1,0,0.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Raw,7,1,0,0.0,S12 80% matched fraction summary,PASS
+tab:fradius,Felt Raw,2,1,52,52.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,2,2,52,52.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,3,1,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,3,2,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,4,1,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,4,2,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,5,1,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,5,2,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,6,1,54,54.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Raw,6,2,54,54.0,S12 80% geometry by scenario,PASS
+tab:fracall,Felt Processed,2,1,54,54.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Processed,3,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Processed,4,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Processed,5,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Processed,6,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Processed,7,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Processed,8,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracall,Felt Processed,9,1,52,52.0,S12 matched fraction summary,PASS
+tab:fracmethods,Felt Processed,2,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Processed,3,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Processed,4,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Processed,5,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Processed,6,1,52,52.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Felt Processed,7,1,0,0.0,S12 80% matched fraction summary,PASS
+tab:fradius,Felt Processed,2,1,52,52.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,2,2,52,52.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,3,1,38,38.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,3,2,38,38.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,4,1,54,54.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,4,2,54,54.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,5,1,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,5,2,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,6,1,54,54.0,S12 80% geometry by scenario,PASS
+tab:fradius,Felt Processed,6,2,54,54.0,S12 80% geometry by scenario,PASS
+tab:fracall,Hannover,2,1,400,400.0,S12 matched fraction summary,PASS
+tab:fracall,Hannover,3,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Hannover,4,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Hannover,5,1,0,0.0,S12 matched fraction summary,PASS
+tab:fracall,Hannover,6,1,348,348.0,S12 matched fraction summary,PASS
+tab:fracall,Hannover,7,1,391,391.0,S12 matched fraction summary,PASS
+tab:fracall,Hannover,8,1,391,391.0,S12 matched fraction summary,PASS
+tab:fracall,Hannover,9,1,391,391.0,S12 matched fraction summary,PASS
+tab:fracmethods,Hannover,2,1,391,391.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Hannover,3,1,391,391.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Hannover,4,1,391,391.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Hannover,5,1,359,359.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Hannover,6,1,391,391.0,S12 80% matched fraction summary,PASS
+tab:fracmethods,Hannover,7,1,0,0.0,S12 80% matched fraction summary,PASS
+tab:fradius,Hannover,2,1,391,391.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,2,2,391,391.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,3,1,400,400.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,3,2,0,0.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,4,1,400,400.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,4,2,2,2.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,5,1,20,20.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,5,2,20,20.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,6,1,400,400.0,S12 80% geometry by scenario,PASS
+tab:fradius,Hannover,6,2,400,400.0,S12 80% geometry by scenario,PASS
+tab:transferScale,$\sigma$,2,1,0,0.0,S13 scale summary,PASS
+tab:transferScale,$\sigma$,3,1,0,0.0,S13 scale summary,PASS
+tab:transferScale,$\sigma$,4,1,38,38.0,S13 scale summary,PASS
+tab:transferScale,$\sigma$,5,1,0,0.0,S13 scale summary,PASS
+tab:transferScale,$\sigma$,6,1,492,492.0,S13 scale summary,PASS
+tab:transferScale,$\sigma$,7,1,38,38.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt L$,2,1,0,0.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt L$,3,1,0,0.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt L$,4,1,54,54.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt L$,5,1,2,2.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt L$,6,1,508,508.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt L$,7,1,56,56.0,S13 scale summary,PASS
+tab:transferScale,$\sigma L^2$,2,1,48,48.0,S13 scale summary,PASS
+tab:transferScale,$\sigma L^2$,3,1,54,54.0,S13 scale summary,PASS
+tab:transferScale,$\sigma L^2$,4,1,0,0.0,S13 scale summary,PASS
+tab:transferScale,$\sigma L^2$,5,1,400,400.0,S13 scale summary,PASS
+tab:transferScale,$\sigma L^2$,6,1,556,556.0,S13 scale summary,PASS
+tab:transferScale,$\sigma L^2$,7,1,502,502.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}\sqrt{L/32}$,2,1,39,39.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}\sqrt{L/32}$,3,1,3,3.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}\sqrt{L/32}$,4,1,54,54.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}\sqrt{L/32}$,5,1,269,269.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}\sqrt{L/32}$,6,1,511,511.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}\sqrt{L/32}$,7,1,365,365.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}(L/32)^2$,2,1,41,41.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}(L/32)^2$,3,1,27,27.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}(L/32)^2$,4,1,7,7.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}(L/32)^2$,5,1,400,400.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}(L/32)^2$,6,1,557,557.0,S13 scale summary,PASS
+tab:transferScale,$\sqrt{J_{32}}(L/32)^2$,7,1,475,475.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt{E_x}/s_x$,2,1,47,47.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt{E_x}/s_x$,3,1,54,54.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt{E_x}/s_x$,4,1,54,54.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt{E_x}/s_x$,5,1,291,291.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt{E_x}/s_x$,6,1,560,560.0,S13 scale summary,PASS
+tab:transferScale,$\sigma\sqrt{E_x}/s_x$,7,1,446,446.0,S13 scale summary,PASS
+tab:transferScale,Nested selection,2,1,48,48.0,S13 scale summary,PASS
+tab:transferScale,Nested selection,3,1,0,0.0,S13 scale summary,PASS
+tab:transferScale,Nested selection,4,1,38,38.0,S13 scale summary,PASS
+tab:transferScale,Nested selection,5,1,291,291.0,S13 scale summary,PASS
+tab:transferScale,Nested selection,6,1,486,486.0,S13 scale summary,PASS
+tab:transferScale,Nested selection,7,1,377,377.0,S13 scale summary,PASS
+tab:transferScale,Within-programme groups,2,1,49,49.0,S13 scale summary,PASS
+tab:transferScale,Within-programme groups,3,1,52,52.0,S13 scale summary,PASS
+tab:transferScale,Within-programme groups,4,1,52,52.0,S13 scale summary,PASS
+tab:transferScale,Within-programme groups,5,1,391,391.0,S13 scale summary,PASS
+tab:transferScale,Within-programme groups,6,1,547,547.0,S13 scale summary,PASS
+tab:transferScale,Within-programme groups,7,1,544,544.0,S13 scale summary,PASS
+tab:transferScale,Individual oracle,2,1,52,52.0,S13 scale summary,PASS
+tab:transferScale,Individual oracle,3,1,54,54.0,S13 scale summary,PASS
+tab:transferScale,Individual oracle,4,1,54,54.0,S13 scale summary,PASS
+tab:transferScale,Individual oracle,5,1,400,400.0,S13 scale summary,PASS
+tab:transferScale,Individual oracle,6,1,562,562.0,S13 scale summary,PASS
+tab:transferScale,Individual oracle,7,1,560,560.0,S13 scale summary,PASS
+tab:ep1_sup_20,Imperial (27),2,1,1.78,1.7848247728300501,S14 closure ledger,PASS
+tab:ep1_sup_20,Imperial (27),2,2,85.13,85.13292521052338,S14 closure ledger,PASS
+tab:ep1_sup_20,Imperial (27),3,1,0.28,0.28230863861465,S14 closure ledger,PASS
+tab:ep1_sup_20,Imperial (27),3,2,13.52,13.516616580096061,S14 closure ledger,PASS
+tab:ep1_sup_20,Imperial (27),4,1,0.31,0.31413841509139,S14 closure ledger,PASS
+tab:ep1_sup_20,Imperial (27),4,2,5.34,5.34475488209537,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Raw (27),2,1,0.20,0.2014808139881,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Raw (27),2,2,1.79,1.79011380330459,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Raw (27),3,1,0.23,0.22816106088517,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Raw (27),3,2,7.77,7.7692110695978105,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Raw (27),4,1,0.02,0.024564797281319998,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Raw (27),4,2,0.09,0.08781357306889,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Processed (27),2,1,2.09,2.0922278196399398,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Processed (27),2,2,5.53,5.527722236445929,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Processed (27),3,1,3.75,3.7462525427260798,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Processed (27),3,2,76.45,76.44762220006072,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Processed (27),4,1,0.02,0.01537022226485,S14 closure ledger,PASS
+tab:ep1_sup_20,Felt Processed (27),4,2,0.09,0.08859255610086,S14 closure ledger,PASS
+tab:ep1_sup_20,Hannover (200),2,1,0.31,0.30889246573987,S14 closure ledger,PASS
+tab:ep1_sup_20,Hannover (200),2,2,3.44,3.44411312968581,S14 closure ledger,PASS
+tab:ep1_sup_20,Hannover (200),3,1,0.97,0.969725476274245,S14 closure ledger,PASS
+tab:ep1_sup_20,Hannover (200),3,2,67.57,67.57366012431035,S14 closure ledger,PASS
+tab:ep1_sup_20,Hannover (200),4,1,0.24,0.24431031607700504,S14 closure ledger,PASS
+tab:ep1_sup_20,Hannover (200),4,2,1.00,1.00107631220015,S14 closure ledger,PASS
+tab:altclass,Group-excluded | $H^2$,3,1,547,547.0,S15 class comparison summary,PASS
+tab:altclass,Group-excluded | $H^2$,4,1,544,544.0,S15 class comparison summary,PASS
+tab:altclass,Group-excluded | $H^2$,5,1,4,4.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,3,1,554,554.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,4,1,398,398.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,5,1,0,0.0,S15 class comparison summary,PASS
+tab:altclass, | BV,3,1,554,554.0,S15 class comparison summary,PASS
+tab:altclass, | BV,4,1,502,502.0,S15 class comparison summary,PASS
+tab:altclass, | BV,5,1,0,0.0,S15 class comparison summary,PASS
+tab:altclass,Programme-excluded | $H^2$,3,1,492,492.0,S15 class comparison summary,PASS
+tab:altclass,Programme-excluded | $H^2$,4,1,38,38.0,S15 class comparison summary,PASS
+tab:altclass,Programme-excluded | $H^2$,5,1,0,0.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,3,1,560,560.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,4,1,0,0.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,5,1,0,0.0,S15 class comparison summary,PASS
+tab:altclass, | BV,3,1,560,560.0,S15 class comparison summary,PASS
+tab:altclass, | BV,4,1,108,108.0,S15 class comparison summary,PASS
+tab:altclass, | BV,5,1,0,0.0,S15 class comparison summary,PASS
+tab:altclass,Individual oracle | $H^2$,3,1,562,562.0,S15 class comparison summary,PASS
+tab:altclass,Individual oracle | $H^2$,4,1,560,560.0,S15 class comparison summary,PASS
+tab:altclass,Individual oracle | $H^2$,5,1,67,67.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,3,1,562,562.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,4,1,498,498.0,S15 class comparison summary,PASS
+tab:altclass, | Lipschitz,5,1,72,72.0,S15 class comparison summary,PASS
+tab:altclass, | BV,3,1,562,562.0,S15 class comparison summary,PASS
+tab:altclass, | BV,4,1,558,558.0,S15 class comparison summary,PASS
+tab:altclass, | BV,5,1,44,44.0,S15 class comparison summary,PASS
+tab:compactaudit,Full,2,1,"245,821",245821.0,R63 compact summary,PASS
+tab:compactaudit,Full,3,1,"2,782,469",2782469.0,R63 compact summary,PASS
+tab:compactaudit,Uniform,2,1,"123,779",123779.0,R63 compact summary,PASS
+tab:compactaudit,Uniform,3,1,"1,758,144",1758144.0,R63 compact summary,PASS
+tab:compactaudit,Douglas--Peucker,2,1,"138,420",138420.0,R63 compact summary,PASS
+tab:compactaudit,Douglas--Peucker,3,1,"1,951,112",1951112.0,R63 compact summary,PASS
+tab:compactaudit,Geometry,2,1,"158,281",158281.0,R63 compact summary,PASS
+tab:compactaudit,Geometry,3,1,"2,150,446",2150446.0,R63 compact summary,PASS
+tab:compactaudit,Visvalingam--Whyatt,2,1,"85,714",85714.0,R63 compact summary,PASS
+tab:compactaudit,Visvalingam--Whyatt,3,1,"1,296,764",1296764.0,R63 compact summary,PASS
+tab:compactaudit,Count-layered graph,2,1,"6,816",6816.0,R63 compact summary,PASS
+tab:compactaudit,Count-layered graph,3,1,"243,540",243540.0,R63 compact summary,PASS
+tab:compactaudit,Goal-aware Lagrangian follow-up,2,1,"6,826",6826.0,R63 goal-aware per-record comparator,PASS
+tab:compactaudit,Goal-aware Lagrangian follow-up,3,1,"243,715",243715.0,R63 goal-aware per-record comparator,PASS
+tab:archivepanel,Imperial,2,1,"16,200",16200.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Imperial,3,1,"1,579",1579.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Imperial,4,1,"6,880",6880.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Felt Raw,2,1,"64,800",64800.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Felt Raw,3,1,468,468.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Felt Raw,4,1,666,666.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Felt Processed,2,1,"64,800",64800.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Felt Processed,3,1,253,253.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Felt Processed,4,1,361,361.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Hannover,2,1,"100,021",100021.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Hannover,3,1,"4,516",4516.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Hannover,4,1,"43,992",43992.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Total,2,1,"245,821",245821.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Total,3,1,"6,816",6816.0,S16 R64 per-record ledger,PASS
+tab:archivepanel,Total,4,1,"51,899",51899.0,S16 R64 per-record ledger,PASS
+tab:expandedarchive,Hannover,2,1,"24,657",24657.0,S17 archive summary,PASS
+tab:expandedarchive,Hannover,3,1,"12,328,704",12328704.0,S17 archive summary,PASS
+tab:expandedarchive,Hannover,4,1,"5,404,028",5404028.0,S17 archive summary,PASS
+tab:expandedarchive,Hannover,5,1,36.51,36.513125346522365,S17 archive summary,PASS
+tab:expandedarchive,ARTS,2,1,51,51.0,S17 archive summary,PASS
+tab:expandedarchive,ARTS,3,1,"464,896",464896.0,S17 archive summary,PASS
+tab:expandedarchive,ARTS,4,1,"63,036",63036.0,S17 archive summary,PASS
+tab:expandedarchive,ARTS,5,1,79.65,79.6513713155984,S17 archive summary,PASS
+tab:expandedarchive,Bushings,2,1,46,46.0,S17 archive summary,PASS
+tab:expandedarchive,Bushings,3,1,"1,840,000",1840000.0,S17 archive summary,PASS
+tab:expandedarchive,Bushings,4,1,"1,840,000",1840000.0,S17 archive summary,PASS
+tab:expandedarchive,Bushings,5,1,0.00,0.0,S17 archive summary,PASS
+tab:codeccontrols,Local-budget midpoint,2,1,0.00,0.00015335623260170903,S17 common encoding summary,PASS
+tab:codeccontrols,Local-budget midpoint,3,1,19.13,19.131559138522032,S17 common encoding summary,PASS
+tab:codeccontrols,Local-budget midpoint,4,1,0.00,0.0,S17 common encoding summary,PASS
+tab:codeccontrols,Global-budget midpoint,2,1,4.97,4.970513660058,S17 common encoding summary,PASS
+tab:codeccontrols,Global-budget midpoint,3,1,18.32,18.3209390725463,S17 common encoding summary,PASS
+tab:codeccontrols,Global-budget midpoint,4,1,0.00,0.0,S17 common encoding summary,PASS
+tab:codeccontrols,Original count-layered / bounded graph,2,1,36.51,36.513125346522365,S17 common encoding summary,PASS
+tab:codeccontrols,Original count-layered / bounded graph,3,1,79.65,79.6513713155984,S17 common encoding summary,PASS
+tab:codeccontrols,Original count-layered / bounded graph,4,1,0.00,0.0,S17 common encoding summary,PASS
+tab:metadata67,Registered felt-pressure,2,1,54,54.0,S18 pair summary,PASS
+tab:metadata67,Registered felt-pressure,3,1,54,54.0,S18 pair summary,PASS
+tab:metadata67,Registered felt-pressure,4,1,54,54.0,S18 pair summary,PASS
+tab:metadata67,Registered felt-pressure,5,1,54,54.0,S18 pair summary,PASS
+tab:metadata67,Registered felt processing,2,1,27,27.0,S18 pair summary,PASS
+tab:metadata67,Registered felt processing,3,1,0,0.0,S18 pair summary,PASS
+tab:metadata67,Registered felt processing,4,1,8,8.0,S18 pair summary,PASS
+tab:metadata67,Registered felt processing,5,1,27,27.0,S18 pair summary,PASS
+tab:metadata67,Registered Hannover chronology,2,1,180,180.0,S18 pair summary,PASS
+tab:metadata67,Registered Hannover chronology,3,1,101,101.0,S18 pair summary,PASS
+tab:metadata67,Registered Hannover chronology,4,1,157,157.0,S18 pair summary,PASS
+tab:metadata67,Registered Hannover chronology,5,1,180,180.0,S18 pair summary,PASS
+tab:metadata67,Additional Hannover adjacency,2,1,"24,477",24477.0,S18 pair summary,PASS
+tab:metadata67,Additional Hannover adjacency,3,1,"5,797",5797.0,S18 pair summary,PASS
+tab:metadata67,Additional Hannover adjacency,4,1,"18,359",18359.0,S18 pair summary,PASS
+tab:metadata67,Additional Hannover adjacency,5,1,"24,477",24477.0,S18 pair summary,PASS
+tab:metadata67,ARTS adjacency,2,1,44,44.0,S18 pair summary,PASS
+tab:metadata67,ARTS adjacency,3,1,39,39.0,S18 pair summary,PASS
+tab:metadata67,ARTS adjacency,4,1,42,42.0,S18 pair summary,PASS
+tab:metadata67,ARTS adjacency,5,1,44,44.0,S18 pair summary,PASS
+tab:metadata67,Bushing adjacency,2,1,34,34.0,S18 pair summary,PASS
+tab:metadata67,Bushing adjacency,3,1,34,34.0,S18 pair summary,PASS
+tab:metadata67,Bushing adjacency,4,1,34,34.0,S18 pair summary,PASS
+tab:metadata67,Bushing adjacency,5,1,34,34.0,S18 pair summary,PASS
+tab:metadata67bytes,Hannover,2,1,"141,500,607",141500607.0,S18 storage summary,PASS
+tab:metadata67bytes,Hannover,3,1,"89,834,313",89834313.0,S18 storage summary,PASS
+tab:metadata67bytes,Hannover,4,1,"90,647,400",90647400.0,S18 storage summary,PASS
+tab:metadata67bytes,Hannover,5,1,"90,547,651",90547651.0,S18 storage summary,PASS
+tab:metadata67bytes,ARTS,2,1,"2,852,261",2852261.0,S18 storage summary,PASS
+tab:metadata67bytes,ARTS,3,1,"580,396",580396.0,S18 storage summary,PASS
+tab:metadata67bytes,ARTS,4,1,"581,650",581650.0,S18 storage summary,PASS
+tab:metadata67bytes,ARTS,5,1,"581,403",581403.0,S18 storage summary,PASS
+tab:metadata67bytes,Bushings,2,1,"6,207,586",6207586.0,S18 storage summary,PASS
+tab:metadata67bytes,Bushings,3,1,"6,207,586",6207586.0,S18 storage summary,PASS
+tab:metadata67bytes,Bushings,4,1,"6,207,586",6207586.0,S18 storage summary,PASS
+tab:metadata67bytes,Bushings,5,1,"6,207,586",6207586.0,S18 storage summary,PASS
+tab:groups68,Hannover,2,1,20,20.0,S19 recording group summary,PASS
+tab:groups68,Hannover,3,1,31.69,31.6875337646,S19 recording group summary,PASS
+tab:groups68,Hannover,3,2,44.68,44.678160828500005,S19 recording group summary,PASS
+tab:groups68,Hannover,4,1,7.80,7.795275590550001,S19 recording group summary,PASS
+tab:groups68,Hannover,4,2,75.80,75.80101180439999,S19 recording group summary,PASS
+tab:groups68,Hannover,5,1,62.07,62.071535022400006,S19 recording group summary,PASS
+tab:groups68,Hannover,5,2,92.66,92.6644182125,S19 recording group summary,PASS
+tab:groups68,ARTS,2,1,7,7.0,S19 recording group summary,PASS
+tab:groups68,ARTS,3,1,67.57,67.5696883131,S19 recording group summary,PASS
+tab:groups68,ARTS,3,2,91.15,91.1476156946,S19 recording group summary,PASS
+tab:groups68,ARTS,4,1,66.67,66.6666666667,S19 recording group summary,PASS
+tab:groups68,ARTS,4,2,100,100.0,S19 recording group summary,PASS
+tab:groups68,ARTS,5,1,83.33,83.3333333333,S19 recording group summary,PASS
+tab:groups68,ARTS,5,2,100,100.0,S19 recording group summary,PASS
+tab:groups68,Bushings,2,1,12,12.0,S19 recording group summary,PASS
+tab:groups68,Bushings,3,1,0,0.0,S19 recording group summary,PASS
+tab:groups68,Bushings,3,2,0,0.0,S19 recording group summary,PASS
+tab:groups68,Bushings,4,1,100,100.0,S19 recording group summary,PASS
+tab:groups68,Bushings,4,2,100,100.0,S19 recording group summary,PASS
+tab:groups68,Bushings,5,1,100,100.0,S19 recording group summary,PASS
+tab:groups68,Bushings,5,2,100,100.0,S19 recording group summary,PASS
+tab:perturb70,Felt pressure (Processed),2,1,27,27.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Processed),3,1,12.6410,12.64098747253016,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Processed),4,1,4.1037,4.103733211763823,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Processed),5,1,0.8760,0.876021558829841,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Processed),6,1,27,27.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Processed),7,1,27,27.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Processed),8,1,10,10.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Raw),2,1,27,27.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Raw),3,1,12.2613,12.261309050192237,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Raw),4,1,1.5241,1.524065702774186,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Raw),5,1,0.7192,0.7191552332438846,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Raw),6,1,27,27.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Raw),7,1,27,27.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt pressure (Raw),8,1,4,4.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt processing,2,1,27,27.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt processing,3,1,0.0121,0.0120512179420833,S21 R70 pair ledger,PASS
+tab:perturb70,Felt processing,4,1,0.0022,0.0022342030538707,S21 R70 pair ledger,PASS
+tab:perturb70,Felt processing,5,1,0.0019,0.0018770499080435,S21 R70 pair ledger,PASS
+tab:perturb70,Felt processing,6,1,0,0.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt processing,7,1,0,0.0,S21 R70 pair ledger,PASS
+tab:perturb70,Felt processing,8,1,0,0.0,S21 R70 pair ledger,PASS
+tab:perturb70,Registered Hannover,2,1,180,180.0,S21 R70 pair ledger,PASS
+tab:perturb70,Registered Hannover,3,1,0.1872,0.1871829521963005,S21 R70 pair ledger,PASS
+tab:perturb70,Registered Hannover,4,1,0.0795,0.07946994432586915,S21 R70 pair ledger,PASS
+tab:perturb70,Registered Hannover,5,1,0.0548,0.054825572785989,S21 R70 pair ledger,PASS
+tab:perturb70,Registered Hannover,6,1,163,163.0,S21 R70 pair ledger,PASS
+tab:perturb70,Registered Hannover,7,1,50,50.0,S21 R70 pair ledger,PASS
+tab:perturb70,Registered Hannover,8,1,2,2.0,S21 R70 pair ledger,PASS
+tab:perturb70,Additional Hannover,2,1,"24,477",24477.0,S21 R70 pair ledger,PASS
+tab:perturb70,Additional Hannover,3,1,0.0815,0.0815235593482597,S21 R70 pair ledger,PASS
+tab:perturb70,Additional Hannover,4,1,0.0345,0.0345413423782247,S21 R70 pair ledger,PASS
+tab:perturb70,Additional Hannover,5,1,0.0236,0.0236178934588928,S21 R70 pair ledger,PASS
+tab:perturb70,Additional Hannover,6,1,"18,930",18930.0,S21 R70 pair ledger,PASS
+tab:perturb70,Additional Hannover,7,1,"1,278",1278.0,S21 R70 pair ledger,PASS
+tab:perturb70,Additional Hannover,8,1,0,0.0,S21 R70 pair ledger,PASS
+tab:perturb70,ARTS adjacency,2,1,44,44.0,S21 R70 pair ledger,PASS
+tab:perturb70,ARTS adjacency,3,1,6.0125,6.012544780288391,S21 R70 pair ledger,PASS
+tab:perturb70,ARTS adjacency,4,1,0.5949,0.5948813812913107,S21 R70 pair ledger,PASS
+tab:perturb70,ARTS adjacency,5,1,0.2827,0.28267485575918416,S21 R70 pair ledger,PASS
+tab:perturb70,ARTS adjacency,6,1,39,39.0,S21 R70 pair ledger,PASS
+tab:perturb70,ARTS adjacency,7,1,29,29.0,S21 R70 pair ledger,PASS
+tab:perturb70,ARTS adjacency,8,1,0,0.0,S21 R70 pair ledger,PASS
+tab:perturb70,Bushing adjacency,2,1,34,34.0,S21 R70 pair ledger,PASS
+tab:perturb70,Bushing adjacency,3,1,0.0036,0.0036411745471426,S21 R70 pair ledger,PASS
+tab:perturb70,Bushing adjacency,4,1,0.0042,0.00420249208171175,S21 R70 pair ledger,PASS
+tab:perturb70,Bushing adjacency,5,1,0.0019,0.0018512980079841502,S21 R70 pair ledger,PASS
+tab:perturb70,Bushing adjacency,6,1,5,5.0,S21 R70 pair ledger,PASS
+tab:perturb70,Bushing adjacency,7,1,0,0.0,S21 R70 pair ledger,PASS
+tab:perturb70,Bushing adjacency,8,1,0,0.0,S21 R70 pair ledger,PASS
+tab:joint_exact,0.01%,2,1,"19,471",19471.0,S21 exact joint-box summary,PASS
+tab:joint_exact,0.01%,3,1,"19,511",19511.0,S21 exact joint-box summary,PASS
+tab:joint_exact,0.01%,4,1,40,40.0,S21 exact joint-box summary,PASS
+tab:joint_exact,0.01%,5,1,"5,665",5665.0,S21 exact joint-box summary,PASS
+tab:joint_exact,0.1%,2,1,"1,435",1435.0,S21 exact joint-box summary,PASS
+tab:joint_exact,0.1%,3,1,"1,552",1552.0,S21 exact joint-box summary,PASS
+tab:joint_exact,0.1%,4,1,117,117.0,S21 exact joint-box summary,PASS
+tab:joint_exact,0.1%,5,1,"23,624",23624.0,S21 exact joint-box summary,PASS
+tab:joint_exact,1%,2,1,16,16.0,S21 exact joint-box summary,PASS
+tab:joint_exact,1%,3,1,24,24.0,S21 exact joint-box summary,PASS
+tab:joint_exact,1%,4,1,8,8.0,S21 exact joint-box summary,PASS
+tab:joint_exact,1%,5,1,"25,152",25152.0,S21 exact joint-box summary,PASS
+tab:politosparse,32,2,1,248,248.0,S22 sparse masks,PASS
+tab:politosparse,32,3,1,192,192.0,S22 sparse masks,PASS
+tab:politosparse,32,4,1,248,248.0,S22 sparse masks,PASS
+tab:politosparse,32,5,1,0,0.0,S22 sparse masks,PASS
+tab:politosparse,32,6,1,1.145,1.1445572808254956,S22 sparse masks,PASS
+tab:politosparse,128,2,1,248,248.0,S22 sparse masks,PASS
+tab:politosparse,128,3,1,192,192.0,S22 sparse masks,PASS
+tab:politosparse,128,4,1,248,248.0,S22 sparse masks,PASS
+tab:politosparse,128,5,1,0,0.0,S22 sparse masks,PASS
+tab:politosparse,128,6,1,0.404,0.4041284383974082,S22 sparse masks,PASS
+tab:receiptstorage,PoliTO compact,2,1,"226,454",226454.0,S22 receipt byte ledger,PASS
+tab:receiptstorage,PoliTO compact,3,1,"42,350",42350.0,S22 receipt byte ledger,PASS
+tab:receiptstorage,PoliTO compact,4,1,81.30,81.29863018537982,S22 receipt byte ledger,PASS
+tab:receiptstorage,PoliTO compact,5,1,19.84,19.83931792097065,S22 receipt byte ledger,PASS
+tab:receiptstorage,PoliTO extended,2,1,"226,500",226500.0,S22 receipt byte ledger,PASS
+tab:receiptstorage,PoliTO extended,3,1,"94,855",94855.0,S22 receipt byte ledger,PASS
+tab:receiptstorage,PoliTO extended,4,1,58.12,58.121412803532,S22 receipt byte ledger,PASS
+tab:receiptstorage,PoliTO extended,5,1,44.43,44.426282486616614,S22 receipt byte ledger,PASS
+tab:receiptstorage,S20 extended reference,2,1,"12,214,120",12214120.0,S22 receipt byte ledger,PASS
+tab:receiptstorage,S20 extended reference,3,1,"8,052,148",8052148.0,S22 receipt byte ledger,PASS
+tab:receiptstorage,S20 extended reference,4,1,34.08,34.07508686667562,S22 receipt byte ledger,PASS
+tab:receiptstorage,S20 extended reference,5,1,66.84,66.83745930020507,S22 receipt byte ledger,PASS
+tab:politoorder,32,2,1,"1,792",1792.0,S23 offset ledger,PASS
+tab:politoorder,32,3,1,"1,344",1344.0,S23 offset ledger,PASS
+tab:politoorder,32,4,1,0,0.0,S23 offset ledger,PASS
+tab:politoorder,32,5,1,0,0.0,S23 offset ledger,PASS
+tab:politoorder,32,6,1,0,0.0,S23 offset ledger,PASS
+tab:politoorder,32,6,2,28,28.0,S23 offset ledger,PASS
+tab:politoorder,32,7,1,10,10.0,S23 offset ledger,PASS
+tab:politoorder,32,7,2,28,28.0,S23 offset ledger,PASS
+tab:politoorder,128,2,1,"1,792",1792.0,S23 offset ledger,PASS
+tab:politoorder,128,3,1,"1,344",1344.0,S23 offset ledger,PASS
+tab:politoorder,128,4,1,832,832.0,S23 offset ledger,PASS
+tab:politoorder,128,5,1,0,0.0,S23 offset ledger,PASS
+tab:politoorder,128,6,1,13,13.0,S23 offset ledger,PASS
+tab:politoorder,128,6,2,28,28.0,S23 offset ledger,PASS
+tab:politoorder,128,7,1,21,21.0,S23 offset ledger,PASS
+tab:politoorder,128,7,2,28,28.0,S23 offset ledger,PASS
+tab:strictpolito,32,2,1,248,248.0,S24 rational masks and pairs,PASS
+tab:strictpolito,32,3,1,192,192.0,S24 rational masks and pairs,PASS
+tab:strictpolito,32,4,1,248,248.0,S24 rational masks and pairs,PASS
+tab:strictpolito,32,5,1,0,0.0,S24 rational masks and pairs,PASS
+tab:strictpolito,32,6,1,"1,792",1792.0,S24 rational masks and pairs,PASS
+tab:strictpolito,32,7,1,0,0.0,S24 rational masks and pairs,PASS
+tab:strictpolito,128,2,1,248,248.0,S24 rational masks and pairs,PASS
+tab:strictpolito,128,3,1,192,192.0,S24 rational masks and pairs,PASS
+tab:strictpolito,128,4,1,248,248.0,S24 rational masks and pairs,PASS
+tab:strictpolito,128,5,1,0,0.0,S24 rational masks and pairs,PASS
+tab:strictpolito,128,6,1,"1,792",1792.0,S24 rational masks and pairs,PASS
+tab:strictpolito,128,7,1,832,832.0,S24 rational masks and pairs,PASS
+tab:politoruntime,Full,2,1,2.07,2.072595,S24 runtime summary,PASS
+tab:politoruntime,Full,3,1,2.22,2.2184615999999995,S24 runtime summary,PASS
+tab:politoruntime,Full,4,1,0.74,0.741849,S24 runtime summary,PASS
+tab:politoruntime,Full,5,1,0.79,0.7892657999999999,S24 runtime summary,PASS
+tab:politoruntime,Full,6,1,0.36,0.357274,S24 runtime summary,PASS
+tab:politoruntime,Full,7,1,0.44,0.4420879499999999,S24 runtime summary,PASS
+tab:politoruntime,Full,8,1,107.0,107.01953125,S24 runtime summary,PASS
+tab:politoruntime,Compact,2,1,7.57,7.568202,S24 runtime summary,PASS
+tab:politoruntime,Compact,3,1,9.54,9.536980999999994,S24 runtime summary,PASS
+tab:politoruntime,Compact,4,1,2.57,2.56685,S24 runtime summary,PASS
+tab:politoruntime,Compact,5,1,2.97,2.974271,S24 runtime summary,PASS
+tab:politoruntime,Compact,6,1,0.27,0.2727965,S24 runtime summary,PASS
+tab:politoruntime,Compact,7,1,0.36,0.36447489999999994,S24 runtime summary,PASS
+tab:politoruntime,Compact,8,1,188.0,188.00390625,S24 runtime summary,PASS
+tab:politoruntime,Extended,2,1,16.42,16.421421,S24 runtime summary,PASS
+tab:politoruntime,Extended,3,1,27.55,27.5499576,S24 runtime summary,PASS
+tab:politoruntime,Extended,4,1,2.50,2.499018,S24 runtime summary,PASS
+tab:politoruntime,Extended,5,1,2.78,2.7788774,S24 runtime summary,PASS
+tab:politoruntime,Extended,6,1,0.30,0.30497,S24 runtime summary,PASS
+tab:politoruntime,Extended,7,1,0.40,0.395455,S24 runtime summary,PASS
+tab:politoruntime,Extended,8,1,188.4,188.37890625,S24 runtime summary,PASS

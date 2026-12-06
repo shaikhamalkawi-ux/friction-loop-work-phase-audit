@@ -1,0 +1,148 @@
+table,printed,computed,column,source,status
+tab:recoveredfloor,"2,025",2025.0,1,Imperial late/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,2,Imperial late/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,3,Imperial late/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,5.7793,5.779252854290869,4,Imperial late/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,430.63,430.6273175588676,5,Imperial late/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,375.61,375.61283898543206,6,Imperial late/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"2,025",2025.0,1,Imperial late/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"1,188",1188.0,2,Imperial late/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,883,883.0,3,Imperial late/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,5.4005,5.400486529903859,4,Imperial late/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,25.27,25.267926744082448,5,Imperial late/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,24.63,24.630581486203265,6,Imperial late/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"2,025",2025.0,1,EUCENTRE RR/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,2,EUCENTRE RR/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,3,EUCENTRE RR/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,49.6222,49.6221590365209,4,EUCENTRE RR/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,3648.64,3648.6425065099206,5,EUCENTRE RR/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,3265.08,3265.0814175403566,6,EUCENTRE RR/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"2,025",2025.0,1,EUCENTRE RR/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"2,025",2025.0,2,EUCENTRE RR/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,3,EUCENTRE RR/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,51.4265,51.426470818881896,4,EUCENTRE RR/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,221.82,221.81995096529064,5,EUCENTRE RR/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,198.80,198.79574846578885,6,EUCENTRE RR/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"2,025",2025.0,1,EUCENTRE PP/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,2,EUCENTRE PP/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,3,EUCENTRE PP/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,7.7269,7.726866522930487,4,EUCENTRE PP/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,568.23,568.2252978240276,5,EUCENTRE PP/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,522.23,522.2269963455399,6,EUCENTRE PP/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"2,025",2025.0,1,EUCENTRE PP/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"2,025",2025.0,2,EUCENTRE PP/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,3,EUCENTRE PP/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,8.0237,8.023733215946764,4,EUCENTRE PP/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,34.56,34.56300331972495,5,EUCENTRE PP/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,31.84,31.84228253589331,6,EUCENTRE PP/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"3,200",3200.0,1,Hannover/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,2,Hannover/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,0,0.0,3,Hannover/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,2.4719,2.4718734835888507,4,Hannover/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,194.71,194.70574157019024,5,Hannover/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,186.43,186.42582785253197,6,Hannover/32 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"3,200",3200.0,1,Hannover/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,"1,351",1351.0,2,Hannover/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,32,32.0,3,Hannover/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,2.5743,2.574345912918873,4,Hannover/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,12.06,12.05760048919825,5,Hannover/128 frozen panel and strict deletion summaries,PASS
+tab:recoveredfloor,11.51,11.51136856038359,6,Hannover/128 frozen panel and strict deletion summaries,PASS
+tab:decisionpairs,54,54.0,1,"Felt pressure, Processed / group-excluded adaptive summary",PASS
+tab:decisionpairs,50,50.0,2,"Felt pressure, Processed / group-excluded adaptive summary",PASS
+tab:decisionpairs,50,50.0,3,"Felt pressure, Processed / group-excluded adaptive summary",PASS
+tab:decisionpairs,0,0.0,4,"Felt pressure, Processed / group-excluded adaptive summary",PASS
+tab:decisionpairs,50,50.0,5,"Felt pressure, Processed / group-excluded adaptive summary",PASS
+tab:decisionpairs,54,54.0,1,"Felt pressure, Raw / group-excluded adaptive summary",PASS
+tab:decisionpairs,0,0.0,2,"Felt pressure, Raw / group-excluded adaptive summary",PASS
+tab:decisionpairs,0,0.0,3,"Felt pressure, Raw / group-excluded adaptive summary",PASS
+tab:decisionpairs,0,0.0,4,"Felt pressure, Raw / group-excluded adaptive summary",PASS
+tab:decisionpairs,0,0.0,5,"Felt pressure, Raw / group-excluded adaptive summary",PASS
+tab:decisionpairs,54,54.0,1,Raw/Processed / group-excluded adaptive summary,PASS
+tab:decisionpairs,0,0.0,2,Raw/Processed / group-excluded adaptive summary,PASS
+tab:decisionpairs,0,0.0,3,Raw/Processed / group-excluded adaptive summary,PASS
+tab:decisionpairs,0,0.0,4,Raw/Processed / group-excluded adaptive summary,PASS
+tab:decisionpairs,0,0.0,5,Raw/Processed / group-excluded adaptive summary,PASS
+tab:decisionpairs,360,360.0,1,Hannover chronology / group-excluded adaptive summary,PASS
+tab:decisionpairs,29,29.0,2,Hannover chronology / group-excluded adaptive summary,PASS
+tab:decisionpairs,38,38.0,3,Hannover chronology / group-excluded adaptive summary,PASS
+tab:decisionpairs,3,3.0,4,Hannover chronology / group-excluded adaptive summary,PASS
+tab:decisionpairs,41,41.0,5,Hannover chronology / group-excluded adaptive summary,PASS
+tab:decisionpairs,522,522.0,1,Total / group-excluded adaptive summary,PASS
+tab:decisionpairs,79,79.0,2,Total / group-excluded adaptive summary,PASS
+tab:decisionpairs,88,88.0,3,Total / group-excluded adaptive summary,PASS
+tab:decisionpairs,3,3.0,4,Total / group-excluded adaptive summary,PASS
+tab:decisionpairs,91,91.0,5,Total / group-excluded adaptive summary,PASS
+tab:displaystop,400,400.0,1,Uniform / Hanover constructible first stops,PASS
+tab:displaystop,391,391.0,2,Uniform / Hanover constructible first stops,PASS
+tab:displaystop,244.24,244.24,3,Uniform / Hanover constructible first stops,PASS
+tab:displaystop,244.34,244.33759590792837,4,Uniform / Hanover constructible first stops,PASS
+tab:displaystop,400,400.0,1,Geometry / Hanover constructible first stops,PASS
+tab:displaystop,391,391.0,2,Geometry / Hanover constructible first stops,PASS
+tab:displaystop,203.20,203.2,3,Geometry / Hanover constructible first stops,PASS
+tab:displaystop,203.38,203.3759590792839,4,Geometry / Hanover constructible first stops,PASS
+tab:displaystop,0,0.0,1,Random / Hanover constructible first stops,PASS
+tab:displaystop,0,0.0,2,Random / Hanover constructible first stops,PASS
+tab:displaystop,256.00,256.0,3,Random / Hanover constructible first stops,PASS
+tab:displaystop,--,,4,Random / Hanover constructible first stops,PASS
+tab:displaystop,400,400.0,1,Work-directed / Hanover constructible first stops,PASS
+tab:displaystop,391,391.0,2,Work-directed / Hanover constructible first stops,PASS
+tab:displaystop,207.84,207.84,3,Work-directed / Hanover constructible first stops,PASS
+tab:displaystop,208.00,208.0,4,Work-directed / Hanover constructible first stops,PASS
+tab:mandatory,279,279.0,1,0.8 / work-only first stops and mandatory summary,PASS
+tab:mandatory,279,279.0,2,0.8 / work-only first stops and mandatory summary,PASS
+tab:mandatory,121,121.0,3,0.8 / work-only first stops and mandatory summary,PASS
+tab:mandatory,204,204.0,4,0.8 / work-only first stops and mandatory summary,PASS
+tab:mandatory,391,391.0,1,1.0 / work-only first stops and mandatory summary,PASS
+tab:mandatory,391,391.0,2,1.0 / work-only first stops and mandatory summary,PASS
+tab:mandatory,9,9.0,3,1.0 / work-only first stops and mandatory summary,PASS
+tab:mandatory,386,386.0,4,1.0 / work-only first stops and mandatory summary,PASS
+tab:mandatory,400,400.0,1,1.2 / work-only first stops and mandatory summary,PASS
+tab:mandatory,400,400.0,2,1.2 / work-only first stops and mandatory summary,PASS
+tab:mandatory,0,0.0,3,1.2 / work-only first stops and mandatory summary,PASS
+tab:mandatory,400,400.0,4,1.2 / work-only first stops and mandatory summary,PASS
+tab:mandatory,400,400.0,1,1.5 / work-only first stops and mandatory summary,PASS
+tab:mandatory,164,164.0,2,1.5 / work-only first stops and mandatory summary,PASS
+tab:mandatory,0,0.0,3,1.5 / work-only first stops and mandatory summary,PASS
+tab:mandatory,400,400.0,4,1.5 / work-only first stops and mandatory summary,PASS
+tab:matchedfrac,54,54.0,1,Imperial / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,2,Imperial / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,3,Imperial / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,4,Imperial / matched-fraction summary,PASS
+tab:matchedfrac,49,49.0,5,Imperial / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,6,Imperial / matched-fraction summary,PASS
+tab:matchedfrac,54,54.0,1,Felt Raw / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,2,Felt Raw / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,3,Felt Raw / matched-fraction summary,PASS
+tab:matchedfrac,52,52.0,4,Felt Raw / matched-fraction summary,PASS
+tab:matchedfrac,52,52.0,5,Felt Raw / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,6,Felt Raw / matched-fraction summary,PASS
+tab:matchedfrac,54,54.0,1,Felt Processed / matched-fraction summary,PASS
+tab:matchedfrac,52,52.0,2,Felt Processed / matched-fraction summary,PASS
+tab:matchedfrac,52,52.0,3,Felt Processed / matched-fraction summary,PASS
+tab:matchedfrac,52,52.0,4,Felt Processed / matched-fraction summary,PASS
+tab:matchedfrac,52,52.0,5,Felt Processed / matched-fraction summary,PASS
+tab:matchedfrac,38,38.0,6,Felt Processed / matched-fraction summary,PASS
+tab:matchedfrac,400,400.0,1,Hannover / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,2,Hannover / matched-fraction summary,PASS
+tab:matchedfrac,348,348.0,3,Hannover / matched-fraction summary,PASS
+tab:matchedfrac,391,391.0,4,Hannover / matched-fraction summary,PASS
+tab:matchedfrac,391,391.0,5,Hannover / matched-fraction summary,PASS
+tab:matchedfrac,0,0.0,6,Hannover / matched-fraction summary,PASS
+tab:archive,"245,821",245821.0,1,Full record / R64 per-record ledger,PASS
+tab:archive,281,281.0,2,Full record / R64 per-record ledger,PASS
+tab:archive,281,281.0,3,Full record / R64 per-record ledger,PASS
+tab:archive,"6,816",6816.0,1,Compact / R64 per-record ledger,PASS
+tab:archive,281,281.0,2,Compact / R64 per-record ledger,PASS
+tab:archive,0,0.0,3,Compact / R64 per-record ledger,PASS
+tab:archive,"51,899",51899.0,1,Extended / R64 per-record ledger,PASS
+tab:archive,281,281.0,2,Extended / R64 per-record ledger,PASS
+tab:archive,281,281.0,3,Extended / R64 per-record ledger,PASS
+tab:archive,"2,319,214",2319214.0,1,Gzip / frozen R64 matched-codec storage ledger,PASS
+tab:archive,"564,438",564438.0,2,Gzip / frozen R64 matched-codec storage ledger,PASS
+tab:archive,75.66,75.66253049524538,3,Gzip / frozen R64 matched-codec storage ledger,PASS
+tab:archive,"1,971,746",1971746.0,1,Bzip2 / frozen R64 matched-codec storage ledger,PASS
+tab:archive,"472,199",472199.0,2,Bzip2 / frozen R64 matched-codec storage ledger,PASS
+tab:archive,76.05,76.05173282968497,3,Bzip2 / frozen R64 matched-codec storage ledger,PASS
+tab:archive,"1,452,104",1452104.0,1,XZ / frozen R64 matched-codec storage ledger,PASS
+tab:archive,"401,052",401052.0,2,XZ / frozen R64 matched-codec storage ledger,PASS
+tab:archive,72.38,72.38131704065273,3,XZ / frozen R64 matched-codec storage ledger,PASS

@@ -1,0 +1,4 @@
+programme,groups,records,pairs,strict_saving_groups,improved_net_groups,ref_saving_min,ref_saving_median,ref_saving_max,old_rate_min,old_rate_median,old_rate_max,net_rate_min,net_rate_median,net_rate_max,ref_rate_min,ref_rate_median,ref_rate_max,delete_saving_min,delete_saving_max
+ARTS,7,51,44,7,3,0.675696883131,0.763165250644,0.911476156946,0.666666666667,1,1,0.833333333333,1,1,1,1,1,0.771487486155,0.818114067502
+Bushings,12,46,34,0,0,0,0,0,1,1,1,1,1,1,1,1,1,0,0
+Hannover,20,24657,24477,20,20,0.316875337646,0.351591653966,0.446781608285,0.0779527559055,0.176410966182,0.758010118044,0.620715350224,0.738906681476,0.926644182125,1,1,1,0.355443332354,0.362359982068

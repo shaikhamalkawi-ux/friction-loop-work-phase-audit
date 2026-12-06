@@ -2,6 +2,8 @@
 
 ## EP11 companion (6 December 2026)
 
+[EP12R1 displayed-evidence verification and aggregate tables](verification/ep12r1-tables/README.md) — 946 main/supplementary displayed values and components checked against retained ledgers; selected figure-label checks, source attribution, nine aggregate CSVs, and an executable integrity/precision verifier. This is not a full raw-data reproduction deposit.
+
 [Exact-rational verification for Supplement S3](verification/s3-r45/README.md) — the recovered original R45 checker and byte-identical historical output (76 finite synthetic checks); no third-party measurements or full empirical replay are included.
 
 [Open the HTML/JavaScript application in your browser](https://shaikhamalkawi-ux.github.io/friction-loop-work-phase-audit/) — no Python installation or sign-in is required. [Deployment record](https://github.com/shaikhamalkawi-ux/friction-loop-work-phase-audit/actions/runs/47635918397). Colab is an optional reproducibility route, not the primary interface. Earlier deployment-status notes in the immutable EP11 companion snapshot describe its initial release, before Pages was activated.

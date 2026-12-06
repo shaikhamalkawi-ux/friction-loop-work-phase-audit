@@ -1,0 +1,33 @@
+figure,check,expected,recomputed,status
+application_ic2_vector,IC2 q128: midpoint error (%),[0.0053],[0.0053088002883329675],PASS
+application_ic2_vector,IC2 q128: conditional bound (%),[5.0482],[5.04820444731021],PASS
+application_ic2_vector,complete compatibility and no 5% eligibility,"[1.0, 0.0]","[1.0, 0.0]",PASS
+worked_loop_ic2,"IC2 q32 midpoint error, bound",[0.0383],[0.038253630164338207],PASS
+worked_loop_ic2,IC2 q32 bound,[80.32],[80.32004300780389],PASS
+worked_loop_ic2,upper multiplier at both budgets,"[0.06557, 0.99046]","[0.065566000301592, 0.9904600213403588]",PASS
+worked_loop_ic2,32L aligned and half-step energy / native energy,"[44.95, 16.45]","[44.95036793456669, 16.452976573508852]",PASS
+mesh_phase,maximum relative chord-work change (%) at 32L,[0.00412],[0.004118913475921431],PASS
+mesh_phase,number of Imperial records,[27.0],[27.0],PASS
+panel_obstruction,strict panel and group deletion separations,"[8.0, 130.0]","[8.0, 130.0]",PASS
+decision_directed,first positive lower endpoint and retained A/B,"[192.0, 80.0, 112.0]","[192.0, 80.0, 112.0]",PASS
+decision_directed,two populations,"[54.0, 360.0]","[54.0, 360.0]",PASS
+work_shape_evidence,"baseline joint successes, observed and certified shape","[391.0, 184.0, 391.0, 0.0, 0.0]","[391.0, 184.0, 391.0, 0.0, 0.0]",PASS
+work_shape_evidence,full-compatible denominators and mandatory numerators,"[204.0, 279.0, 386.0, 391.0, 400.0, 400.0, 400.0, 400.0]","[204.0, 279.0, 386.0, 391.0, 400.0, 400.0, 400.0, 400.0]",PASS
+archive_application,native and retained knots: compact and extended,"[501.0, 14.0, 501.0, 190.0]","[501.0, 14.0, 501.0, 190.0]",PASS
+archive_application,Hannover group markers per policy,[20.0],[20.0],PASS
+crossing_sensitivity,eligibility and joint count by convention,"[1188.0, 883.0, 1188.0, 883.0, 15.0, 0.0, 1.0, 0.0]","[1188.0, 883.0, 1188.0, 883.0, 15.0, 0.0, 1.0, 0.0]",PASS
+crossing_sensitivity,relative radius changes percent,"[0.0, 0.0, 15.0, 16.6]","[0.0, -5.273519354531686e-06, 14.985824306391704, 16.556059948597458]",PASS
+crossing_sensitivity,q32 all eligibility zero,"[0.0, 0.0, 0.0, 0.0]","[0.0, 0.0, 0.0, 0.0]",PASS
+native_certification,H1 joint and total,"[115.0, 349.0]","[115.0, 349.0]",PASS
+native_certification,H3 joint and total,"[90.0, 230.0]","[90.0, 230.0]",PASS
+native_certification,Linear joint and total,"[100.0, 231.0]","[100.0, 231.0]",PASS
+native_certification,PCHIP joint and total,"[76.0, 194.0]","[76.0, 194.0]",PASS
+native_certification,Cubic joint and total,"[78.0, 195.0]","[78.0, 195.0]",PASS
+native_certification,Nearest joint and total,"[75.0, 75.0]","[75.0, 75.0]",PASS
+native_certification,midpoint joint and total,"[81.0, 197.0]","[81.0, 197.0]",PASS
+native_certification,relative minimax joint and total,"[883.0, 1188.0]","[883.0, 1188.0]",PASS
+constructible,"native and retained knots, joint success","[501.0, 256.0, 1.0]","[501.0, 256.0, 1.0]",PASS
+polito_crossrig,max observed linear errors (%),"[1.145, 0.404]","[1.1445572808254956, 0.4041284383974082]",PASS
+polito_crossrig,zero joint eligibility,"[0.0, 0.0]","[0.0, 0.0]",PASS
+polito_crossrig,masks at each budget,"[248.0, 248.0]","[248.0, 248.0]",PASS
+polito_crossrig,pairs resolved for all offsets,"[0.0, 13.0]","[0.0, 13.0]",PASS
