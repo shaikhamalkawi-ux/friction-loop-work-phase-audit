@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact rational (SymPy)",
+  "control_polygons": 3,
+  "checks": {
+    "shifted_uniform_exact_energy": 27,
+    "exact_work_defect": 30,
+    "aligned_work_invariance": 6,
+    "nonuniform_exact_lower_bound": 3,
+    "affine_zero_energy": 10
+  },
+  "scope": "Finite synthetic arithmetic controls only; no new empirical results, no interval validation of historical floating-point calculations."
+}

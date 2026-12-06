@@ -2,6 +2,8 @@
 
 ## EP11 companion (6 December 2026)
 
+[Exact-rational verification for Supplement S3](verification/s3-r45/README.md) — the recovered original R45 checker and byte-identical historical output (76 finite synthetic checks); no third-party measurements or full empirical replay are included.
+
 [Open the HTML/JavaScript application in your browser](https://shaikhamalkawi-ux.github.io/friction-loop-work-phase-audit/) — no Python installation or sign-in is required. [Deployment record](https://github.com/shaikhamalkawi-ux/friction-loop-work-phase-audit/actions/runs/47635918397). Colab is an optional reproducibility route, not the primary interface. Earlier deployment-status notes in the immutable EP11 companion snapshot describe its initial release, before Pages was activated.
 
 The current author-review manuscript is titled *Mathematical Certification of Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. [Public EP11 companion, code, examples and dataset links](ep11-demo/README.md) includes a small exact-rational demonstration and the selected complete-record archive toolkit. [Run the public Colab notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/friction-loop-work-phase-audit/blob/main/ep11-demo/friction_demo.ipynb) (sign in to execute). [Standalone browser app source](docs/index.html) can be downloaded and opened locally; GitHub Pages deployment succeeded on 6 December 2026. The demonstration is synthetic, not new experimental validation or a full empirical reproduction. The original historical V15–EP1 public phase-audit release follows below, preserved unchanged.
