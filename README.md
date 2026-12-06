@@ -1,5 +1,9 @@
 # Friction-loop numerical-work phase audit (56H2B)
 
+## EP11 companion (6 December 2026)
+
+The current author-review manuscript is titled *Mathematical Certification of Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. [Public EP11 companion, code, examples and dataset links](ep11-demo/README.md) includes a small exact-rational demonstration and the selected complete-record archive toolkit. [Run the public Colab notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/friction-loop-work-phase-audit/blob/main/ep11-demo/friction_demo.ipynb) (sign in to execute). [Standalone browser app source](docs/index.html) can be downloaded and opened locally; GitHub Pages requires activation before its hosted URL can be claimed. The demonstration is synthetic, not new experimental validation or a full empirical reproduction. The original historical V15–EP1 public phase-audit release follows below, preserved unchanged.
+
 Companion repository for the Lubricants Paper B study of numerical work estimated from sparsely retained force samples while recorded displacement remains available.
 
 ## Scope

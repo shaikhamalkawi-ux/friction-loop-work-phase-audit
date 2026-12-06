@@ -1,0 +1,56 @@
+{
+  "scope": "Synthetic demonstration only; no new scientific validation",
+  "status": "PASS",
+  "operations": {
+    "issue_A": {
+      "n": 501,
+      "k": 49,
+      "archive_bytes": 1722,
+      "full_bytes": 6277,
+      "candidate_bytes": 1722,
+      "fallback": "reduced-smaller",
+      "proposal": "dense-extended",
+      "receipt_bytes": 419
+    },
+    "verify_A": {
+      "status": "EXACT_CONTRACT_RECOMPUTED",
+      "n": 501,
+      "k": 49
+    },
+    "issue_B": {
+      "n": 501,
+      "k": 49,
+      "archive_bytes": 1731,
+      "full_bytes": 6240,
+      "candidate_bytes": 1731,
+      "fallback": "reduced-smaller",
+      "proposal": "dense-extended",
+      "receipt_bytes": 419
+    },
+    "verify_B": {
+      "status": "EXACT_CONTRACT_RECOMPUTED",
+      "n": 501,
+      "k": 49
+    },
+    "compare": {
+      "status": "B_GT_A",
+      "A": "synthetic_A",
+      "B": "synthetic_B",
+      "difference_interval": [
+        [
+          "32623308129481639072714898840564791",
+          "41538374868278621028243970633760768"
+        ],
+        [
+          "32623308129481639072714898840564791",
+          "41538374868278621028243970633760768"
+        ]
+      ],
+      "evidence": "trusted unsigned issuance receipts; not independent re-verification"
+    },
+    "decode": {
+      "status": "DECODED_NOT_VERIFIED",
+      "note": "Interpolated rows are not original measurements."
+    }
+  }
+}

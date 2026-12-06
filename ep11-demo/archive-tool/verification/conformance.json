@@ -1,0 +1,254 @@
+{
+  "controls": 62,
+  "passed": 62,
+  "tests": [
+    {
+      "test": "exact vertices, retained original values",
+      "status": "PASS"
+    },
+    {
+      "test": "exact work for square",
+      "status": "PASS"
+    },
+    {
+      "test": "matched-codec fallback",
+      "status": "PASS"
+    },
+    {
+      "test": "receipt constant size",
+      "status": "PASS"
+    },
+    {
+      "test": "strict negative direction",
+      "status": "PASS"
+    },
+    {
+      "test": "strict positive direction",
+      "status": "PASS"
+    },
+    {
+      "test": "exact tie",
+      "status": "PASS"
+    },
+    {
+      "test": "admitted interval terminal",
+      "status": "PASS"
+    },
+    {
+      "test": "nonzero terminal bound",
+      "status": "PASS"
+    },
+    {
+      "test": "overlapping intervals abstain",
+      "status": "PASS"
+    },
+    {
+      "test": "admitted interval net",
+      "status": "PASS"
+    },
+    {
+      "test": "admitted interval reference",
+      "status": "PASS"
+    },
+    {
+      "test": "mismatched x_unit",
+      "status": "PASS"
+    },
+    {
+      "test": "mismatched f_unit",
+      "status": "PASS"
+    },
+    {
+      "test": "mismatched comparison_basis",
+      "status": "PASS"
+    },
+    {
+      "test": "mismatched force_zero",
+      "status": "PASS"
+    },
+    {
+      "test": "mismatched orientation",
+      "status": "PASS"
+    },
+    {
+      "test": "same record identity",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong receipt",
+      "status": "PASS"
+    },
+    {
+      "test": "modified receipt digest",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong expected source",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong expected context",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong expected profile",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong expected policy",
+      "status": "PASS"
+    },
+    {
+      "test": "modified original",
+      "status": "PASS"
+    },
+    {
+      "test": "invalid context",
+      "status": "PASS"
+    },
+    {
+      "test": "reject duplicate",
+      "status": "PASS"
+    },
+    {
+      "test": "reject unordered",
+      "status": "PASS"
+    },
+    {
+      "test": "reject negative",
+      "status": "PASS"
+    },
+    {
+      "test": "reject out-of-range",
+      "status": "PASS"
+    },
+    {
+      "test": "reject floating",
+      "status": "PASS"
+    },
+    {
+      "test": "reject missing anchor",
+      "status": "PASS"
+    },
+    {
+      "test": "reject failed shape/energy",
+      "status": "PASS"
+    },
+    {
+      "test": "constant range",
+      "status": "PASS"
+    },
+    {
+      "test": "zero work",
+      "status": "PASS"
+    },
+    {
+      "test": "too short",
+      "status": "PASS"
+    },
+    {
+      "test": "over limit",
+      "status": "PASS"
+    },
+    {
+      "test": "NaN",
+      "status": "PASS"
+    },
+    {
+      "test": "Inf",
+      "status": "PASS"
+    },
+    {
+      "test": "truncated gzip",
+      "status": "PASS"
+    },
+    {
+      "test": "trailing payload",
+      "status": "PASS"
+    },
+    {
+      "test": "wrong format",
+      "status": "PASS"
+    },
+    {
+      "test": "oversized decompression",
+      "status": "PASS"
+    },
+    {
+      "test": "invalid declared length",
+      "status": "PASS"
+    },
+    {
+      "test": "boolean count",
+      "status": "PASS"
+    },
+    {
+      "test": "false metrics",
+      "status": "PASS"
+    },
+    {
+      "test": "zero denominator",
+      "status": "PASS"
+    },
+    {
+      "test": "noncanonical ratio",
+      "status": "PASS"
+    },
+    {
+      "test": "false extrema",
+      "status": "PASS"
+    },
+    {
+      "test": "duplicate metadata field",
+      "status": "PASS"
+    },
+    {
+      "test": "duplicate stored index",
+      "status": "PASS"
+    },
+    {
+      "test": "changed retained value",
+      "status": "PASS"
+    },
+    {
+      "test": "old receipt with changed data",
+      "status": "PASS"
+    },
+    {
+      "test": "full identity fallback",
+      "status": "PASS"
+    },
+    {
+      "test": "CLI issue A",
+      "status": "PASS"
+    },
+    {
+      "test": "CLI issue B",
+      "status": "PASS"
+    },
+    {
+      "test": "CLI verify",
+      "status": "PASS"
+    },
+    {
+      "test": "CLI compare trusted",
+      "status": "PASS"
+    },
+    {
+      "test": "CLI requires explicit receipt trust",
+      "status": "PASS"
+    },
+    {
+      "test": "CLI decode not verification",
+      "status": "PASS"
+    },
+    {
+      "test": "display labels interpolated rows",
+      "status": "PASS"
+    },
+    {
+      "test": "CLI no overwrite",
+      "status": "PASS"
+    }
+  ]
+}
