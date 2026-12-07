@@ -1,0 +1,74 @@
+file,source_sha256,scope,row_begin_0,row_end_0,rows,reason
+experimental/data/BB/4x4x14-NHT/spec03.csv,6747a298ed2600ffa562feb215c51860a23862d7e8c7c5351f857dc72516327b,startup-rows,0,55,56,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/BB/4x4x14-NHT/spec03.csv,6747a298ed2600ffa562feb215c51860a23862d7e8c7c5351f857dc72516327b,terminal-rows,42356,46572,4217,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/BB/4x4x38-NHT/spec08.csv,de9b03c21d4e78ec810c80d7001de78549e89922ecce6c2d7fb2bee4e65d3abd,startup-rows,0,46,47,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/BB/4x4x38-NHT/spec08.csv,de9b03c21d4e78ec810c80d7001de78549e89922ecce6c2d7fb2bee4e65d3abd,terminal-rows,77304,83708,6405,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/BB/4x4x516-NHT/spec02.csv,b987ec847d3ff87ec02b2f174a6b31ce083002d3fb92b2d0924c692aa78b8600,startup-rows,0,37,38,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/BB/4x4x516-NHT/spec02.csv,b987ec847d3ff87ec02b2f174a6b31ce083002d3fb92b2d0924c692aa78b8600,terminal-rows,39413,42837,3425,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/BB/5x5x38-NHT/spec04.csv,c7cbbf9ea3e4d93daa1853e3638b8878430e866ee9b8adf8e326ec750bb37d04,startup-rows,0,35,36,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/BB/5x5x38-NHT/spec04.csv,c7cbbf9ea3e4d93daa1853e3638b8878430e866ee9b8adf8e326ec750bb37d04,terminal-rows,39309,42694,3386,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/4x4x14-NHT/CNS_NHT25.csv,0b0fdeecabd15dee5307b270c2df64a74b793323e56db392f8b1841743b17f62,startup-rows,0,332,333,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/4x4x14-NHT/CNS_NHT25.csv,0b0fdeecabd15dee5307b270c2df64a74b793323e56db392f8b1841743b17f62,terminal-rows,3961,5370,1410,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/4x4x14-NHT/CNS_NHT26.csv,311593652ac028ccd44ce1b5150d79661322a7bfd1436a21fdd686feda920772,startup-rows,0,500,501,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/4x4x14-NHT/CNS_NHT26.csv,311593652ac028ccd44ce1b5150d79661322a7bfd1436a21fdd686feda920772,terminal-rows,6006,7707,1702,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/4x4x14-NHT/CNS_NHT27.csv,be59f0a18c10cb9183e0ddd9f49727c0ea36f7fdb95146bf769428e8ccad6712,whole-file,0,1492,1493,single ramp r=0; no paired-ramp window
+experimental/data/CNS/4x4x38-NHT/CNS_NHT02.csv,a8da69d4eeac93ffd700ed9d06911d347d6cc89a431c8f3b5956d59b63908aa6,startup-rows,0,1876,1877,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/4x4x38-NHT/CNS_NHT02.csv,a8da69d4eeac93ffd700ed9d06911d347d6cc89a431c8f3b5956d59b63908aa6,terminal-rows,7338,12914,5577,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/4x4x38-NHT/CNS_NHT03.csv,22f856338e6df020eaa1738a910fa5b8d5b419b2f731cc8599b805f4f2d251e7,whole-file,0,4015,4016,single ramp r=0; no paired-ramp window
+experimental/data/CNS/4x4x38-NHT/CNS_NHT05.csv,5d4c24c6f04246bc436bd128b2199df9b1e331c4d8a681ca302c6ccec8a393b0,startup-rows,0,941,942,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/4x4x38-NHT/CNS_NHT05.csv,5d4c24c6f04246bc436bd128b2199df9b1e331c4d8a681ca302c6ccec8a393b0,terminal-rows,5815,10018,4204,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/4x4x38-NHT/CNS_NHT06.csv,10d3e486ebde2f2272a6dbd96befbfbcb944358d306b903e4c183fb6e2cb3f89,startup-rows,0,1015,1016,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/4x4x38-NHT/CNS_NHT06.csv,10d3e486ebde2f2272a6dbd96befbfbcb944358d306b903e4c183fb6e2cb3f89,terminal-rows,9173,18930,9758,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/4x4x516-NHT/CNS_NHT21.csv,540b4c24bb113517328078a146c6507d312f203b920aecb4420496893eb3acdd,startup-rows,0,239,240,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/4x4x516-NHT/CNS_NHT21.csv,540b4c24bb113517328078a146c6507d312f203b920aecb4420496893eb3acdd,terminal-rows,2074,6372,4299,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/4x4x516-NHT/CNS_NHT23.csv,e253163dc85bb24ec45f36b0a2af6639804005f5fd2accfe1433351aa84dfc79,whole-file,0,5398,5399,single ramp r=0; no paired-ramp window
+experimental/data/CNS/4x4x516-NHT/CNS_NHT24.csv,082abc635686002e58117c1eb2cf48939aa8ceffa03e5a639e5672f8f9cae319,startup-rows,0,481,482,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/4x4x516-NHT/CNS_NHT24.csv,082abc635686002e58117c1eb2cf48939aa8ceffa03e5a639e5672f8f9cae319,terminal-rows,5068,7056,1989,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/5x5x38-NHT/CNS_NHT12.csv,6086a6e764cc09532dbedd745d5b74a405f0306ba020c8097e6861e150c1b55c,startup-rows,0,250,251,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/5x5x38-NHT/CNS_NHT12.csv,6086a6e764cc09532dbedd745d5b74a405f0306ba020c8097e6861e150c1b55c,terminal-rows,2086,3226,1141,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/5x5x38-NHT/CNS_NHT7.csv,0860da80343899da0cf266d785b879319dd1b4919feb9d7a43c26a227b2bb8ed,whole-file,0,4891,4892,single ramp r=0; no paired-ramp window
+experimental/data/CNS/5x5x38-NHT/CNS_NHT8.csv,daac1c91988b3ff6cd78a731c676893eb944775567e95ac2eb80c19434fb095f,startup-rows,0,486,487,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/5x5x38-NHT/CNS_NHT8.csv,daac1c91988b3ff6cd78a731c676893eb944775567e95ac2eb80c19434fb095f,terminal-rows,4148,6582,2435,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/CNS/5x5x38-NHT/CNS_NHT9.csv,185eddb3d2444278826dc4a4b66979b0cfe749975b81ec81ebf8c02538f5fb68,startup-rows,0,726,727,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/CNS/5x5x38-NHT/CNS_NHT9.csv,185eddb3d2444278826dc4a4b66979b0cfe749975b81ec81ebf8c02538f5fb68,terminal-rows,10037,12593,2557,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/GP/4x4x14-NHT/GP-NHT04.csv,37c7f05e80a990d737b710019fca05821bff93bc86e15d33967c39d709b4d9c3,startup-rows,0,245,246,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/GP/4x4x14-NHT/GP-NHT04.csv,37c7f05e80a990d737b710019fca05821bff93bc86e15d33967c39d709b4d9c3,terminal-rows,2080,8909,6830,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/GP/4x4x38-NHT/GP-NHT01.csv,8bab6d31334c698ada2bd5848c5d869bfe6680f283619d1b092f18aaa042f849,startup-rows,0,342,343,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/GP/4x4x38-NHT/GP-NHT01.csv,8bab6d31334c698ada2bd5848c5d869bfe6680f283619d1b092f18aaa042f849,terminal-rows,3106,4687,1582,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/GP/4x4x516-NHT/GP-NHT05.csv,da380122a7af7cc5c16c0b59c4e617b67803e212233084d6fd732c5f1a40ddb5,startup-rows,0,337,338,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/GP/4x4x516-NHT/GP-NHT05.csv,da380122a7af7cc5c16c0b59c4e617b67803e212233084d6fd732c5f1a40ddb5,terminal-rows,4001,8768,4768,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/GP/5x5x38-NHT/GP-NHT02.csv,024cd2d58c20d63eb92477d9b053cc5bd3e9d1dcaa04741a911c5e884a55caf1,whole-file,0,807,808,single ramp r=0; no paired-ramp window
+experimental/data/GP/5x5x38-NHT/GP-NHT06.csv,200e7e021eb31ae797fa29e985daf26b67d6471701184bcb8211ac608dbd3ad8,startup-rows,0,667,668,initial ramp r=0 precedes the fixed paired-ramp register
+experimental/data/GP/5x5x38-NHT/GP-NHT06.csv,200e7e021eb31ae797fa29e985daf26b67d6471701184bcb8211ac608dbd3ad8,terminal-rows,8002,11602,3601,no following ramp boundary for a complete registered pair; boundary row retained
+experimental/data/MC-C/4x4x14-NHT/SRC31.csv,39a0aa605629d64fa09fcb666a0c1cf81920b7cb4beffc4dec10a32bc97b2311,whole-file,0,33969,33970,stress-strain target; no force-displacement conversion
+experimental/data/MC-C/4x4x14-NHT/SRC32.csv,a7699ce00dc98e9994f52bab47f481c7286bd7f7201a50bbf112d732b16a4dc2,whole-file,0,28603,28604,stress-strain target; no force-displacement conversion
+experimental/data/MC-C/4x4x14-NHT/SRC33.csv,f21ed9c35e53be38d3e82a7089a9e0060ed739947701f0ff27cef92ffb2a573e,whole-file,0,16178,16179,stress-strain target; no force-displacement conversion
+experimental/data/MC-C/4x4x14-NHT/SRC34.csv,72b5a403e12e8aefce087aaf43ce9565a8d360c99a55f58751a7cf057f6c8601,whole-file,0,19736,19737,stress-strain target; no force-displacement conversion
+experimental/data/MC-C/4x4x38-NHT/SRC27.csv,55a3046bd7c4f2e6a3f29966c46044c341d5aa60dde847b1d6f3a74ce58be5ca,whole-file,0,16576,16577,stress-strain target; no force-displacement conversion
+experimental/data/MC-C/4x4x38-NHT/SRC28.csv,1c64d25d1bb63c58f7491b0582f4a6d6f4e7c068adae5ff9b8da5d3d6c4c1268,whole-file,0,28520,28521,stress-strain target; no force-displacement conversion
+experimental/data/MC-C/4x4x38-NHT/SRC29.csv,5e48c0d91b6311b59c74c8be15319f5e0f0f25fde59780d626759fbe9febe7a3,whole-file,0,50950,50951,stress-strain target; no force-displacement conversion
+experimental/data/MC-C/4x4x38-NHT/SRC30.csv,f62ca5bdd9f11ad4389125686248bb7a40d262aa5b45736ef2396b21beb2ce8c,whole-file,0,23574,23575,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x14-NHT/SRC09.csv,ac1ff9966b93bf565ad6f2d51e2ccc4483a51e93f4e823bf16dabd2d42ad7cbb,whole-file,0,27380,27381,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x14-NHT/SRC16.csv,760d5b9e208df7fd864e4920c98588c4640f622d3e2d315d035f267adbaa3761,whole-file,0,22380,22381,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x14-NHT/SRC17.csv,e92615eb2e2d62f886d10557e674c4c2eab67be68604b050f10e74073e94983b,whole-file,0,16562,16563,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x14-NHT/SRC18.csv,4b79d117e0f2326c39c58b3b68ef19c60fa185eb0adff8ba862f75a310731730,whole-file,0,21551,21552,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x14-NHT/SRC19.csv,e1e1d714fb3d9c0f18ae3944dbb14439f13c4712f828298fec81227da50c310f,whole-file,0,19956,19957,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x14-NHT/SRC20.csv,c0998aa792cd025da1d01b0f0bbe6c7f454b3888c0b7a2bf9850b542dd18a83f,whole-file,0,10272,10273,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x38-NHT/SRC11.csv,676d866b0d43def73c5c2cd9ead2332658e9dc44096db188dd9bccce1b96bc4e,whole-file,0,22383,22384,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x38-NHT/SRC12.csv,3ad49e48f0e0d06587be38a01541452dbfba2146783a8dc1566414dc6d2f4719,whole-file,0,9337,9338,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x38-NHT/SRC15.csv,b508c5c45c0295fb904238fab904207f64db5b5f655b4ebde92122ef643ebf85,whole-file,0,34363,34364,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x38-NHT/SRC2023.csv,2b40d1c28780c2ef18bd1fe47f06c8b5fcbe5fe52b188b43dcd44005eea94fd8,whole-file,0,70263,70264,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x38-NHT/SRC22.csv,96ea73b9d0a06cd6247e4c73813df056f6ac34a7717dbe5f1ab88412de3c3be3,whole-file,0,28520,28521,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x516-NHT/SRC23.csv,ecf9eabfce4d992d880e2cdba7936e20605982f09ebfa396e731aec1b3f826d6,whole-file,0,16461,16462,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x516-NHT/SRC24.csv,738525db851149e4dab0ec1f3fd36bc38df5d348e22ca6ff2c00d566f1569eb5,whole-file,0,5798,5799,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x516-NHT/SRC25.csv,0b4df71c80b854a2575aaed51385c96eb95474e5ced96885b427c6e5803e53f2,whole-file,0,19805,19806,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/4x4x516-NHT/SRC26.csv,edad0c00d51d7e644fdbf358487f8ac6f75e3cdb90d4a2b09d44e92d1de7ab81,whole-file,0,21716,21717,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC01.csv,d3fa30384488ea77be717e8a17a9cfcf16cecd4b69fc9c5b11b6af621c3f8ca0,whole-file,0,21868,21869,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC02.csv,a33110621c3795f24bc309bf3bf1b53241d2f499e23a9b2f89cdf4febae3868d,whole-file,0,33709,33710,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC03.csv,62afd0bd53230fae13abe9b3937d1016dbbc73feafea123edd4fc22146ad2103,whole-file,0,10590,10591,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC05.csv,882b10577dc96924a9b532cb5bae732074c6251f6f250f64aa36aebd9f907cb3,whole-file,0,21530,21531,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC06.csv,120d61e88f891b1ec39a7ecad45586f061935a97586336d5d24e188997e7fff1,whole-file,0,17603,17604,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC07.csv,75a681ca2383e85c4740e064ccd97c5397a04f6cf14b72280b14a9a82affe22e,whole-file,0,20561,20562,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC08.csv,0c2c79b251aa0dc9af426f97c295a36464f56e599185e2b96036493ca4b099c3,whole-file,0,28786,28787,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC36.csv,04724bca0bce9e7e6969bf8afc52f113ac3b5bfa39ba07bbf275f80632057d41,whole-file,0,28656,28657,stress-strain target; no force-displacement conversion
+experimental/data/MC-W/5x5x38-NHT/SRC37.csv,fb6411a436ffe6d2178cde9697b8d801e0327f7a73336b80c1e1fbecd187511b,whole-file,0,40386,40387,stress-strain target; no force-displacement conversion

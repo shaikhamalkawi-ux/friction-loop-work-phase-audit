@@ -1,0 +1,97 @@
+{
+  "status": "FINAL_FROZEN_PUBLIC_DERIVED_PAYLOAD",
+  "date": "2026-12-07",
+  "source_doi": "10.5281/zenodo.22087404",
+  "protocol_sha256": "c3898366959a0441a204e81b1e08cf6bbf1632002bf735c51fd7af24f1317204",
+  "measured_coordinate_arrays_in_public_payload": false,
+  "source_and_exact_archive_replay": "Provider data are downloaded by pinned SHA-256; public retained indices plus unchanged S20 code recreate exact archive bytes.",
+  "ai_assistance_disclosed": true,
+  "files": [
+    {
+      "path": "EXCLUSIONS.csv",
+      "bytes": 14467,
+      "sha256": "7ac042538725c5597efa3aab2f14fed4752bb46d9fac98c4a8dcca9eabbde2c5"
+    },
+    {
+      "path": "PROTOCOL.json",
+      "bytes": 4074,
+      "sha256": "c3898366959a0441a204e81b1e08cf6bbf1632002bf735c51fd7af24f1317204"
+    },
+    {
+      "path": "README.md",
+      "bytes": 13444,
+      "sha256": "010e2bc78ae7d4492e111cf0704184b1ff6d820cbc0532b1ffac91f9f7b6b43a"
+    },
+    {
+      "path": "SPECIMEN_REGISTER.csv",
+      "bytes": 3395,
+      "sha256": "7c626c707fa6d4ea8b10fc3f108b657f9e84b4392053de2301f7fae7cadb84fd"
+    },
+    {
+      "path": "WINDOW_REGISTER.csv",
+      "bytes": 53036,
+      "sha256": "c1d9474315d82862d008b8fbf72956c7fa267d3c5fa55445cbf4f335714df56d"
+    },
+    {
+      "path": "audit_ucsd_readonly.py",
+      "bytes": 14306,
+      "sha256": "83ae60b7804bb3f06bddd0c9b6c37df3b33a4c5b742b4bb9907a07373151072a"
+    },
+    {
+      "path": "fetch_source.py",
+      "bytes": 2283,
+      "sha256": "47aa30365c7b3b1589ed67521798fa48f98472d5c65fc5db46012b9f57746f11"
+    },
+    {
+      "path": "register_ucsd.py",
+      "bytes": 11155,
+      "sha256": "6c4e4b4f9f4a4ed361805375d1ebe14164036f85205c17605dabf73abe859165"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 44,
+      "sha256": "f78f4894daab4f5dba89e768bfc25f35c770c8e2074ee620c2dba5cd048426e9"
+    },
+    {
+      "path": "results/ENVIRONMENT.json",
+      "bytes": 632,
+      "sha256": "2691f098754411dfc050889f2546f7dba44675f161e63c5aff06ebea9e5d822f"
+    },
+    {
+      "path": "results/RESULTS.csv",
+      "bytes": 24330,
+      "sha256": "31feccf3812205635348c95fd7b657e893cc5a57be896c23c0a7d83aabd752e1"
+    },
+    {
+      "path": "results/RESULTS.jsonl",
+      "bytes": 956382,
+      "sha256": "6b9a126b1e8afec8cc63f10e39388a774c25bd4843aac09750c54dbf20e33f0b"
+    },
+    {
+      "path": "results/SUMMARY.json",
+      "bytes": 2404,
+      "sha256": "2c5f992a93bce6b0846fe4312de33d3fbacbf62989bad7e96fc9fbcce1e31c24"
+    },
+    {
+      "path": "results/UCSD_INDEPENDENT_AUDIT.json",
+      "bytes": 4275,
+      "sha256": "f575bde60cb1f40ce9d2fe15995ea7e24c424a901495e3eb3e1aacdf53f7f84a"
+    },
+    {
+      "path": "results/VERIFICATION.json",
+      "bytes": 972,
+      "sha256": "3cac95fe305445d6f8abdee786d452574e047846f19c50fd8479cbddaaba4f21"
+    },
+    {
+      "path": "run_ucsd_validation.py",
+      "bytes": 12271,
+      "sha256": "a2f785fbbe8ca848a42cdd607fdaa20367e9f338d10f0f29ac6acdb909802e24"
+    },
+    {
+      "path": "verify_results.py",
+      "bytes": 7197,
+      "sha256": "fda358a4ca953d6ef92da137dbfb630179371dc6645fdcb2c51d4cc943724a8b"
+    }
+  ],
+  "manifest_self_excluded": true
+}

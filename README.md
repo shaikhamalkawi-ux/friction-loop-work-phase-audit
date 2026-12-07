@@ -1,5 +1,12 @@
 # Friction-loop numerical-work phase audit (56H2B)
 
+## External public-data follow-up (7 December 2026)
+
+- [UCSD structural-steel archive test](external-validation/ucsd-2026/README.md): a frozen selection of 178 paired-ramp windows from 18 specimens in a separately acquired public programme. The unchanged S20 tool issued 178 exactly reverified numerical archives: 94 reduced and 84 full-size fallbacks. Aggregate same-envelope saving including receipts is 60.19%.
+- [Calibration and candidate-source review](external-validation/source-search/README.md): primary-source findings and independence/selection criteria. No inspected source establishes an independent physical curvature radius for the manuscript’s rigs.
+
+The UCSD windows are numerically closed stored polygons, not guaranteed physical cycles. None closes exactly in both coordinates, and the closing-edge contribution can dominate the net work. These results test the declared archive contract; they do not establish physical dissipation, friction-model validity or a new laboratory experiment by this project. This extension is separate from the frozen EP20 manuscript and uses the unchanged archive toolkit. Raw third-party coordinates are obtained from the provider, not redistributed here.
+
 ## EP20 reviewer materials and bounded codec study (7 December 2026)
 
 - [Reviewer entry point](reproducibility/ep20/README.md): complete compact arithmetic certificates for all 18,550 primary masks, executable verifiers, source locks and the archived PoliTO replay interface. This remains distinct from full reproduction of every empirical analysis from new provider downloads.

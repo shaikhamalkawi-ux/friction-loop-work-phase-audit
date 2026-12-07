@@ -1,0 +1,19 @@
+id,gate,required_evidence,closure_implication
+S01,Primary source identity,Provider archive DOI/version and licence plus file manifest,Reproducible external source
+S02,Not previously analysed,Compare provider experiment/rig/specimen/session and raw member hashes with current source registry,New programme or explicitly narrower new recording
+S03,Paired channels,Ordered paired force and displacement with channel meanings and units,Eligible recorded force-displacement target
+S04,Native representation,State provider processing and exact row selection; retain original and canonical array hashes,Locks numerical target
+S05,Timing and phase,Native ordering and timestamps or explicit normalized-index convention; synchronization documentation where available,Prevents physical-time/index-phase substitution
+S06,Cycle extraction,Provider labels or fixed metadata-based segmentation before scientific outcomes,Prevents favorable-loop selection
+S07,Closure,Explicit cyclic closing edge and anchor; report chord contribution if imposed,Prevents dissipation overclaim
+S08,Outcome-independent admission,No screening on curvature success errors or savings; log every exclusion and hold,Protects external evaluation
+S09,Dependence groups,Specimen recording session batch material and rig IDs where available,Honest denominators and grouped splits
+S10,Implementation domain,Native count finite coordinates nonzero reference work/ranges and fixed resource limits,Unsupported cases remain logged holds
+S11,Calibration traceability,Certificate quantities conditions uncertainty coverage factor and dates linked to actual apparatus,Supports only documented metrology claim
+S12,R78 prerequisites,Positive stabilized Jenkins/Iwan membership path domain independent K and mismatch/displacement treatment,Required before constitutive envelope claim
+S13,R79 prerequisites,Filter family/order/pole bound cyclic initial state independent input cap and affine decomposition,Required before acquisition envelope claim
+S14,Hard versus probabilistic bounds,Distinguish deterministic support from standard uncertainty nominal capacity and coverage intervals,Prevents invalid deterministic certificate
+S15,No data leakage,Freeze methods before new outcomes or separate development calibration and test by whole groups,Out-of-sample evaluation
+S16,Negative evidence,Publish incompatibility precision failure numerical hold zero-target and full-retention fallback counts,Complete evaluation
+S17,Measurement semantics,Do not convert stress-strain to force-displacement without documented geometry; distinguish reconstructed values,Correct application scope
+S18,Claim scope,Archived physical data evaluation versus own new acquisition versus physical calibration,Prevents false gap closure

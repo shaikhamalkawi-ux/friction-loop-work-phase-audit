@@ -1,0 +1,52 @@
+# External evidence search: physical calibration and new laboratory-source data
+
+**Review date:** 7 December 2026. **Scope:** primary public repositories, articles and instrument documentation, checked against the existing EP20 source inventory. EP20 and its public code were not modified. This search did not acquire new laboratory measurements.
+
+## Decision
+
+**Two useful, previously unused public experimental programmes have been identified for external numerical validation: the Poincloux knitted-fabric data and the UCSD structural-steel data. No inspected source supplies the complete independent physical evidence required to adopt the R78 or R79 radius for those records or for an existing EP20 rig.** This is a result about the sources inspected, not a claim that no such evidence exists anywhere.
+
+The most productive immediate route is a separately versioned, fully reproducible external test of the recorded-work and complete-record retention methods. The two datasets can improve evidence of applicability across laboratories and materials. They must be described as published third-party experiments newly analysed by this project. They do not become experiments newly performed by the paper's authors.
+
+## Candidate evidence matrix
+
+| Candidate and primary source | What is available | Physical-radius assessment | Decision |
+|---|---|---|---|
+| **Poincloux knitted fabric**, [Zenodo 17075127](https://zenodo.org/records/17075127), second version, CC BY 4.0; [PRX article](https://journals.aps.org/prx/pdf/10.1103/PhysRevX.8.021075) | Clamped and sliding experiments with force, extension and time; associated stitch geometry. Methods identify an Instron 5965, 50 N load cell and separate tensile measurement of yarn modulus. | The paper discusses inter-yarn stick-slip and effective loading/unloading moduli. It does not establish the positive stabilized Jenkins/Iwan mixture of R78, a bound on total component stiffness, or R79's exact filter/input cap. No as-tested force-error certificate was found in the inspected article/README. | **Best friction-related new external numerical dataset.** Treat cycles from a recording as dependent. A load-cell capacity is not a curvature radius. |
+| **UCSD cold-formed steel**, [Zenodo 22087404](https://zenodo.org/records/22087404), v1, CC BY 4.0 | 55 specimen CSVs; 23 contain force–displacement and 32 contain stress–strain. Loading-ramp labels, geometry and a numerical constitutive implementation are supplied. README inspected directly in the downloaded archive. | Its constitutive model has J2 plasticity, nonlinear hardening and a memory surface. Separate coupon information may inform material parameters, but does not establish a component-stiffness upper bound, R78 class membership or acquisition-filter bounds. The README supplies no instrument-specific uncertainty budget. | **Best wider mechanical-hysteresis generalization.** Keep stress–strain coupons distinct from force–displacement component records; do not reinterpret all 55 as friction-loop specimens. |
+| **PTB dynamic sensor characterization**, [dataset DOI 10.7795/720.20181105](https://oar.ptb.de/resources/show/10.7795/720.20181105), CC BY 4.0; [primary article](https://jsss.copernicus.org/articles/7/577/2018/) | Public acceleration, displacement and force-sensor records, explicit synchronization and mass references. The ZIP was downloaded and its published SHA-256 verified. | This is a mass–spring–damper characterization, not the R79 two-cascade model. The article explicitly leaves a full measurement-uncertainty analysis for subsequent work. Its calibration belongs to that apparatus and cannot be transferred to EP20 rigs. | **Useful metrology reference and possible separate methods study; no current calibration closure.** |
+| **Cementitious-material/rock reciprocating abrasion**, [Mendeley x8x5csm2xg.2](https://data.mendeley.com/datasets/x8x5csm2xg/2), CC BY 4.0 | Representative force–displacement loops and processed cycle histories. | The repository explicitly excludes the complete high-frequency force–displacement archive and says its uncertainty intervals do not include sensor calibration or between-specimen uncertainty. | **Secondary candidate only.** The currently published subset is weaker than the two directly usable datasets above. No author contact was made. |
+| **Delft cyclic monopile tests**, [primary data article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13771754/), [dataset DOI](https://doi.org/10.4121/d04edde3-c05d-4818-9f64-bf1a2f3f86a6.v1) | Article describes 23 tests, named force/displacement sensors and continuous raw time series. | Soil–structure evolution is outside the demonstrated R78 model. No exact R79 filter/input-cap evidence was recovered. The dataset endpoint could not be inspected in this workstream; archive and dataset licence remain unverified here. | **Reserve lead.** Do not claim downloaded/validated or redistribute on the basis of article access alone. |
+| **Li et al. fretting apparatus**, [institutional record](https://iris.polito.it/handle/11583/2838299), [article DOI](https://doi.org/10.1016/j.triboint.2020.106431) | Published apparatus and contact-stiffness identification method; institutional record identifies an open author manuscript. | The force measured by the load cell includes more than the target interface contribution. No reusable raw dataset or independently bounded R78 parameter set was located in this search. Local PDF retrieval returned HTTP 403. | **Methodological source, not an admitted new dataset or calibration.** |
+
+## Why the physical-radius claim remains open
+
+R78 requires independent support for the applicable stabilized positive Jenkins/Iwan class, the total initial-stiffness cap, the prescribed path and a defensible error allowance. A Young's modulus, fitted stiffness or geometry drawing alone does not establish all of these. The model has to describe the force and displacement actually paired in the archived target.
+
+R79 requires the actual admitted acquisition map, periodic steady-state condition, native-grid convention, affine decomposition and an independently justified input-energy cap. A capacity label, sample rate, smooth-looking signal or generic low-pass-filter description does not supply those conditions. The finite-record bound must be frozen before the hidden evaluation forces are used.
+
+Manufacturer specifications are useful context but require the correct transducer, configuration, valid range and as-tested calibration link. For example, Instron's [force-calibration service](https://www.instron.com/en/service-and-support/services/types-of-calibrations/force-calibration/) and [accuracy explanation](https://www.instron.com/en/resources/blog/2013/september/what-do-load-measurement-accuracy-imply/) distinguish calibration and operating ranges. Those pages do not certify the particular historical load cell in a public dataset. PTB's [dynamic-force guideline](https://oar.ptb.de/resources/show/10.7795/550.20190507AEN) also distinguishes frequency-dependent characterization from static traceability.
+
+There is a mathematically valid alternative: define an intentionally filtered digital target with an exactly specified operator and externally fixed input domain. That would test a new digital information contract. It would not calibrate the original unfiltered force record or prove physical dissipation. It should therefore remain a separate research direction, not a workaround for the current evidence gap.
+
+## Existing evidence was not counted again
+
+The following programmes are already in EP20 and were excluded from the “new external dataset” category: Imperial/PoliTO round robin `10.17632/gy587m7gx7.1`; EUCENTRE felt `10.60756/euc-ubsy26g318`; Hannover `10.25835/66r5bbkq`; pinned ARTS recordings; bushing `10.5281/zenodo.14851317`.
+
+The recovered project reviews reinforce the same distinction. The prior ARTS apparatus sheet describes retrospective numerical multiplier transfer. The EUCENTRE evidence ledger reports setup descriptions but missing as-tested uncertainty, timebase and processing links. Phase 12 used expressly assumed gain/timing ranges. These internal reviews are not independent calibration measurements. Private testimony was not copied into this report.
+
+## Concrete next analysis
+
+1. Freeze dataset versions, source hashes, units, grouping, native ordering, cycle segmentation and closure conventions in an external-validation protocol. Preserve all native points and state whether a numerical closing edge is introduced.
+2. Run the unchanged complete-record verification/retention procedure on the selected new records, with exact source-referenced work as the numerical target. Preserve failures and full-retention outcomes. The data workstream is handling those downloads and inspections separately.
+3. If evaluating sparse-radius transfer, choose the multiplier only from the existing development evidence or a declared separate development group. An evaluation-record maximum, fitted residual or `sqrt(J_F)` is retrospective information and cannot establish an independent operating bound.
+4. Report independent programmes, specimens and recordings separately from repeated cycles, masks and offsets. A successful external replay supports the tested recorded-data use, not universal physical calibration.
+
+**Suggested honest wording:** “We added a reproducible external evaluation using published laboratory records from additional experimental programmes. These data extend the recorded-target evidence; independent physical calibration of the sparse-recovery radius remains unestablished.” This wording is conditional on the external evaluation actually being completed.
+
+## Work performed and local evidence
+
+- Reviewed the two new primary dataset records, the knitted-fabric primary paper and readme, and the complete UCSD archive README/inventory.
+- Downloaded the PTB ZIP: **39,674,686 bytes**, SHA-256 **`1e79f76466d233861e0e99fd1bd4a6fe9acbe941b1c29fbc11449559ae545819`**, exactly matching the publisher. Inspected its content guide and two raw acquisition headers. It contains seven scan files plus DIC results; no calibration closure was inferred from file integrity.
+- Stored the PTB acquisition receipt and archive inventory in `PTB_ACQUISITION_RECEIPT.json`; extracted documentation in `PTB_CONTENT.txt` and acquisition-header text files.
+- No experiments were executed, no source-data corrections were made, and no frozen manuscript or public repository was changed by this workstream.

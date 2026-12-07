@@ -1,0 +1,124 @@
+{
+  "status": "PASS_WITH_DECLARED_SCOPE",
+  "independent_audit": "Separate AI workstream; not external human validation",
+  "method": "Independent original-source metadata and exact original/retained polygon calculations, ledger inequalities and reaggregation; no scientific proposal reruns or production-code imports",
+  "protocol_sha256": "c3898366959a0441a204e81b1e08cf6bbf1632002bf735c51fd7af24f1317204",
+  "result_ledger_sha256": "6b9a126b1e8afec8cc63f10e39388a774c25bd4843aac09750c54dbf20e33f0b",
+  "source_files": 55,
+  "included_specimens": 18,
+  "whole_file_exclusions": 37,
+  "stress_strain_exclusions": 32,
+  "monotonic_exclusions": 5,
+  "included_windows": 178,
+  "selected_rows": 262809,
+  "unique_selected_rows": 262649,
+  "shared_boundary_rows": 160,
+  "minimum_window_n": 140,
+  "maximum_window_n": 14396,
+  "total": {
+    "archive_plus_receipt_bytes": 1489328,
+    "byte_saving_fraction": 0.6019370092461775,
+    "failed": 0,
+    "fallback_counts": {
+      "full-smaller-or-equal": 84,
+      "reduced-smaller": 94
+    },
+    "full_archive_plus_receipt_bytes": 3741438,
+    "full_retention": 84,
+    "input_pairs": 262809,
+    "issued": 178,
+    "proposal_counts": {
+      "bounded-edge-extended-proposal": 26,
+      "dense-extended": 152
+    },
+    "reduced": 94,
+    "retained_pairs": 84975,
+    "windows": 178
+  },
+  "by_type": {
+    "BB": {
+      "archive_plus_receipt_bytes": 1314740,
+      "byte_saving_fraction": 0.5174357594659105,
+      "failed": 0,
+      "fallback_counts": {
+        "full-smaller-or-equal": 84,
+        "reduced-smaller": 35
+      },
+      "full_archive_plus_receipt_bytes": 2724487,
+      "full_retention": 84,
+      "input_pairs": 198320,
+      "issued": 119,
+      "proposal_counts": {
+        "bounded-edge-extended-proposal": 25,
+        "dense-extended": 94
+      },
+      "reduced": 35,
+      "retained_pairs": 79522,
+      "windows": 119
+    },
+    "CNS": {
+      "archive_plus_receipt_bytes": 147904,
+      "byte_saving_fraction": 0.8078709717646815,
+      "failed": 0,
+      "fallback_counts": {
+        "reduced-smaller": 43
+      },
+      "full_archive_plus_receipt_bytes": 769816,
+      "full_retention": 0,
+      "input_pairs": 48883,
+      "issued": 43,
+      "proposal_counts": {
+        "bounded-edge-extended-proposal": 1,
+        "dense-extended": 42
+      },
+      "reduced": 43,
+      "retained_pairs": 5142,
+      "windows": 43
+    },
+    "GP": {
+      "archive_plus_receipt_bytes": 26684,
+      "byte_saving_fraction": 0.8920266251239202,
+      "failed": 0,
+      "fallback_counts": {
+        "reduced-smaller": 16
+      },
+      "full_archive_plus_receipt_bytes": 247135,
+      "full_retention": 0,
+      "input_pairs": 15606,
+      "issued": 16,
+      "proposal_counts": {
+        "dense-extended": 16
+      },
+      "reduced": 16,
+      "retained_pairs": 311,
+      "windows": 16
+    }
+  },
+  "closure_diagnostics": {
+    "exactly_closed_windows": 0,
+    "maximum_absolute_displacement_gap_inches": 0.7723800000000001,
+    "maximum_absolute_force_gap_kips": 38.67003719849717,
+    "maximum_closing_abs_over_abs_closed_work": 100.52644130959969,
+    "median_closing_abs_over_abs_closed_work": 0.04623496341867865
+  },
+  "maximum_admitted_errors": {
+    "actual_prefix_over_abs_work": 0.009905307181251016,
+    "conservative_prefix_over_abs_work": 0.009999060244783458,
+    "coordinate_force_over_range": 0.04572330333391669,
+    "coordinate_x_over_range": 0.019206067494770218,
+    "terminal_work_over_abs_work": 0.00974601438449013
+  },
+  "closure_counts_above_ratio": {
+    "1/20": 88,
+    "1": 17,
+    "10": 1
+  },
+  "limitations": [
+    "No newly conducted laboratory experiment or independent physical curvature calibration.",
+    "178 windows are dependent within 18 specimens; adjacent windows share a source boundary row.",
+    "Every window has a nonzero endpoint gap in at least one coordinate; numerical closing-edge work is not measured cycle dissipation.",
+    "Public ledger excludes coordinate arrays; reproducibility requires the pinned provider data.",
+    "Unsigned receipts bind bytes and declared context, not physical authenticity.",
+    "Byte accounting includes archive headers, retained pairs/indices and receipts, excludes common software and acquisition CSV/ZIP packaging."
+  ]
+}
