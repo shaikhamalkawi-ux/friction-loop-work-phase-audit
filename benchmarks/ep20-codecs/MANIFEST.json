@@ -1,0 +1,42 @@
+{
+  "README.md": {
+    "bytes": 8128,
+    "sha256": "ee60138c59db548beb41a0f8502a824386c28a78612f8e4f09367d7d72d60037"
+  },
+  "SOURCE_MANIFEST.csv": {
+    "bytes": 5992,
+    "sha256": "f03447564e7d2ca380ac3f48211aa9eba79475e3782aa6eec7a8a89ee6450712"
+  },
+  "requirements.txt": {
+    "bytes": 71,
+    "sha256": "e3852ec7f385ea3cb6f93b93174efdb8da1e0c9714ef3970294a8116b1bebb8c"
+  },
+  "results/CANDIDATES.csv": {
+    "bytes": 474141,
+    "sha256": "646ac33d7da597f57d7a940346d21fa6d8f74a5ef838f511ed8062e935bd34ba"
+  },
+  "results/PROTOCOL.json": {
+    "bytes": 1408,
+    "sha256": "e1b0e5d4343be30b237b1c4871f4ec4d074823d23b1bee05b48709c09ae05a04"
+  },
+  "results/QA.json": {
+    "bytes": 1038,
+    "sha256": "560440560d2e458d72c5b01d39044577d82a52a0f78958dd9893205a73f4f9bb"
+  },
+  "results/SELECTED.csv": {
+    "bytes": 10762,
+    "sha256": "546bcc64713ad43bbb231cd25bead2f076a87078705278503cdf4064b20a4d95"
+  },
+  "results/SUMMARY.csv": {
+    "bytes": 1149,
+    "sha256": "9779917346324cacba0e92de8809fe01a77e540a6e22f4ace281165b6e3719e8"
+  },
+  "run_benchmark.py": {
+    "bytes": 14298,
+    "sha256": "b1aaca8d5e5881353879e711436169afca1867a1ba8dc7e6543dbb28efbc59e1"
+  },
+  "verify_results.py": {
+    "bytes": 1640,
+    "sha256": "1dbd3618cea8a96680b366d8fa21fcda85bbec7713c43ecf3be26f91b6843420"
+  }
+}

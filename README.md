@@ -1,5 +1,13 @@
 # Friction-loop numerical-work phase audit (56H2B)
 
+## EP20 reviewer materials and bounded codec study (7 December 2026)
+
+- [Reviewer entry point](reproducibility/ep20/README.md): complete compact arithmetic certificates for all 18,550 primary masks, executable verifiers, source locks and the archived PoliTO replay interface. This remains distinct from full reproduction of every empirical analysis from new provider downloads.
+- [Matched codec study](benchmarks/ep20-codecs/README.md): 31 related processed PoliTO loops, 1,674 candidates and 155 selected outputs, with exact work, shape, native-prefix and extrema checks. Anchor-only and deterministic-extrema-repair codec wrappers are both reported. The repaired ZFP/SZ3 wrappers yield smaller files on this panel; no universal ranking is claimed. This exploratory extension does not replace R76 manuscript results.
+- [Independent calibration and laboratory protocol](protocols/independent-calibration/README.md): a concrete study specification and blank acquisition templates. It is not completed physical calibration or a new experiment.
+
+The current editorial title is *Certifying Recorded Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. Essential statements and evidence remain in the manuscript and supplement; this repository hosts executable materials. No third-party measurement arrays or private author-review documents are added here. The existing FrictionLab application is unchanged.
+
 ## EP11 companion (6 December 2026)
 
 ### FrictionLab App 2.0 — expanded browser research companion
@@ -12,7 +20,7 @@
 
 [Open the HTML/JavaScript application in your browser](https://shaikhamalkawi-ux.github.io/friction-loop-work-phase-audit/) — no Python installation or sign-in is required. [Deployment record](https://github.com/shaikhamalkawi-ux/friction-loop-work-phase-audit/actions/runs/47635918397). Colab is an optional reproducibility route, not the primary interface. Earlier deployment-status notes in the immutable EP11 companion snapshot describe its initial release, before Pages was activated.
 
-The current author-review manuscript is titled *Mathematical Certification of Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. [Public EP11 companion, code, examples and dataset links](ep11-demo/README.md) includes a small exact-rational demonstration and the selected complete-record archive toolkit. [Run the public Colab notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/friction-loop-work-phase-audit/blob/main/ep11-demo/friction_demo.ipynb) (sign in to execute). [Standalone browser app source](docs/index.html) can be downloaded and opened locally; GitHub Pages deployment succeeded on 6 December 2026. The demonstration is synthetic, not new experimental validation or a full empirical reproduction. The original historical V15–EP1 public phase-audit release follows below, preserved unchanged.
+The current author-review manuscript is titled *Certifying Recorded Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. [Public EP11 companion, code, examples and dataset links](ep11-demo/README.md) includes a small exact-rational demonstration and the selected complete-record archive toolkit. [Run the public Colab notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/friction-loop-work-phase-audit/blob/main/ep11-demo/friction_demo.ipynb) (sign in to execute). [Standalone browser app source](docs/index.html) can be downloaded and opened locally; GitHub Pages deployment succeeded on 6 December 2026. The demonstration is synthetic, not new experimental validation or a full empirical reproduction. The original historical V15–EP1 public phase-audit release follows below, preserved unchanged.
 
 Companion repository for the Lubricants Paper B study of numerical work estimated from sparsely retained force samples while recorded displacement remains available.
 
@@ -49,3 +57,4 @@ The archived derived-verification register reports **48,600 Imperial phase-score
 This public GitHub location does **not** itself grant a blanket software or dataset reuse license. Copyright, coauthor approval and data-source licensing must be addressed independently of repository visibility. The manuscript's author-review source files and original third-party raw recordings are excluded from the public companion material.
 
 **Citation:** Refer to the published paper once its final bibliographic metadata exist. Until then, use the full study title and repository URL; no permanent DOI is claimed.
+

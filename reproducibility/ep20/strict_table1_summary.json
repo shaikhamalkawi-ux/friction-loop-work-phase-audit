@@ -1,0 +1,22 @@
+{
+  "masks": 18550,
+  "panels": 8,
+  "groups_deleted": 130,
+  "all_8_panels_strict": true,
+  "all_130_deletions_strict": true,
+  "labels": {
+    "full": {
+      "unresolved": 0,
+      "resolved_mismatch": 0
+    },
+    "obs": {
+      "unresolved": 0,
+      "resolved_mismatch": 0
+    },
+    "eligible": {
+      "unresolved": 0,
+      "resolved_mismatch": 0
+    }
+  },
+  "scope": "S24 rational enclosures from binary64 stored arrays; exact decimal frozen T. Neither calibration validity nor physical work inferred. Strict aggregate inequalities computed on verified rows only; incomplete panels not certified."
+}

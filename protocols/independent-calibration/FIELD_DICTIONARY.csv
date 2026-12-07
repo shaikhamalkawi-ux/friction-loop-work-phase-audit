@@ -1,0 +1,72 @@
+table,field,type,definition
+LAB_RECORD_MANIFEST,record_id,string,Unique immutable record identifier.
+LAB_RECORD_MANIFEST,group_id,string,Independent grouping unit; no group crosses development/evaluation.
+LAB_RECORD_MANIFEST,partition,enum,"instrument_characterization, development, evaluation or declared_control."
+LAB_RECORD_MANIFEST,rig_id,string,Actual rig identifier.
+LAB_RECORD_MANIFEST,specimen_id,string,Actual specimen identifier; retain shared-specimen dependence.
+LAB_RECORD_MANIFEST,session_id,string,Actual acquisition session.
+LAB_RECORD_MANIFEST,acquisition_started_utc,datetime,Actual ISO-8601 UTC timestamp.
+LAB_RECORD_MANIFEST,actual_new_acquisition,boolean,True only for newly acquired physical data; false for archived reuse.
+LAB_RECORD_MANIFEST,operator_record_ref,path_or_uri,Actual acquisition/operator record; no inferred attestation.
+LAB_RECORD_MANIFEST,force_instrument_id,string,Actual force sensor and channel.
+LAB_RECORD_MANIFEST,displacement_instrument_id,string,Actual displacement sensor and channel.
+LAB_RECORD_MANIFEST,acquisition_system_id,string,Actual acquisition and shared-clock system.
+LAB_RECORD_MANIFEST,calibration_receipt_id,string,Completed calibration receipt; not the unfilled template.
+LAB_RECORD_MANIFEST,protocol_sha256,sha256,Protocol frozen for this evaluation.
+LAB_RECORD_MANIFEST,operating_condition_id,string,Predeclared condition linked to actual operating values.
+LAB_RECORD_MANIFEST,displacement_amplitude,number,Recorded controlled amplitude; unit declared separately.
+LAB_RECORD_MANIFEST,displacement_unit,string,Physical unit or exact archived native unit.
+LAB_RECORD_MANIFEST,cycling_rate_hz,number,"Cycling frequency, distinct from sample frequency."
+LAB_RECORD_MANIFEST,normal_load,number_or_blank,Actual load if applicable; explanation if not applicable.
+LAB_RECORD_MANIFEST,normal_load_unit,string_or_blank,Unit if normal load is applicable.
+LAB_RECORD_MANIFEST,force_unit,string,Force channel unit.
+LAB_RECORD_MANIFEST,native_count,integer,Native stored rows without silently resampling.
+LAB_RECORD_MANIFEST,phase_definition,string,normalized_index or explicit alternate definition.
+LAB_RECORD_MANIFEST,timestamps_available,boolean,Whether true original timestamps are retained.
+LAB_RECORD_MANIFEST,stabilization_rule_id,string,Predeclared measurable rule and result in acquisition log.
+LAB_RECORD_MANIFEST,force_zero_definition,string,Stored zero/offset convention.
+LAB_RECORD_MANIFEST,loop_orientation,string,Sign/orientation convention.
+LAB_RECORD_MANIFEST,cyclic_closure_definition,string,Precise closing edge or endpoint handling.
+LAB_RECORD_MANIFEST,processing_script_sha256,sha256,Identity of extraction/processing code.
+LAB_RECORD_MANIFEST,filter_spec_ref,path_or_uri,Actual acquisition/digital filter specification.
+LAB_RECORD_MANIFEST,raw_file_ref,path_or_uri,Original instrument/provider file.
+LAB_RECORD_MANIFEST,raw_file_sha256,sha256,Hash of original raw file.
+LAB_RECORD_MANIFEST,native_array_ref,path_or_uri,Exact ordered stored x/f/t array used by analysis.
+LAB_RECORD_MANIFEST,native_array_sha256,sha256,Hash of native target array.
+LAB_RECORD_MANIFEST,evaluation_sealed_utc,datetime_or_blank,Time full evaluation force data was sealed.
+LAB_RECORD_MANIFEST,exclusion_or_issue_code,string_or_blank,Predeclared issue or exclusion; no silent row deletion.
+LAB_RECORD_MANIFEST,disposition,enum,"included, invalid_predeclared, out_of_domain_control or pending."
+NATIVE_SIGNALS,record_id,string,Links to record manifest.
+NATIVE_SIGNALS,native_index,integer,Zero-based immutable native row order.
+NATIVE_SIGNALS,physical_time_s,number_or_blank,Original timestamp relative to declared origin; not invented from index.
+NATIVE_SIGNALS,normalized_index_phase,number,j/L for the declared cyclic native grid.
+NATIVE_SIGNALS,displacement,number,Stored native displacement in manifest units.
+NATIVE_SIGNALS,force,number,Stored native force in manifest units; withheld from sparse analyst unless queried.
+NATIVE_SIGNALS,quality_flag,string_or_blank,Actual instrument/processing flag; no inferred quality.
+BLIND_VALIDATION_RESULTS,record_id,string,Links to native record.
+BLIND_VALIDATION_RESULTS,group_id,string,Inherited independent group; masks remain nested.
+BLIND_VALIDATION_RESULTS,mask_id,string,Frozen mask identity.
+BLIND_VALIDATION_RESULTS,observed_native_indices,string,Semicolon separated sorted native indices.
+BLIND_VALIDATION_RESULTS,q,integer,Count of force observations supplied.
+BLIND_VALIDATION_RESULTS,radius,number,Actual fixed numerical radius used.
+BLIND_VALIDATION_RESULTS,radius_receipt_id,string,Locked model/radius receipt identifier.
+BLIND_VALIDATION_RESULTS,prediction_sha256,sha256,Prediction ledger identity sealed before unblinding.
+BLIND_VALIDATION_RESULTS,prediction_sealed_utc,datetime,Actual seal time.
+BLIND_VALIDATION_RESULTS,full_reference_unblinded_utc,datetime,Actual later unblinding time.
+BLIND_VALIDATION_RESULTS,section_status,enum,"nonempty, empty, numerical_hold or degenerate_hold."
+BLIND_VALIDATION_RESULTS,interval_lower,number_or_blank,Conservative work lower endpoint under stated model.
+BLIND_VALIDATION_RESULTS,interval_upper,number_or_blank,Conservative work upper endpoint under stated model.
+BLIND_VALIDATION_RESULTS,estimate,number_or_blank,Declared estimate; blank when unissued.
+BLIND_VALIDATION_RESULTS,conditional_relative_bound,number_or_blank,"Fraction, not percent; blank for undefined relative section."
+BLIND_VALIDATION_RESULTS,decision,enum,"certify, abstain or hold with explicit reason."
+BLIND_VALIDATION_RESULTS,abstention_or_hold_reason,string_or_blank,"Empty, zero crossing, insufficient precision, numerical or domain issue."
+BLIND_VALIDATION_RESULTS,full_reference_work,number,Computed after unblinding on exact native target.
+BLIND_VALIDATION_RESULTS,full_reference_energy_JF,number,"Complete-record minimum quotient energy, for retrospective membership."
+BLIND_VALIDATION_RESULTS,full_reference_member,boolean_or_hold,JF <= R^2 with declared numerical verification.
+BLIND_VALIDATION_RESULTS,work_contained,boolean_or_hold,Whether exact native reference lies in issued section.
+BLIND_VALIDATION_RESULTS,actual_relative_error,number_or_blank,Abs(estimate-Wref)/abs(Wref); undefined at zero work.
+BLIND_VALIDATION_RESULTS,actual_absolute_error,number_or_blank,"Abs(estimate-Wref), units as work."
+BLIND_VALIDATION_RESULTS,wrong_issued_certificate,boolean_or_blank,True only for an issued certificate that violates its declared target.
+BLIND_VALIDATION_RESULTS,analysis_code_sha256,sha256,Version of assessment code.
+BLIND_VALIDATION_RESULTS,numerical_check_ref,path_or_uri,Exact enclosure or numerical guard receipt.
+BLIND_VALIDATION_RESULTS,disposition,string,Outcome including all original denominators and issues.

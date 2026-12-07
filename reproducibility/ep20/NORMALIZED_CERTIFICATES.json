@@ -1,0 +1,13 @@
+{
+  "rows": 18550,
+  "denominator": 1000000000000,
+  "rounding": "outward, exact integer division",
+  "original_ledger_sha256": "9b3108412953388c1f89ebad7fd2058ce24e66ae4462d8169eff6efed3f635f6",
+  "certificate_sha256": "3d62f8227e0976bd27f8e21c36d684f7f565d7025e3b935697777ee82fdd5aeb",
+  "definitions": {
+    "j": "J/R2",
+    "ell": "JF/R2",
+    "v": "abs(m)^2/(delta2*R2)"
+  },
+  "scope": "Ledger-level enclosure transformation, not source-array replay"
+}

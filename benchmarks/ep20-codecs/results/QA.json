@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "records": 31,
+  "candidates": 1674,
+  "selected": 155,
+  "selected_pass": 155,
+  "method_errors": 0,
+  "candidate_fidelity_rejections": 876,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "numba": "0.68.1",
+    "zfpy": "1.0.1.post0",
+    "pysz": "1.1.0"
+  },
+  "elapsed_seconds": 7.950366735458374,
+  "source_manifest_sha256": "f03447564e7d2ca380ac3f48211aa9eba79475e3782aa6eec7a8a89ee6450712",
+  "volume_sha256": "54a499b675a26ec57c8fa586b1e98668299394cf72ac9302b3bdee0b86c2205e",
+  "reference_tool_sha256": {
+    "archive69.py": "3048f696c58d93f53fd7f82ee9b460e98e08599874ce26bda06f20aa45761112",
+    "solver.py": "3eed9ce68198ed6e44749ed259a7ee6072f737956ff7bb80320e9ecb87c5c84a"
+  },
+  "interpretation": "31 dependent archived processed loops from three test groups; no prospective acquisition or physical guarantee; no QPET comparison",
+  "baseline_replaced": false
+}

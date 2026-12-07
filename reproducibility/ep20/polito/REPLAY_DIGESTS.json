@@ -1,0 +1,17 @@
+{
+  "strict_masks.csv": {
+    "bytes": 950937,
+    "sha256": "23f1b89611e204331027b153147271b76e4ff90d0ef6b903cc5ed00f5ac9cfad",
+    "byte_identical_to_r75": true
+  },
+  "strict_summary.json": {
+    "bytes": 922,
+    "sha256": "5ab9f522053dc991782ecfc6546cb09ed4faedb1df61de054d262442ec8bfbe1",
+    "byte_identical_to_r75": true
+  },
+  "strict_pairs.csv": {
+    "bytes": 514124,
+    "sha256": "77fdbb72573c51d6a05da98ff9d8e2308c100ab4b5774fa665078547a435fb99",
+    "byte_identical_to_r75": true
+  }
+}
