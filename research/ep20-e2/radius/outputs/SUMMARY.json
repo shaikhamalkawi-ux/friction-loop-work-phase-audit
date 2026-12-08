@@ -1,0 +1,23 @@
+{
+  "protocol_sha256": "f339a68e7d2ead9226d250b6449d2a63f3d0cc89312d2790b034449cb8d0c565",
+  "status": "PASS_EXACT_ALGEBRAIC_CONTROLS",
+  "meaning": "No empirical or physical calibration claim; nonvacuity is only for the frozen finite synthetic contract",
+  "counts": {
+    "operator_box_vertices": 768,
+    "exact_sections": 18,
+    "direct_work_intervals": 36,
+    "direct_filtered_nested": 18,
+    "direct_raw_nested": 18,
+    "reference_containment": 72,
+    "quantization_corner_bounds": 768
+  },
+  "decisions_5pct": {
+    "radius_filtered_5pct": 0,
+    "radius_bridge_raw_5pct": 0,
+    "direct_filtered_5pct": 1,
+    "direct_raw_5pct": 1
+  },
+  "cases": 18,
+  "no_omitted_cases": true,
+  "source": "Declared exact rational arrays in PROTOCOL.json; no external measurements"
+}

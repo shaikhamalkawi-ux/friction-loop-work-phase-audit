@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-08",
+  "queries": [
+    "cubic spline interpolation nonsmooth function bending energy kink asymptotic shifted grid",
+    "periodic cubic spline inverse matrix 4 1 1 square root 3 energy piecewise linear function",
+    "cubic spline interpolation absolute value bending energy half grid phase",
+    "\"spline\" \"absolute value\" \"energy\" interpolation",
+    "\"cubic spline\" \"corners\" \"energy\" interpolation",
+    "\"spline\" \"nonsmooth\" \"Sobolev\" interpolation norm divergence",
+    "kernel interpolation data outside native space native norm interpolant diverges",
+    "spline interpolation norm unbounded nonsmooth function rough data bending energy",
+    "Karvonen Wynne Tronarp Oates Särkkä maximum likelihood deterministic functions Sobolev norm interpolant 2020 roughness"
+  ],
+  "primary_sources": [
+    {
+      "title": "Adapting Cubic Hermite Splines to the Presence of Singularities Through Correction Terms",
+      "doi": "10.1007/s10915-023-02191-9",
+      "url": "https://link.springer.com/article/10.1007/s10915-023-02191-9",
+      "inspected": "Lemma1 Eq24, Theorem2, cited antecedents",
+      "ref": "turn895031826view0"
+    },
+    {
+      "title": "Maximum Likelihood Estimation and Uncertainty Quantification for Gaussian Process Approximation of Deterministic Functions",
+      "doi": "10.1137/20M1315968",
+      "url": "https://tskarvone.github.io/pdf/JUQ-2020.pdf",
+      "inspected": "Eq3.4, Proposition3.1, Propositions4.5-4.8, Theorem4.9",
+      "ref": "turn422985499view0"
+    },
+    {
+      "title": "Escaping the native space of Sobolev kernels by interpolation",
+      "arxiv": "2512.07262",
+      "url": "https://arxiv.org/html/2512.07262v1",
+      "inspected": "Abstract, Theorem5.6, references",
+      "ref": "turn326278606view0"
+    },
+    {
+      "title": "B-spline Signal Processing Part II",
+      "doi": "10.1109/78.193221",
+      "url": "https://bigwww.epfl.ch/publications/unser9302.pdf",
+      "inspected": "Publisher-author PDF page835, Eq2.5 inspected visually by web screenshot: b^3_1 inverse sequence sqrt(3)*(sqrt(3)-2)^|k|.",
+      "ref": "turn776328819view0"
+    }
+  ],
+  "boundary": "Bounded search. No equivalent full theorem found in inspected sources; not evidence of exhaustive worldwide priority."
+}

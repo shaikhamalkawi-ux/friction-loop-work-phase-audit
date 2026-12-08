@@ -1,0 +1,22 @@
+{
+  "status": "PASS_EXACT",
+  "L": 3,
+  "N": 9,
+  "shift": "1/2",
+  "x": [
+    "0",
+    "0",
+    "0"
+  ],
+  "f": [
+    "1",
+    "-1/2",
+    "-1/2"
+  ],
+  "energy": "45927/68",
+  "jump_distance_squared": "243/2",
+  "scaled_energy": "7*sqrt(3)/34",
+  "asymptotic_constant": "(sqrt(3)-1)/2",
+  "positive_gap": "-1/2 + 5*sqrt(3)/17",
+  "scope": "Does not contradict EP20; prevents finite-grid overstatement"
+}

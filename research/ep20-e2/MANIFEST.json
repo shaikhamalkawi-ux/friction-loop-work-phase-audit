@@ -1,0 +1,191 @@
+{
+  "files": [
+    {
+      "path": "research/ep20-e2/CLEAN_REPLAY.json",
+      "bytes": 2511,
+      "sha256": "15f4da0d3c9ab80de95266be59005536a5febe53eb4d628b369867fad1cfe9d3",
+      "git_blob_sha1": "d15dcdd8c3f89206e9afd23e6685ce7b88d7bcf4"
+    },
+    {
+      "path": "research/ep20-e2/README.md",
+      "bytes": 3675,
+      "sha256": "9a06b3191812603903cab6f551cb0cfe3c71e4154f8e9a455ca0186c56e1c28a",
+      "git_blob_sha1": "b80d95cf17a96bdb7c728562c4f6bfb920d9c36b"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/EXACT_PHASE_SCOPE_GUARD.json",
+      "bytes": 406,
+      "sha256": "65ebccbed0173189eb0d1bc5362859e983caed3468c8be260a11ad5def7ef818",
+      "git_blob_sha1": "ce781814291a2540a90e405ef9b4f7d6888e8df9"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/INDEPENDENT_MATH_CHECKS.json",
+      "bytes": 10480,
+      "sha256": "84323544136e903fb18b2e4fbe8967712ec80fc12c37adeb1749088c812c7b4d",
+      "git_blob_sha1": "4fc0dee041f359f5fbe5e864217382db7ed0abf0"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/INDEPENDENT_RADIUS_CHECKS.json",
+      "bytes": 5794,
+      "sha256": "2f9a02e627995a8dce2fba66c8696951ba42b56c67f3102357e701b4ca6c0aee",
+      "git_blob_sha1": "f7eb93eb6419df04324070a9f98887e540d5d825"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/INDEPENDENT_REVIEW.md",
+      "bytes": 15094,
+      "sha256": "b88d6df87f01162bdcce37b64f0256b34ea174f6fde7ab8b287e94ad2f9de68c",
+      "git_blob_sha1": "b41e3dbcc6fd3174723dbe8f49f11af7dc7b3c0b"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/SEARCH_REGISTER.json",
+      "bytes": 2287,
+      "sha256": "a7001b4f204b14fde444470cd4ce00e846b3c2cc559fb7e92f7268db235129fc",
+      "git_blob_sha1": "22da7ad27ebd0d9feeb822912a523961b6b6d9bf"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/check_exact_phase_scope.py",
+      "bytes": 1278,
+      "sha256": "d572d68cc1de3573325ec81e80a54cc78d0e0dfd45df1d7f843f19d4227c4d96",
+      "git_blob_sha1": "d8b8730941f9b0e613e6af86a3a9128046d66e6c"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/check_mesh_and_bounds.py",
+      "bytes": 5577,
+      "sha256": "ec97be7223b7052559ba5f8464c400bdfdc28430a32dc97a9f66edca78cc0ba7",
+      "git_blob_sha1": "dc6826e5ddf13f927216dcd1b53a6fde98f34c7a"
+    },
+    {
+      "path": "research/ep20-e2/independent_review/check_radius_independently.py",
+      "bytes": 3791,
+      "sha256": "c54084a702b342150e36a57108ab6434d8be71a03132b17584bb3e4cce296db4",
+      "git_blob_sha1": "59be8456719bff9f657ff3c1c212d33915b51f79"
+    },
+    {
+      "path": "research/ep20-e2/priority/CLAIM_BY_CLAIM_MATRIX.csv",
+      "bytes": 4459,
+      "sha256": "530308c3901e7ec8c446f820eefded9d52e8849e885cb08cdf01264d1931da29",
+      "git_blob_sha1": "78fb5c77b637e2b7941b596275274d52bf79f948"
+    },
+    {
+      "path": "research/ep20-e2/priority/FINDINGS_AR.md",
+      "bytes": 7544,
+      "sha256": "c83fd294aabffaba2aa85ee0ba2b74f9335cc201a008299e45ec1566b9a1cc98",
+      "git_blob_sha1": "e3b13167e4092a8bc997a97854ae5df072326242"
+    },
+    {
+      "path": "research/ep20-e2/priority/PRIMARY_SOURCE_MATRIX.csv",
+      "bytes": 7203,
+      "sha256": "16ad3b13f753ba8efb990e3f1ff055f907c88404e9250407c3d60ad2281bdb14",
+      "git_blob_sha1": "0f5bd57979c3eb57c97bac96d60c320a213d2d78"
+    },
+    {
+      "path": "research/ep20-e2/priority/PRIMARY_SOURCE_REGISTER.json",
+      "bytes": 10541,
+      "sha256": "69b9358cfbc7d985b78c5480b5742ec2f4dee1278c840c4f5d5a55fa07ba2527",
+      "git_blob_sha1": "2c4f79b7e1edcef62d53e34f6d447a355cc62b3c"
+    },
+    {
+      "path": "research/ep20-e2/priority/PRIORITY_COMMITTEE_REPORT.md",
+      "bytes": 12404,
+      "sha256": "d42fed0ff0f90bbaf65b1da4bab12bfa334c2ba2897370d08ae450012474c4bd",
+      "git_blob_sha1": "7edee5386d9f1a3237dbac47667e9ea03b507a1d"
+    },
+    {
+      "path": "research/ep20-e2/priority/SEARCH_LOG.json",
+      "bytes": 7035,
+      "sha256": "da11051df945eeee4b7ee9874df1b192c2ebf15a52af3c7c0333f92350ee277c",
+      "git_blob_sha1": "4c7e6e891167d217ab14cf15fb8b56c7142d1c69"
+    },
+    {
+      "path": "research/ep20-e2/radius/C1_FINDINGS_AR.md",
+      "bytes": 9478,
+      "sha256": "dcf29aee3ac40ae6210cc67a2cbe094cd9f39c42a63fd24ed6134b29994daee1",
+      "git_blob_sha1": "e5ec50d884a17681cf0826f8fe0f65542f8a5cf6"
+    },
+    {
+      "path": "research/ep20-e2/radius/C1_INDEPENDENT_RADIUS_REPORT.md",
+      "bytes": 18622,
+      "sha256": "68ae6c5f77d882d5092679d41ecb132396e99a87335eee2417675916066851c5",
+      "git_blob_sha1": "f134aaecc291a7635e5d31ebc81e6f439f5fdba7"
+    },
+    {
+      "path": "research/ep20-e2/radius/CONSTRUCTED_RECEIPT_EXAMPLE.json",
+      "bytes": 1253,
+      "sha256": "230d43d2eabf3b919cca2391fb4a3d8da2503da18109f7b69292539838452c06",
+      "git_blob_sha1": "c26121d0e9e5a9bf1bdf87f6e9e481a12d1f17ef"
+    },
+    {
+      "path": "research/ep20-e2/radius/PROTOCOL.json",
+      "bytes": 2238,
+      "sha256": "f339a68e7d2ead9226d250b6449d2a63f3d0cc89312d2790b034449cb8d0c565",
+      "git_blob_sha1": "74b2c37cc7faecef4051086fbad6b465b1e8945e"
+    },
+    {
+      "path": "research/ep20-e2/radius/PROTOCOL.sha256",
+      "bytes": 80,
+      "sha256": "7b0dc5f1da7d44f606310f95d4ba45e8624805dfe27a5d33c6fabd2e28779b5e",
+      "git_blob_sha1": "ba15aa0dbd124e25e14da4e8e91bb03ab6d76ae8"
+    },
+    {
+      "path": "research/ep20-e2/radius/README.md",
+      "bytes": 1498,
+      "sha256": "a4720dee30d0f441029d279cd16fdf70f59b7457213693f2213df47aa4352d80",
+      "git_blob_sha1": "798f32ee5929d1eebdeac15d1f46be1d6908019f"
+    },
+    {
+      "path": "research/ep20-e2/radius/REAL_DEVICE_RECEIPT_TEMPLATE.json",
+      "bytes": 870,
+      "sha256": "0f3c75dbbf775da93f231327b96095e06c2d53619303e1eba9ab11484af0ac87",
+      "git_blob_sha1": "de64d0b85a5821b618403dbeddf2bdbb41b4c5a7"
+    },
+    {
+      "path": "research/ep20-e2/radius/SOURCES.json",
+      "bytes": 4044,
+      "sha256": "88b5f0702e4690c0026d614ce34ce22fa512bd935d4fd8031be9d24ba571db61",
+      "git_blob_sha1": "08cdc0ff983bb8019bf2e4aeab1b21c55d39331f"
+    },
+    {
+      "path": "research/ep20-e2/radius/operational_gate.py",
+      "bytes": 7093,
+      "sha256": "56e406dc428dc9325918f16c5abaffc5d02214f505ae6308a9aefcb45c084dac",
+      "git_blob_sha1": "107297715d1ee231a4e1b99b481ec941a16ce5af"
+    },
+    {
+      "path": "research/ep20-e2/radius/outputs/EXACT_CONTROLS.csv",
+      "bytes": 3381,
+      "sha256": "c736295d724b82ea9f613f36711cd525a6b1f5807e13588a9b56945112aba033",
+      "git_blob_sha1": "0efae279a648dc648c6c20404a06890441c43f39"
+    },
+    {
+      "path": "research/ep20-e2/radius/outputs/GATE_CONTROLS.json",
+      "bytes": 6090,
+      "sha256": "423c5684d7188f6cad46ca39131236de87194301bc5114323529782814fc1a95",
+      "git_blob_sha1": "55d0b1f990fd2f84bc300593a3b042ec7e966328"
+    },
+    {
+      "path": "research/ep20-e2/radius/outputs/OPERATOR_BOUNDS.json",
+      "bytes": 4721,
+      "sha256": "65191e14969245bd81891935044ae9d65f77b4dcbdae1ee42719e80d4b9fd170",
+      "git_blob_sha1": "611d5a4c20327f3ada75375fae4784079837901b"
+    },
+    {
+      "path": "research/ep20-e2/radius/outputs/SUMMARY.json",
+      "bytes": 782,
+      "sha256": "9e6e34d2bb278af1c9c6c47c4688c95c2f6cc71c240fa1e912e4f02306d45066",
+      "git_blob_sha1": "65db0b5f9b75a92b131e151e579af81a47510374"
+    },
+    {
+      "path": "research/ep20-e2/radius/run_exact_controls.py",
+      "bytes": 8014,
+      "sha256": "04ed6ff45f780b674a2c0651928d6fa55be9703b7d495d53d732ae020b02d6dd",
+      "git_blob_sha1": "3dd31dfca07720a9ca1abb76dc89862c7c476cf1"
+    },
+    {
+      "path": "research/ep20-e2/requirements.txt",
+      "bytes": 41,
+      "sha256": "f7308e5b60ea62603b458da5fadbb55614b46fbb4d083200fa2cc9843085ceef",
+      "git_blob_sha1": "78c2682d1fdc56a8767108e152b95ce1af0e464e"
+    }
+  ],
+  "scope": "public derived materials only"
+}

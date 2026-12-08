@@ -1,0 +1,170 @@
+{
+  "controls": [
+    {
+      "case": "constructed_exact_control",
+      "expected": "READY_FOR_RECORDED_NUMERICAL_CHECK",
+      "status": "READY_FOR_RECORDED_NUMERICAL_CHECK",
+      "failures": [],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "missing_input_bound",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "missing_or_invalid_input_amplitude_bound"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "historical_maximum_as_bound",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "input_envelope_is_not_independent_deterministic_evidence"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "unknown_boundary",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "unknown_filter_boundary_or_state"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "unknown_operator",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "unknown_operator_mismatch"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "missing_quantization",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "missing_or_invalid_quantization_abs_bound"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "missing_arithmetic",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "missing_or_invalid_arithmetic_abs_bound"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "missing_model_mismatch",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "missing_or_invalid_model_mismatch_abs_bound"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "hidden_force_tuning",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "radius_depends_on_hidden_force_or_is_unknown"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "unverified_physical_target",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "physical_work_requires_separate_validated_measurement_model"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "missing_raw_work_bridge",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "missing_reviewed_raw_work_bridge"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "unreviewed_input_evidence",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "unreviewed_input_evidence_sha256"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "time_claim_without_mapping",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "unsupported_or_unjustified_phase_mapping"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "missing_direct_comparator",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "missing_direct_same_information_comparator"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    },
+    {
+      "case": "unbounded_initial_state",
+      "expected": "HOLD",
+      "status": "HOLD",
+      "failures": [
+        "missing_or_invalid_initial_state_bound"
+      ],
+      "work_certificate_issued": false,
+      "physical_calibration_established": false,
+      "scope": "receipt completeness only; external evidence truth and numerical precision require separate verification"
+    }
+  ],
+  "count": 15,
+  "status": "PASS_STRUCTURAL_CONTROLS",
+  "warning": "The allow-list contains constructed controls only; no real calibration approved."
+}

@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "clean_output_tree": true,
+  "runs": [
+    {
+      "script": "run_exact_controls.py",
+      "exit": 0,
+      "seconds": 2.027572090999456
+    },
+    {
+      "script": "operational_gate.py",
+      "exit": 0,
+      "seconds": 0.05083196299983683
+    },
+    {
+      "script": "check_radius_independently.py",
+      "exit": 0,
+      "seconds": 1.1435438749995228
+    },
+    {
+      "script": "check_mesh_and_bounds.py",
+      "exit": 0,
+      "seconds": 1.100275541000883
+    },
+    {
+      "script": "check_exact_phase_scope.py",
+      "exit": 0,
+      "seconds": 0.5001960660001714
+    }
+  ],
+  "output_parity": [
+    {
+      "file": "radius/outputs/OPERATOR_BOUNDS.json",
+      "byte_identical": true,
+      "sha256": "65191e14969245bd81891935044ae9d65f77b4dcbdae1ee42719e80d4b9fd170"
+    },
+    {
+      "file": "radius/outputs/EXACT_CONTROLS.csv",
+      "byte_identical": true,
+      "sha256": "c736295d724b82ea9f613f36711cd525a6b1f5807e13588a9b56945112aba033"
+    },
+    {
+      "file": "radius/outputs/SUMMARY.json",
+      "byte_identical": true,
+      "sha256": "9e6e34d2bb278af1c9c6c47c4688c95c2f6cc71c240fa1e912e4f02306d45066"
+    },
+    {
+      "file": "radius/outputs/GATE_CONTROLS.json",
+      "byte_identical": true,
+      "sha256": "423c5684d7188f6cad46ca39131236de87194301bc5114323529782814fc1a95"
+    },
+    {
+      "file": "radius/CONSTRUCTED_RECEIPT_EXAMPLE.json",
+      "byte_identical": true,
+      "sha256": "230d43d2eabf3b919cca2391fb4a3d8da2503da18109f7b69292539838452c06"
+    },
+    {
+      "file": "radius/REAL_DEVICE_RECEIPT_TEMPLATE.json",
+      "byte_identical": true,
+      "sha256": "0f3c75dbbf775da93f231327b96095e06c2d53619303e1eba9ab11484af0ac87"
+    },
+    {
+      "file": "independent_review/INDEPENDENT_RADIUS_CHECKS.json",
+      "byte_identical": true,
+      "sha256": "2f9a02e627995a8dce2fba66c8696951ba42b56c67f3102357e701b4ca6c0aee"
+    },
+    {
+      "file": "independent_review/INDEPENDENT_MATH_CHECKS.json",
+      "byte_identical": true,
+      "sha256": "84323544136e903fb18b2e4fbe8967712ec80fc12c37adeb1749088c812c7b4d"
+    },
+    {
+      "file": "independent_review/EXACT_PHASE_SCOPE_GUARD.json",
+      "byte_identical": true,
+      "sha256": "65ebccbed0173189eb0d1bc5362859e983caed3468c8be260a11ad5def7ef818"
+    }
+  ],
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "scope": "New finite algebraic controls and proof-scope checks only. No laboratory or R76 empirical rerun."
+}

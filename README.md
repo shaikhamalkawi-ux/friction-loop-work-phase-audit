@@ -1,5 +1,10 @@
 # Friction-loop numerical-work phase audit (56H2B)
 
+## Radius and mathematical-positioning committees (8 December 2026)
+
+[EP20-E2 research dossier](research/ep20-e2/README.md) provides independent-radius derivations, raw-work transfer bounds, exact registered controls, operating-evidence receipts, and a closest-result literature comparison. The exact radius controls give 0/18 five-percent decisions; the direct bounded-input comparator gives 1/18. Physical calibration remains open and worldwide mathematical priority is not asserted. A separate implementation cross-check and nine-file clean replay are included. These are derived research materials; the R76 empirical results and public application are unchanged.
+
+
 ## External public-data follow-up (7 December 2026)
 
 - [UCSD structural-steel archive test](external-validation/ucsd-2026/README.md): a frozen selection of 178 paired-ramp windows from 18 specimens in a separately acquired public programme. The unchanged S20 tool issued 178 exactly reverified numerical archives: 94 reduced and 84 full-size fallbacks. Aggregate same-envelope saving including receipts is 60.19%.
@@ -64,4 +69,5 @@ The archived derived-verification register reports **48,600 Imperial phase-score
 This public GitHub location does **not** itself grant a blanket software or dataset reuse license. Copyright, coauthor approval and data-source licensing must be addressed independently of repository visibility. The manuscript's author-review source files and original third-party raw recordings are excluded from the public companion material.
 
 **Citation:** Refer to the published paper once its final bibliographic metadata exist. Until then, use the full study title and repository URL; no permanent DOI is claimed.
+
 

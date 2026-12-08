@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-08",
+  "scope": "Two web search engines, primary-source follow-up, backward/forward references; not MathSciNet/Zentralblatt subscription clearance or exhaustive global bibliography",
+  "queries": [
+    {
+      "id": "Q01",
+      "engine": "system1",
+      "query": "\"periodic cubic\" spline \"energy\" \"piecewise linear\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q02",
+      "engine": "system1",
+      "query": "\"spline\" \"sqrt{3}\" \"jump\" interpolation",
+      "recency_days": null
+    },
+    {
+      "id": "Q03",
+      "engine": "system1",
+      "query": "\"cubic spline\" \"shifted\" grid asymptotic energy",
+      "recency_days": null
+    },
+    {
+      "id": "Q04",
+      "engine": "system2",
+      "query": "Unser Aldroubi Eden B-spline signal processing part I 1993 interpolation pole sqrt 3",
+      "recency_days": null
+    },
+    {
+      "id": "Q05",
+      "engine": "system2",
+      "query": "\"cubic spline\" \"roughness\" \"piecewise linear\" energy",
+      "recency_days": null
+    },
+    {
+      "id": "Q06",
+      "engine": "system2",
+      "query": "\"spline interpolation\" \"nonsmooth\" \"Sobolev\" norm divergence",
+      "recency_days": null
+    },
+    {
+      "id": "Q07",
+      "engine": "system2",
+      "query": "\"periodic\" \"cubic spline\" \"circulant\" \"inverse\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q08",
+      "engine": "system1",
+      "query": "\"spline\" \"kink\" \"energy\" interpolation",
+      "recency_days": null
+    },
+    {
+      "id": "Q09",
+      "engine": "system1",
+      "query": "\"cubic spline\" \"jump\" \"norm\" asymptotic",
+      "recency_days": null
+    },
+    {
+      "id": "Q10",
+      "engine": "system1",
+      "query": "\"spline\" \"sqrt(3)\" \"energy\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q11",
+      "engine": "system2",
+      "query": "\"cubic spline\" \"slope discontinuity\" energy",
+      "recency_days": null
+    },
+    {
+      "id": "Q12",
+      "engine": "system2",
+      "query": "\"spline interpolation\" \"derivative discontinuities\" asymptotic",
+      "recency_days": null
+    },
+    {
+      "id": "Q13",
+      "engine": "system2",
+      "query": "\"periodic spline\" \"bending energy\" refinement",
+      "recency_days": null
+    },
+    {
+      "id": "Q14",
+      "engine": "system2",
+      "query": "\"spline\" \"discontinuous derivative\" \"norm\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q15",
+      "engine": "system1",
+      "query": "spline interpolation corner singularity asymptotic derivatives energy uniform grid",
+      "recency_days": null
+    },
+    {
+      "id": "Q16",
+      "engine": "system1",
+      "query": "\"spline\" \"phase\" \"sqrt\" \"energy\" interpolation",
+      "recency_days": null
+    },
+    {
+      "id": "Q17",
+      "engine": "system1",
+      "query": "\"cubic\" \"spline\" \"sqrt{3}-1\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q18",
+      "engine": "system1",
+      "query": "\"Holladay\" \"smoothest curve\" 1957",
+      "recency_days": null
+    },
+    {
+      "id": "Q19",
+      "engine": "system1",
+      "query": "\"Estimation of Linear Functionals on Sobolev Spaces\" author",
+      "recency_days": null
+    },
+    {
+      "id": "Q20",
+      "engine": "system1",
+      "query": "\"Asymptotic expansions for interpolating periodic splines\" Lucas pdf",
+      "recency_days": null
+    },
+    {
+      "id": "Q21",
+      "engine": "system2",
+      "query": "\"cubic spline\" \"Gibbs\" \"sqrt\" Zhang Martin 1997",
+      "recency_days": null
+    },
+    {
+      "id": "Q22",
+      "engine": "system2",
+      "query": "\"On band circulant matrices\" Dubeau pdf",
+      "recency_days": null
+    },
+    {
+      "id": "Q23",
+      "engine": "system2",
+      "query": "\"Periodic splines\" \"energy\" \"jump\" asymptotic",
+      "recency_days": null
+    },
+    {
+      "id": "Q24",
+      "engine": "system2",
+      "query": "\"kernel interpolants\" \"norm\" \"diverges\" native space",
+      "recency_days": null
+    },
+    {
+      "id": "Q25",
+      "engine": "system2",
+      "query": "\"interpolation\" \"native space\" \"unbounded\" norms Schaback",
+      "recency_days": null
+    },
+    {
+      "id": "Q26",
+      "engine": "system2",
+      "query": "\"spline\" \"energy grows\" interpolation",
+      "recency_days": null
+    },
+    {
+      "id": "Q27",
+      "engine": "system2",
+      "query": "\"spline\" \"bending energy\" \"h\" singularity",
+      "recency_days": null
+    },
+    {
+      "id": "Q28",
+      "engine": "system1",
+      "query": "\"Escaping the native space of Sobolev kernels by interpolation\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q29",
+      "engine": "system1",
+      "query": "\"kernel interpolation\" \"native space\" \"norms tend\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q30",
+      "engine": "system1",
+      "query": "\"kernel\" \"interpolants\" \"norm\" \"unbounded\" \"Schaback\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q31",
+      "engine": "system1",
+      "query": "\"Dubeau\" \"Savoie\" \"468\" \"479\" spline pdf",
+      "recency_days": null
+    },
+    {
+      "id": "Q32",
+      "engine": "system1",
+      "query": "\"Développements asymptotiques\" \"splines\" pdf",
+      "recency_days": null
+    },
+    {
+      "id": "Q33",
+      "engine": "system1",
+      "query": "\"Lucas\" \"1051\" \"1066\" spline pdf",
+      "recency_days": null
+    },
+    {
+      "id": "Q34",
+      "engine": "system1",
+      "query": "\"spline\" \"curvature energy\" refinement",
+      "recency_days": 730
+    },
+    {
+      "id": "Q35",
+      "engine": "system1",
+      "query": "\"spline\" \"phase envelope\"",
+      "recency_days": 730
+    },
+    {
+      "id": "Q36",
+      "engine": "system1",
+      "query": "\"optimal recovery\" \"polygonal work\"",
+      "recency_days": 730
+    },
+    {
+      "id": "Q37",
+      "engine": "system1",
+      "query": "\"spline\" \"0.366025\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q38",
+      "engine": "system1",
+      "query": "\"spline\" \"slope jumps\" \"energy\"",
+      "recency_days": null
+    },
+    {
+      "id": "Q39",
+      "engine": "system1",
+      "query": "\"piecewise linear\" \"minimum\" \"bending energy\" mesh",
+      "recency_days": null
+    }
+  ],
+  "additional_peer_input": "Independent reviewer located Karvonen et al.2020 through an orthogonal search; root and committee then opened original author manuscript. Not counted among39queries.",
+  "access_notes": [
+    "Primary-source open, find, screenshot and reference-chain actions are distinct from39search queries.",
+    "No exact predecessor established among inspected statements. Search absence is not proof of absence.",
+    "General search results included irrelevant pages; they were not treated as evidence.",
+    "Direct local downloads timed out and were cancelled; no local PDF completeness claim.",
+    "Lucas1982 and Dubeau–Savoie1989 full-text links led to access pages; publisherabstracts/referencesonly."
+  ]
+}

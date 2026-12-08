@@ -1,0 +1,93 @@
+{
+  "study": "56H2B C1 exact finite-operator closure controls",
+  "status": "internal protocol locked before generating outcomes; algebraic controls, not physical validation",
+  "native_count": 8,
+  "input_bound": "1",
+  "input_unit": "dimensionless recorded value",
+  "displacement": [
+    "0",
+    "1",
+    "3",
+    "2",
+    "0",
+    "-1",
+    "-2",
+    "-1"
+  ],
+  "operators": [
+    "identity",
+    "cyclic_two_cascade_r_1_2",
+    "zero_state_two_cascade_r_1_2"
+  ],
+  "drivers": {
+    "step": [
+      "1",
+      "1",
+      "1",
+      "-1",
+      "-1",
+      "-1",
+      "0",
+      "0"
+    ],
+    "nyquist": [
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1"
+    ],
+    "constant": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2",
+      "1/2"
+    ]
+  },
+  "masks": [
+    [
+      0,
+      2,
+      4,
+      6
+    ],
+    [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ]
+  ],
+  "radius_rule": "exact maximum native affine-quotient spline energy over all 256 input-box vertices, fixed per operator before drivers",
+  "direct_comparator": "exact bounded-input polytope vertex enumeration under same observed filtered native values; both filtered and original recorded work",
+  "bridging_budget": "A*norm((I-H).T*c,1), no hidden-force evaluation",
+  "quantization_error_control": "epsilon=1/256; exact box-corner tests, no physical interpretation",
+  "checks": [
+    "all box-corner energy upper bounds",
+    "sharp exact box-maximum radius",
+    "original-work distortion sharpness",
+    "direct filtered intervals nested in radius intervals",
+    "direct raw intervals nested in radius plus work-distortion intervals",
+    "all declared controls retained",
+    "constant/zero-work abstention",
+    "zero-state transient differs from cyclic assumption"
+  ],
+  "selection_policy": "no driver/operator/mask changes after outcome inspection; failures reported, no favorable-rate tuning",
+  "claims_excluded": [
+    "physical calibration",
+    "new laboratory data",
+    "empirical friction performance",
+    "new mathematics world priority",
+    "reduction in raw acquisition count",
+    "successful original-paper operating calibration"
+  ]
+}

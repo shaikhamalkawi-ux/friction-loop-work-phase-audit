@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-12-08",
+  "scope": "Targeted primary-source review, not exhaustive search of all calibration records",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Experimental dataset from a round robin test of contact parameters and hysteresis loops for nonlinear dynamic analysis",
+      "authors": "Fantetti, Botto, Schwingshackl, Zucca",
+      "year": 2024,
+      "doi": "10.1016/j.dib.2024.110374",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017272/",
+      "retrieval_refs": [
+        "turn809468721view0",
+        "turn623718124view3",
+        "turn623718124view5"
+      ],
+      "scope": "Primary data description; exact native sampling counts and provenance. Full page searched for filter and calibration, no matching statement located; not proof of absence elsewhere."
+    },
+    {
+      "id": "S2",
+      "title": "Guidelines to use input contact parameters for nonlinear dynamic analysis of jointed structures: Results of a round robin test",
+      "authors": "Fantetti, Botto, Zucca, Schwingshackl",
+      "year": 2024,
+      "doi": "10.1016/j.triboint.2023.109158",
+      "url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/4ae8d647-9971-4890-b1c3-04d39638d678/content",
+      "landing_page": "https://spiral.imperial.ac.uk/entities/publication/8261e79e-8629-40fd-b1cb-ee8608bc7469",
+      "retrieval_refs": [
+        "turn339038230view2",
+        "turn739847812view5"
+      ],
+      "scope": "Primary full24page article; section5.1 repeatability uncertainty ~25% Imperial/~60% PoliTO; does not establish deterministic total-stiffness cap. Text searches for filter/calibration/bandwidth gave no matching specification."
+    },
+    {
+      "id": "S3",
+      "title": "PXI-1042/1042Q User Manual",
+      "publisher": "National Instruments",
+      "url": "https://www.ni.com/docs/en-US/bundle/pxi-1042-1042q-seri/resource/371088a.pdf",
+      "retrieval_refs": [
+        "turn339038230view1",
+        "turn686133294search8"
+      ],
+      "scope": "Official primary manual page states device is a chassis. It cannot identify actual installed acquisition module or filter."
+    },
+    {
+      "id": "S4",
+      "title": "1051V force sensor official product listing",
+      "publisher": "HBK / Dytran",
+      "url": "https://cloud.hbkworld.com/en/products/transducers/vibration/force-transducers/1051v",
+      "retrieval_refs": [
+        "turn695082264search0"
+      ],
+      "scope": "Official indexed product table shows1051V3 nominal444.8N and11.2mV/N. Directopen unavailable; only officialsearchresult used. Neither nominalspec establishes actualarchivedsettings orphysicalforcecap."
+    },
+    {
+      "id": "S5",
+      "title": "JCGM GUM-6:2020 Guide to the expression of uncertainty in measurement \u2014 Part6: Developing and using measurement models",
+      "publisher": "BIPM / JCGM",
+      "doi": "10.59161/JCGMGUM-6-2020",
+      "url": "https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf",
+      "retrieval_refs": [
+        "turn739847812view0",
+        "turn686133294search24",
+        "turn686133294search28"
+      ],
+      "scope": "Primary measurement-model, calibration and adequacy guidance. No assertion that our numerical demonstration is GUMcompliant."
+    },
+    {
+      "id": "P1",
+      "title": "R76\u2013EP20 exact source and prior C1/C3 evidence report",
+      "scope": "Project premiseandpriorwork source; finitevectorclass,splineprecision,empiricalscenarioandcalibrationlimitations.",
+      "availability": "Private project reference, not redistributed here. Public finite-control derivation is self-contained."
+    },
+    {
+      "id": "P2",
+      "title": "R79 \u2014 Acquisition-filter energy envelope and information-matched recovery",
+      "scope": "Prior project derivation, conditional cyclicfilter bound, exactellipsoidcomparator andnegative study. No newly claimed worldpriority orphysicalvalidation.",
+      "availability": "Private project reference, not redistributed here. Public finite-control derivation is self-contained."
+    }
+  ]
+}
