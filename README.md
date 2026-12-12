@@ -1,5 +1,19 @@
 # Friction-loop numerical-work phase audit (56H2B)
 
+## Current EP26 reproducibility and practitioner materials (12 December 2026)
+
+Current author-review title: *Work and Shape Certification of Friction-Loop Records: Mesh-Induced Curvature Growth*. Scientific baseline R76–EP26; J9–J13 are proof-presentation and editorial/production revisions. This is a companion-code and derived-evidence release, not release of the manuscript or a journal submission.
+
+- [Current evidence and contribution index](reproducibility/ep26/README.md).
+- [Quantitative mesh/refinement and missing-coordinate checks](verification/ep26-math/README.md): exact synthetic controls from J9/J10 and scope of the specialized mathematical results.
+- [Stanford Phase 2 transfer — S28](external-validation/stanford-s28/README.md): 377 cycles, verified source identity and independent exact-work replay, 68.19% matched receipt-inclusive byte saving. Separate 50,000-pair research cap; existing public S20 limit remains 40,000.
+- [FrictionLab Easy U3 — local Excel/CSV intake](tools/frictionlab-u3/README.md): complete-record companion with two downloadable XLSX templates and documented tests. The existing GitHub Pages browser demonstration remains unchanged.
+- [N2-v2 conditional numerical issuer](research/n2-v2/README.md): separate research extension with an exact verifier and constructed examples; not a replacement for the manuscript or S20.
+- [EP23 strict primary replay code](reproducibility/ep23-table1/README.md): original computation and capsule replay; authorized input arrays are required for raw-source reproduction. Existing EP20 public arithmetic certificates remain available.
+- [EP20 matched codec comparison](benchmarks/ep20-codecs/README.md) remains unchanged.
+
+The new release contains only screened code, source identity metadata, author-derived results and synthetic examples. No raw third-party measurement arrays, private draft manuscripts, author declarations, or mixed private evidence packages are included. No blanket reuse license, worldwide-priority claim, independent human verification, physical calibration or full reviewer access is implied.
+
 ## Radius and mathematical-positioning committees (8 December 2026)
 
 [EP20-E2 research dossier](research/ep20-e2/README.md) provides independent-radius derivations, raw-work transfer bounds, exact registered controls, operating-evidence receipts, and a closest-result literature comparison. The exact radius controls give 0/18 five-percent decisions; the direct bounded-input comparator gives 1/18. Physical calibration remains open and worldwide mathematical priority is not asserted. A separate implementation cross-check and nine-file clean replay are included. These are derived research materials; the R76 empirical results and public application are unchanged.
@@ -18,7 +32,7 @@ The UCSD windows are numerically closed stored polygons, not guaranteed physical
 - [Matched codec study](benchmarks/ep20-codecs/README.md): 31 related processed PoliTO loops, 1,674 candidates and 155 selected outputs, with exact work, shape, native-prefix and extrema checks. Anchor-only and deterministic-extrema-repair codec wrappers are both reported. The repaired ZFP/SZ3 wrappers yield smaller files on this panel; no universal ranking is claimed. This exploratory extension does not replace R76 manuscript results.
 - [Independent calibration and laboratory protocol](protocols/independent-calibration/README.md): a concrete study specification and blank acquisition templates. It is not completed physical calibration or a new experiment.
 
-The current editorial title is *Certifying Recorded Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. Essential statements and evidence remain in the manuscript and supplement; this repository hosts executable materials. No third-party measurement arrays or private author-review documents are added here. The existing FrictionLab application is unchanged.
+At the EP20 release, the author-review title was *Certifying Recorded Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. Essential statements and evidence remain in the manuscript and supplement; this repository hosts executable materials. No third-party measurement arrays or private author-review documents are added here. The existing FrictionLab application is unchanged.
 
 ## EP11 companion (6 December 2026)
 
@@ -32,7 +46,7 @@ The current editorial title is *Certifying Recorded Friction-Loop Work and Shape
 
 [Open the HTML/JavaScript application in your browser](https://shaikhamalkawi-ux.github.io/friction-loop-work-phase-audit/) — no Python installation or sign-in is required. [Deployment record](https://github.com/shaikhamalkawi-ux/friction-loop-work-phase-audit/actions/runs/47635918397). Colab is an optional reproducibility route, not the primary interface. Earlier deployment-status notes in the immutable EP11 companion snapshot describe its initial release, before Pages was activated.
 
-The current author-review manuscript is titled *Certifying Recorded Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. [Public EP11 companion, code, examples and dataset links](ep11-demo/README.md) includes a small exact-rational demonstration and the selected complete-record archive toolkit. [Run the public Colab notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/friction-loop-work-phase-audit/blob/main/ep11-demo/friction_demo.ipynb) (sign in to execute). [Standalone browser app source](docs/index.html) can be downloaded and opened locally; GitHub Pages deployment succeeded on 6 December 2026. The demonstration is synthetic, not new experimental validation or a full empirical reproduction. The original historical V15–EP1 public phase-audit release follows below, preserved unchanged.
+The EP11-era author-review manuscript was titled *Certifying Recorded Friction-Loop Work and Shape: Optimal Recovery and Mesh-Induced Curvature Growth*. [Public EP11 companion, code, examples and dataset links](ep11-demo/README.md) includes a small exact-rational demonstration and the selected complete-record archive toolkit. [Run the public Colab notebook](https://colab.research.google.com/github/shaikhamalkawi-ux/friction-loop-work-phase-audit/blob/main/ep11-demo/friction_demo.ipynb) (sign in to execute). [Standalone browser app source](docs/index.html) can be downloaded and opened locally; GitHub Pages deployment succeeded on 6 December 2026. The demonstration is synthetic, not new experimental validation or a full empirical reproduction. The original historical V15–EP1 public phase-audit release follows below, preserved unchanged.
 
 Companion repository for the Lubricants Paper B study of numerical work estimated from sparsely retained force samples while recorded displacement remains available.
 

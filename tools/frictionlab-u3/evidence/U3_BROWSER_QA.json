@@ -1,0 +1,78 @@
+{
+  "mode": "Offline Chromium DOM + real Python loopback HTTP through explicit test adapter",
+  "checks": [
+    {
+      "test": "Excel download buttons visible",
+      "status": "PASS"
+    },
+    {
+      "test": "blank actual download matches supplied file",
+      "status": "PASS",
+      "filename": "FrictionLab_Blank_Template.xlsx"
+    },
+    {
+      "test": "example actual download matches supplied file",
+      "status": "PASS",
+      "filename": "FrictionLab_Training_Example_600.xlsx"
+    },
+    {
+      "test": "blank requires explicit context",
+      "status": "PASS"
+    },
+    {
+      "test": "blank upload refusal visible",
+      "status": "PASS"
+    },
+    {
+      "test": "example requires explicit context",
+      "status": "PASS"
+    },
+    {
+      "test": "preview shows XLSX and 600 rows",
+      "status": "PASS"
+    },
+    {
+      "test": "confirm required",
+      "status": "PASS"
+    },
+    {
+      "test": "600 to 4 decision visible",
+      "status": "PASS"
+    },
+    {
+      "test": "original workbook provenance disclosed",
+      "status": "PASS"
+    },
+    {
+      "test": "downloaded result has normalized input",
+      "status": "PASS"
+    },
+    {
+      "test": "downloaded result binds workbook hash",
+      "status": "PASS"
+    },
+    {
+      "test": "downloaded result includes exact receipt and 4 retained rows",
+      "status": "PASS"
+    },
+    {
+      "test": "downloaded result manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "built-in CSV example still works",
+      "status": "PASS"
+    },
+    {
+      "test": "mobile no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "test": "no page errors",
+      "status": "PASS",
+      "errors": []
+    }
+  ],
+  "count": 17,
+  "pass_count": 17
+}

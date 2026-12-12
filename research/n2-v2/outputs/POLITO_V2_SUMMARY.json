@@ -1,0 +1,11 @@
+{
+  "cases": 496,
+  "records": 31,
+  "v2_counts": {
+    "REJECT": 496
+  },
+  "historical_pass5": 0,
+  "historical_full": 384,
+  "resolved_label_mismatches": 0,
+  "scope": "Entire frozen PoliTO panel; original historical stored arrays, not a newly downloaded publisher dataset. No independent physical radius or independent trial-rate claim."
+}

@@ -1,0 +1,11 @@
+{
+  "parity": {
+    "strict_masks.csv": true,
+    "strict_panel_summary.csv": true,
+    "strict_group_deletions.csv": true,
+    "strict_table1_summary.json": true
+  },
+  "records": 281,
+  "masks": 18550,
+  "scope": "preserved native windows, not fresh source acquisition"
+}

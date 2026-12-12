@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "Synthetic algebraic controls; not physical measurements, proof of priority, or a substitute for human review",
+  "polygons": 6,
+  "exact_uniform_energy_controls": 60,
+  "exact_irregular_energy_and_bound_controls": 12,
+  "exact_periodic_inverse_entries": 546,
+  "numerical_phase_row_bound_controls": 120,
+  "max_endpoint_difference_at_m32": 5.551115123125783e-17,
+  "max_row_bound_ratio_for_eta_gt_1e-12": 0.2679491924311228,
+  "exact_seed_perturbation_expansion_controls": 60
+}

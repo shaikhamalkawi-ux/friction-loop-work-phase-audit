@@ -1,0 +1,182 @@
+[
+  {
+    "name": "training",
+    "status": "VERIFIED_REDUCED_COPY",
+    "demo": true,
+    "original_pairs": 600,
+    "retained_pairs": 4,
+    "full_archive_plus_receipt_bytes": 4000,
+    "selected_archive_plus_receipt_bytes": 1147,
+    "byte_saving_percent": 71.325,
+    "exact_original_work": [
+      "-373845373814507587873091849976895995",
+      "41538374868278621028243970633760768"
+    ],
+    "exact_reduced_polygon_work": [
+      "-9",
+      "1"
+    ],
+    "work_units": "N*mm",
+    "terminal_relative_error_percent": 3.6943185136543084e-16,
+    "conservative_terminal_bound_percent": 3.6943185136543084e-16,
+    "conservative_prefix_bound_percent": 1.7691840790721744e-14,
+    "displacement_range_error_percent": 8.289665250534503e-15,
+    "force_range_error_percent": 1.2789769243681804e-14,
+    "closure_diagnostics": {
+      "closing_abs_over_abs_closed_work_percent": 0.0,
+      "endpoint_f_gap_percent_of_range": 0.40000000000000036,
+      "endpoint_x_gap_percent_of_range": 0.0,
+      "endpoints_identical": false,
+      "exact_closing_edge_work": [
+        "0",
+        "1"
+      ]
+    },
+    "parsed_binary64_sha256": "7e5ed683ddd0d5d77ec44bd249af5cb18abd9377479888c650f84d772583c359",
+    "original_csv_sha256": "a6c44208daaf3519664bc36d4c5c470baa1c3d9a576bfe99eb47f488f79a6814"
+  },
+  {
+    "name": "small_full",
+    "status": "KEEP_FULL_VERIFIED_RECORD",
+    "demo": true,
+    "original_pairs": 4,
+    "retained_pairs": 4,
+    "full_archive_plus_receipt_bytes": 940,
+    "selected_archive_plus_receipt_bytes": 940,
+    "byte_saving_percent": 0.0,
+    "exact_original_work": [
+      "-9",
+      "1"
+    ],
+    "exact_reduced_polygon_work": [
+      "-9",
+      "1"
+    ],
+    "work_units": "N*mm",
+    "terminal_relative_error_percent": 0.0,
+    "conservative_terminal_bound_percent": 0.0,
+    "conservative_prefix_bound_percent": 0.0,
+    "displacement_range_error_percent": 0.0,
+    "force_range_error_percent": 0.0,
+    "closure_diagnostics": {
+      "closing_abs_over_abs_closed_work_percent": 0.0,
+      "endpoint_f_gap_percent_of_range": 60.0,
+      "endpoint_x_gap_percent_of_range": 0.0,
+      "endpoints_identical": false,
+      "exact_closing_edge_work": [
+        "0",
+        "1"
+      ]
+    },
+    "parsed_binary64_sha256": "57c725f15a94dfbbf0ef95f67b6eef8954a6e3d1e3896998aba582a5b6a1e513",
+    "original_csv_sha256": "b41e76cbe10adb6a336b1b10de6df4b1bf42137d04243c657f2e0c08704067f5"
+  },
+  {
+    "name": "custom_upload",
+    "status": "KEEP_FULL_VERIFIED_RECORD",
+    "demo": false,
+    "original_pairs": 4,
+    "retained_pairs": 4,
+    "full_archive_plus_receipt_bytes": 938,
+    "selected_archive_plus_receipt_bytes": 938,
+    "byte_saving_percent": 0.0,
+    "exact_original_work": [
+      "-9",
+      "1"
+    ],
+    "exact_reduced_polygon_work": [
+      "-9",
+      "1"
+    ],
+    "work_units": "N*mm",
+    "terminal_relative_error_percent": 0.0,
+    "conservative_terminal_bound_percent": 0.0,
+    "conservative_prefix_bound_percent": 0.0,
+    "displacement_range_error_percent": 0.0,
+    "force_range_error_percent": 0.0,
+    "closure_diagnostics": {
+      "closing_abs_over_abs_closed_work_percent": 0.0,
+      "endpoint_f_gap_percent_of_range": 60.0,
+      "endpoint_x_gap_percent_of_range": 0.0,
+      "endpoints_identical": false,
+      "exact_closing_edge_work": [
+        "0",
+        "1"
+      ]
+    },
+    "parsed_binary64_sha256": "57c725f15a94dfbbf0ef95f67b6eef8954a6e3d1e3896998aba582a5b6a1e513",
+    "original_csv_sha256": "b41e76cbe10adb6a336b1b10de6df4b1bf42137d04243c657f2e0c08704067f5"
+  },
+  {
+    "name": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002",
+    "status": "KEEP_FULL_VERIFIED_RECORD",
+    "demo": false,
+    "original_pairs": 218,
+    "retained_pairs": 218,
+    "full_archive_plus_receipt_bytes": 4427,
+    "selected_archive_plus_receipt_bytes": 4427,
+    "byte_saving_percent": 0.0,
+    "exact_original_work": [
+      "59600081010554481851248450455007373",
+      "332306998946228968225951765070086144"
+    ],
+    "exact_reduced_polygon_work": [
+      "59600081010554481851248450455007373",
+      "332306998946228968225951765070086144"
+    ],
+    "work_units": "kip*inch",
+    "terminal_relative_error_percent": 0.0,
+    "conservative_terminal_bound_percent": 0.0,
+    "conservative_prefix_bound_percent": 0.0,
+    "displacement_range_error_percent": 0.0,
+    "force_range_error_percent": 0.0,
+    "closure_diagnostics": {
+      "closing_abs_over_abs_closed_work_percent": 43.81051441569569,
+      "endpoint_f_gap_percent_of_range": 5.717375935312414,
+      "endpoint_x_gap_percent_of_range": 2.958041388003097,
+      "endpoints_identical": false,
+      "exact_closing_edge_work": [
+        "-796847597744606962388956392861",
+        "10141204801825835211973625643008"
+      ]
+    },
+    "parsed_binary64_sha256": "6b4e49806476d9bddecb004a28621311689c9ff1f5887f0693de9f4a9fdcbc3f",
+    "original_csv_sha256": "0801a78cc6d6f77a986030c09ca8d5610e070a00dc7c3da08d2d546ebfe52afc"
+  },
+  {
+    "name": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008",
+    "status": "VERIFIED_REDUCED_COPY",
+    "demo": false,
+    "original_pairs": 2668,
+    "retained_pairs": 17,
+    "full_archive_plus_receipt_bytes": 37815,
+    "selected_archive_plus_receipt_bytes": 1640,
+    "byte_saving_percent": 95.66309665476663,
+    "exact_original_work": [
+      "344443969026282014959207677574439341",
+      "1329227995784915872903807060280344576"
+    ],
+    "exact_reduced_polygon_work": [
+      "42711399684551417645371305561731733",
+      "166153499473114484112975882535043072"
+    ],
+    "work_units": "kip*inch",
+    "terminal_relative_error_percent": 0.7991928433679818,
+    "conservative_terminal_bound_percent": 0.7991928433679818,
+    "conservative_prefix_bound_percent": 0.8869345503435849,
+    "displacement_range_error_percent": 0.06577018982835396,
+    "force_range_error_percent": 1.5991786771263239,
+    "closure_diagnostics": {
+      "closing_abs_over_abs_closed_work_percent": 0.010823100154001253,
+      "endpoint_f_gap_percent_of_range": 1.0642235640862145,
+      "endpoint_x_gap_percent_of_range": 0.016726402817940765,
+      "endpoints_identical": false,
+      "exact_closing_edge_work": [
+        "-9101444272981337958625753791",
+        "324518553658426726783156020576256"
+      ]
+    },
+    "parsed_binary64_sha256": "52e847184f384e4f5c1748b97e8d269ccf1799b695ada1fde59dfdbb6c0697ef",
+    "original_csv_sha256": "191506cafe55cd367acf9f14c81d5f30d9167dcb3697da7d36ec2f111ca5b435"
+  }
+]

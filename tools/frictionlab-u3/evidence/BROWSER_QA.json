@@ -1,0 +1,284 @@
+{
+  "test_count": 66,
+  "pass_count": 66,
+  "checks": [
+    {
+      "test": "initial units blank",
+      "status": "PASS"
+    },
+    {
+      "test": "training preview shows closing edge",
+      "status": "PASS"
+    },
+    {
+      "test": "training ZIP integrity",
+      "status": "PASS"
+    },
+    {
+      "test": "training manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "training exact re-verification",
+      "status": "PASS"
+    },
+    {
+      "test": "training independent direct polygon work",
+      "status": "PASS"
+    },
+    {
+      "test": "training contract",
+      "status": "PASS"
+    },
+    {
+      "test": "training native counts",
+      "status": "PASS",
+      "original": 600,
+      "retained": 4
+    },
+    {
+      "test": "training plot present",
+      "status": "PASS"
+    },
+    {
+      "test": "training work values and in-page plot visible",
+      "status": "PASS"
+    },
+    {
+      "test": "small_full ZIP integrity",
+      "status": "PASS"
+    },
+    {
+      "test": "small_full manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "small_full exact re-verification",
+      "status": "PASS"
+    },
+    {
+      "test": "small_full independent direct polygon work",
+      "status": "PASS"
+    },
+    {
+      "test": "small_full contract",
+      "status": "PASS"
+    },
+    {
+      "test": "small_full native counts",
+      "status": "PASS",
+      "original": 4,
+      "retained": 4
+    },
+    {
+      "test": "small_full plot present",
+      "status": "PASS"
+    },
+    {
+      "test": "small_full work values and in-page plot visible",
+      "status": "PASS"
+    },
+    {
+      "test": "missing force refuses without archive",
+      "status": "PASS"
+    },
+    {
+      "test": "zero work refused",
+      "status": "PASS"
+    },
+    {
+      "test": "open-path warning before decision",
+      "status": "PASS"
+    },
+    {
+      "test": "user stop produces no archive",
+      "status": "PASS"
+    },
+    {
+      "test": "changed units invalidate preview",
+      "status": "PASS"
+    },
+    {
+      "test": "custom file resets units",
+      "status": "PASS"
+    },
+    {
+      "test": "missing units stop",
+      "status": "PASS"
+    },
+    {
+      "test": "custom_upload ZIP integrity",
+      "status": "PASS"
+    },
+    {
+      "test": "custom_upload manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "custom_upload exact re-verification",
+      "status": "PASS"
+    },
+    {
+      "test": "custom_upload independent direct polygon work",
+      "status": "PASS"
+    },
+    {
+      "test": "custom_upload contract",
+      "status": "PASS"
+    },
+    {
+      "test": "custom_upload native counts",
+      "status": "PASS",
+      "original": 4,
+      "retained": 4
+    },
+    {
+      "test": "custom_upload plot present",
+      "status": "PASS"
+    },
+    {
+      "test": "custom_upload work values and in-page plot visible",
+      "status": "PASS"
+    },
+    {
+      "test": "custom upload not synthetic",
+      "status": "PASS"
+    },
+    {
+      "test": "E1 SHA",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD provider SHA",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-BB-4x4x14-NHT-spec03-r001-002 source SHA",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-BB-4x4x14-NHT-spec03-r001-002 reference SHA",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 ZIP integrity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 exact re-verification",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 independent direct polygon work",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 contract",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 native counts",
+      "status": "PASS",
+      "original": 218,
+      "retained": 218
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 plot present",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-BB-4x4x14-NHT-spec03-r001-002 work values and in-page plot visible",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-BB-4x4x14-NHT-spec03-r001-002 browser uploaded reference identity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 source SHA",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 reference SHA",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 ZIP integrity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 manifest",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 exact re-verification",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 independent direct polygon work",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 contract",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 native counts",
+      "status": "PASS",
+      "original": 2668,
+      "retained": 17
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 plot present",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD_UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 work values and in-page plot visible",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 browser uploaded reference identity",
+      "status": "PASS"
+    },
+    {
+      "test": "API valid preview",
+      "status": "PASS"
+    },
+    {
+      "test": "API unconfirmed issue refused",
+      "status": "PASS"
+    },
+    {
+      "test": "API stale preview refused",
+      "status": "PASS"
+    },
+    {
+      "test": "API missing ticket refused",
+      "status": "PASS"
+    },
+    {
+      "test": "API missing token refused",
+      "status": "PASS"
+    },
+    {
+      "test": "mobile page no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "test": "offline browser has no remote requests",
+      "status": "PASS",
+      "requests": 0,
+      "adapter_calls": 22
+    },
+    {
+      "test": "no uncaught browser errors",
+      "status": "PASS",
+      "errors": []
+    }
+  ],
+  "scope": "Offline Chromium DOM tests with explicit simulated browser transport; real loopback HTTP API via Python adapter; no hosted deployment, production CSP test or human participants"
+}

@@ -1,0 +1,134 @@
+{
+  "tests": 26,
+  "passed": 26,
+  "rows": [
+    {
+      "test": "demo reduces 600 to 4",
+      "status": "PASS",
+      "retained": 4,
+      "saving_percent": 71.4321482223335
+    },
+    {
+      "test": "demo ZIP CRC and plot",
+      "status": "PASS"
+    },
+    {
+      "test": "manifest integrity",
+      "status": "PASS"
+    },
+    {
+      "test": "receipt reverified against supplied original",
+      "status": "PASS"
+    },
+    {
+      "test": "independent direct polygon work",
+      "status": "PASS"
+    },
+    {
+      "test": "all extended bounds and earliest extrema",
+      "status": "PASS"
+    },
+    {
+      "test": "retained CSV original native pairs",
+      "status": "PASS"
+    },
+    {
+      "test": "changed original refused",
+      "status": "PASS"
+    },
+    {
+      "test": "small record retains full without pretending saving",
+      "status": "PASS",
+      "retained": 4
+    },
+    {
+      "test": "missing stops without certificate",
+      "status": "PASS",
+      "reason": "CSV row 3: missing coordinate or force. This route requires a complete record; do not interpolate or guess missing measurements."
+    },
+    {
+      "test": "nonfinite stops without certificate",
+      "status": "PASS",
+      "reason": "CSV row 3: nonfinite number."
+    },
+    {
+      "test": "wrong header stops without certificate",
+      "status": "PASS",
+      "reason": "Use exactly two columns with header x,f. Export one complete loop in native acquisition order."
+    },
+    {
+      "test": "too few rows stops without certificate",
+      "status": "PASS",
+      "reason": "At least three native rows are required."
+    },
+    {
+      "test": "unconfirmed stops without certificate",
+      "status": "PASS",
+      "reason": "Confirm the original native row order and the numerical last-to-first closing edge."
+    },
+    {
+      "test": "zero signed work stops without certificate",
+      "status": "PASS",
+      "reason": "zero work or coordinate range: no relative-profile archive issued"
+    },
+    {
+      "test": "constant displacement stops without certificate",
+      "status": "PASS",
+      "reason": "zero work or coordinate range: no relative-profile archive issued"
+    },
+    {
+      "test": "undeclared units stops without certificate",
+      "status": "PASS",
+      "reason": "invalid context: f_unit"
+    },
+    {
+      "test": "extra column stops without certificate",
+      "status": "PASS",
+      "reason": "Use exactly two columns with header x,f. Export one complete loop in native acquisition order."
+    },
+    {
+      "test": "4000-row long branch verifies",
+      "status": "PASS",
+      "retained": 17,
+      "saving_percent": 92.80270529450361
+    },
+    {
+      "test": "UCSD archived provider ZIP identity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-BB-4x4x14-NHT-spec03-r001-002 source identity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-BB-4x4x14-NHT-spec03-r001-002 reference identity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-BB-4x4x14-NHT-spec03-r001-002 wrapper agrees with historical native selection count",
+      "status": "PASS",
+      "original": 218,
+      "retained": 218,
+      "saving_percent": 0.0,
+      "historical_retained": 218,
+      "note": "wrapper context and CSV identity differ; byte sizes are not historical byte parity"
+    },
+    {
+      "test": "UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 source identity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 reference identity",
+      "status": "PASS"
+    },
+    {
+      "test": "UCSD-GP-5x5x38-NHT-GP-NHT06-r007-008 wrapper agrees with historical native selection count",
+      "status": "PASS",
+      "original": 2668,
+      "retained": 17,
+      "saving_percent": 95.66309665476663,
+      "historical_retained": 17,
+      "note": "wrapper context and CSV identity differ; byte sizes are not historical byte parity"
+    }
+  ]
+}

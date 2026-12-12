@@ -31,3 +31,8 @@ For scientific analysis, extract the source-scoped ZIP of interest. The archives
 - No permanent DOI is assigned by this repository upload alone.
 
 **Manuscript linkage:** The V16 GitHub-link update of the Lubricants Paper B manuscript references this URL separately from the historical Hannover-specific GitHub repository. Its science tables, equations, and numeric claims remain on the locked V15-EP1 baseline.
+
+
+## EP26 companion additions (12 December 2026)
+
+See [current evidence index](reproducibility/ep26/README.md), with per-directory SHA-256 manifests. Earlier release archives above remain unchanged. The historical 89-file count describes the four original ZIPs, not the full present repository.

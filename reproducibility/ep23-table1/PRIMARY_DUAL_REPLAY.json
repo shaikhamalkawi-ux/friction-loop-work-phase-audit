@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "historical_volume_count": 16,
+  "historical_volume_bytes": 487411645,
+  "records": 281,
+  "masks": 18550,
+  "classifications": 55650,
+  "panels": 8,
+  "group_deletions": 130,
+  "files": [
+    {
+      "file": "strict_masks.csv",
+      "bytes": 63190892,
+      "reference_sha256": "9b3108412953388c1f89ebad7fd2058ce24e66ae4462d8169eff6efed3f635f6",
+      "fresh_historical_sha256": "9b3108412953388c1f89ebad7fd2058ce24e66ae4462d8169eff6efed3f635f6",
+      "capsule_sha256": "9b3108412953388c1f89ebad7fd2058ce24e66ae4462d8169eff6efed3f635f6",
+      "byte_identical": true
+    },
+    {
+      "file": "strict_panel_summary.csv",
+      "bytes": 6738,
+      "reference_sha256": "006c33a6c21022aeadfce779fdd22fdeedc4f94bbfaddf0739b3d5218bbaf570",
+      "fresh_historical_sha256": "006c33a6c21022aeadfce779fdd22fdeedc4f94bbfaddf0739b3d5218bbaf570",
+      "capsule_sha256": "006c33a6c21022aeadfce779fdd22fdeedc4f94bbfaddf0739b3d5218bbaf570",
+      "byte_identical": true
+    },
+    {
+      "file": "strict_group_deletions.csv",
+      "bytes": 105515,
+      "reference_sha256": "5a61db8c70417cf20311f060d48f34f7d7796a5309c45dc754928f03358c929c",
+      "fresh_historical_sha256": "5a61db8c70417cf20311f060d48f34f7d7796a5309c45dc754928f03358c929c",
+      "capsule_sha256": "5a61db8c70417cf20311f060d48f34f7d7796a5309c45dc754928f03358c929c",
+      "byte_identical": true
+    },
+    {
+      "file": "strict_table1_summary.json",
+      "bytes": 611,
+      "reference_sha256": "1ffb8f7b0451173366ca278127840f377be13d19685fed7b8af6f47559016e2c",
+      "fresh_historical_sha256": "1ffb8f7b0451173366ca278127840f377be13d19685fed7b8af6f47559016e2c",
+      "capsule_sha256": "1ffb8f7b0451173366ca278127840f377be13d19685fed7b8af6f47559016e2c",
+      "byte_identical": true
+    }
+  ],
+  "full_replay_exit": 0,
+  "capsule_replay_exit": 0,
+  "scope": "strict Table 1 primary audit; historical stored measurements not newly acquired publisher data; no other empirical audit claimed"
+}

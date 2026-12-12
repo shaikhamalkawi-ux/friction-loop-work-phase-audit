@@ -1,0 +1,162 @@
+{
+  "checks": [
+    {
+      "name": "Engine SHA lock",
+      "status": "PASS"
+    },
+    {
+      "name": "Sample workbook equals frozen CSV bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Parsed binary64 identity",
+      "status": "PASS"
+    },
+    {
+      "name": "Blank workbook stops",
+      "status": "PASS",
+      "reason": "At least three native rows are required; fill the blank template first."
+    },
+    {
+      "name": "Bad ZIP stops",
+      "status": "PASS",
+      "reason": "Invalid or unsupported XLSX file."
+    },
+    {
+      "name": "Formula rejected",
+      "status": "PASS",
+      "reason": "A2: formulas are not accepted; paste values only."
+    },
+    {
+      "name": "Missing coordinate rejected",
+      "status": "PASS",
+      "reason": "Row 2: missing displacement or force. Do not fill missing measurements."
+    },
+    {
+      "name": "Hidden row rejected",
+      "status": "PASS",
+      "reason": "Row 2 is hidden; unhide all data rows."
+    },
+    {
+      "name": "Hidden x column rejected",
+      "status": "PASS",
+      "reason": "Unhide the x and f columns."
+    },
+    {
+      "name": "Merged data rejected",
+      "status": "PASS",
+      "reason": "Do not merge cells on Data."
+    },
+    {
+      "name": "Internal empty row rejected",
+      "status": "PASS",
+      "reason": "Blank row inside the record; preserve contiguous native order."
+    },
+    {
+      "name": "Wrong header rejected",
+      "status": "PASS",
+      "reason": "Data!A1:B1 must be exactly x,f."
+    },
+    {
+      "name": "Extra column rejected",
+      "status": "PASS",
+      "reason": "C2: use only x and f in Data."
+    },
+    {
+      "name": "NaN text rejected",
+      "status": "PASS",
+      "reason": "Row 2: expected a finite decimal number (use a decimal point)."
+    },
+    {
+      "name": "Comma decimal rejected",
+      "status": "PASS",
+      "reason": "Row 2: expected a finite decimal number (use a decimal point)."
+    },
+    {
+      "name": "Date typed value rejected",
+      "status": "PASS",
+      "reason": "A2: expected decimal numbers or decimal text (no dates, booleans or errors)."
+    },
+    {
+      "name": "Boolean rejected",
+      "status": "PASS",
+      "reason": "A2: expected decimal numbers or decimal text (no dates, booleans or errors)."
+    },
+    {
+      "name": "Hidden Data sheet rejected",
+      "status": "PASS",
+      "reason": "The Data sheet must be visible."
+    },
+    {
+      "name": "Wrong sheet name rejected",
+      "status": "PASS",
+      "reason": "Use one worksheet named Data (download the template)."
+    },
+    {
+      "name": "Numeric XML cell variant reads same stored decimal values",
+      "status": "PASS"
+    },
+    {
+      "name": "Inline text reads same values",
+      "status": "PASS"
+    },
+    {
+      "name": "Preview exact work parity",
+      "status": "PASS"
+    },
+    {
+      "name": "Sample synthetic flag",
+      "status": "PASS"
+    },
+    {
+      "name": "Selection and report exact parity",
+      "status": "PASS",
+      "original": 600,
+      "retained": 4,
+      "saving_percent": 71.325
+    },
+    {
+      "name": "S20 archive identical",
+      "status": "PASS"
+    },
+    {
+      "name": "S20 unsigned receipt identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Native selected rows identical",
+      "status": "PASS"
+    },
+    {
+      "name": "Normalized input retained",
+      "status": "PASS"
+    },
+    {
+      "name": "Workbook and canonical CSV hash provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "Updated package manifest and CRC",
+      "status": "PASS"
+    },
+    {
+      "name": "Independent archive verifier accepts Excel-derived result",
+      "status": "PASS"
+    },
+    {
+      "name": "Preview binds source format and bytes",
+      "status": "PASS"
+    },
+    {
+      "name": "Edited workbook stale preview rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Changed workbook not marked synthetic",
+      "status": "PASS"
+    }
+  ],
+  "count": 34,
+  "pass_count": 34,
+  "scope": "Constructed intake controls and exact same synthetic data replay; no human or physical validation."
+}

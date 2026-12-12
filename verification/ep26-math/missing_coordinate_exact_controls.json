@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "exact_rank_two_missing_coordinate_checks": 1256,
+  "rank_loss_zero_diagonal_boundary_cases": 24,
+  "examples": [
+    {
+      "x": [
+        0,
+        0,
+        1
+      ],
+      "missing": 2,
+      "A_jj": "0"
+    },
+    {
+      "x": [
+        0,
+        1,
+        0
+      ],
+      "missing": 1,
+      "A_jj": "0"
+    },
+    {
+      "x": [
+        0,
+        1,
+        1
+      ],
+      "missing": 0,
+      "A_jj": "0"
+    }
+  ],
+  "zero_work_nonaffine_counterexample": {
+    "x": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "f": [
+      0,
+      1,
+      4,
+      1
+    ],
+    "W": "0",
+    "C": "256"
+  },
+  "scope": "Exhaustive over binary displacements for L=3,4,5 and every proper rank-two seed; no new empirical or priority result."
+}

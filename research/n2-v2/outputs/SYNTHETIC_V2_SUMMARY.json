@@ -1,0 +1,35 @@
+{
+  "synthetic_cases": 1512,
+  "base_geometries": 18,
+  "dyadic_scale_pairs": 7,
+  "v1_counts": {
+    "REJECT": 612,
+    "HOLD": 720,
+    "ACCEPT": 180
+  },
+  "v2_counts": {
+    "REJECT": 756,
+    "HOLD": 504,
+    "ACCEPT": 252
+  },
+  "transition_counts": {
+    "ACCEPT->ACCEPT": 180,
+    "HOLD->ACCEPT": 72,
+    "HOLD->HOLD": 504,
+    "HOLD->REJECT": 144,
+    "REJECT->REJECT": 612
+  },
+  "false_resolved_decisions_v1": 0,
+  "false_resolved_decisions_v2": 0,
+  "oracle_counts": {
+    "EMPTY": 252,
+    "PASS": 756,
+    "NO_RELATIVE_PASS": 504
+  },
+  "integer_convolution_crosschecks": 27,
+  "sqrt_enclosure_checks": 54,
+  "receipt_tamper_rejections": 26,
+  "malformed_input_holds": 16,
+  "invalid_json_rejections": 4,
+  "scope": "Constructed exact native-precision oracle; not an empirical performance or physical calibration test."
+}

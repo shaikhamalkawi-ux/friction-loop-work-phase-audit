@@ -1,0 +1,10 @@
+{
+  "register_sha256": "aeb0d573a01ba3da8c0066e79491eef92248fbbc33725e8fd6de18913b84b99e",
+  "expected_sha256": {
+    "strict_masks.csv": "9b3108412953388c1f89ebad7fd2058ce24e66ae4462d8169eff6efed3f635f6",
+    "strict_panel_summary.csv": "006c33a6c21022aeadfce779fdd22fdeedc4f94bbfaddf0739b3d5218bbaf570",
+    "strict_group_deletions.csv": "5a61db8c70417cf20311f060d48f34f7d7796a5309c45dc754928f03358c929c",
+    "strict_table1_summary.json": "1ffb8f7b0451173366ca278127840f377be13d19685fed7b8af6f47559016e2c"
+  },
+  "scope": "Private admitted binary64 native windows from hash-verified historical originals; no claim of fresh provider-byte match."
+}

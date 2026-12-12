@@ -1,0 +1,35 @@
+{
+  "records": 281,
+  "cases": 562,
+  "selection": "minimum frozen mask_id for each record and each q in {32,128}, independent of outcomes",
+  "supported_cases": 454,
+  "unsupported_cases": 108,
+  "decisions": {
+    "REJECT": 351,
+    "ACCEPT": 103,
+    "HOLD": 108
+  },
+  "supported_decisions": {
+    "REJECT": 351,
+    "ACCEPT": 103
+  },
+  "accepted_with_full_compatibility": 12,
+  "resolved_mismatches": 0,
+  "by_panel": {
+    "EUCENTRE PP": {
+      "HOLD": 54
+    },
+    "EUCENTRE RR": {
+      "HOLD": 54
+    },
+    "Hannover": {
+      "REJECT": 313,
+      "ACCEPT": 87
+    },
+    "Imperial late": {
+      "REJECT": 38,
+      "ACCEPT": 16
+    }
+  },
+  "scope": "Historical, nonindependent conditional controls at locked seed-derived radii. Does not establish prospective calibration or that rejected models describe physical forces."
+}

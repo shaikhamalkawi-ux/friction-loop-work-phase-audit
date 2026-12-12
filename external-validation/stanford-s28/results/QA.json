@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "source_csvs": 208,
+  "source_rows": 2382852,
+  "registered_cycles": 509,
+  "segmentation_exclusions": 1,
+  "phase2_cycles": 377,
+  "phase2_source_files": 57,
+  "phase2_groups": 54,
+  "source_array_and_exact_work_matches": 377,
+  "unchanged_e7_rows": 366,
+  "new_e8_rows": 11,
+  "matched_summary_fields": 65,
+  "manifests": {
+    "H2A": 30,
+    "E7": 16,
+    "E8": 22
+  },
+  "min_native_pairs": 136,
+  "max_native_pairs": 45140,
+  "group_saving_range": [
+    32.034404992919704,
+    87.47307434064415
+  ],
+  "group_saving_median": 57.918881035643544,
+  "closing_edge_pct_median": 0.0337760224285186,
+  "closing_edge_pct_max": 0.8030249174067361,
+  "scope": "Independent dyadic work and ledger reaggregation. Exact archive admissions and proposal search are the E7/E8 verified results, not rerun here."
+}

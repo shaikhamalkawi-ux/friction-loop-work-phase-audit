@@ -1,0 +1,13 @@
+tool,n,accepted
+original,2,False
+research,2,False
+original,3,True
+research,3,True
+original,40000,True
+research,40000,True
+original,40001,False
+research,40001,True
+original,50000,False
+research,50000,True
+original,50001,False
+research,50001,False
