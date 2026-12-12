@@ -10,6 +10,7 @@ Current author-review title: *Work and Shape Certification of Friction-Loop Reco
 - [FrictionLab Easy U3 — local Excel/CSV intake](tools/frictionlab-u3/README.md): complete-record companion with two downloadable XLSX templates and documented tests. The existing GitHub Pages browser demonstration remains unchanged.
 - [N2-v2 conditional numerical issuer](research/n2-v2/README.md): separate research extension with an exact verifier and constructed examples; not a replacement for the manuscript or S20.
 - [EP23 strict primary replay code](reproducibility/ep23-table1/README.md): original computation and capsule replay; authorized input arrays are required for raw-source reproduction. Existing EP20 public arithmetic certificates remain available.
+- [Supplementary S1–S28 evidence index and replay code](reproducibility/supplementary-replay/README.md): 40 inspected source programs, archived scoped summary checks, and section-level evidence map. Authorized original inputs remain necessary for full historical replays.
 - [EP20 matched codec comparison](benchmarks/ep20-codecs/README.md) remains unchanged.
 
 The new release contains only screened code, source identity metadata, author-derived results and synthetic examples. No raw third-party measurement arrays, private draft manuscripts, author declarations, or mixed private evidence packages are included. No blanket reuse license, worldwide-priority claim, independent human verification, physical calibration or full reviewer access is implied.
