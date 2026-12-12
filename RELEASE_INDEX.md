@@ -36,3 +36,8 @@ For scientific analysis, extract the source-scoped ZIP of interest. The archives
 ## EP26 companion additions (12 December 2026)
 
 See [current evidence index](reproducibility/ep26/README.md), with per-directory SHA-256 manifests. Earlier release archives above remain unchanged. The historical 89-file count describes the four original ZIPs, not the full present repository.
+
+
+## Standalone U4 browser companion (12 December 2026)
+
+[Application HTML](docs/index.html), [source and QA](verification/browser-app-u4/README.md), [blank XLSX](docs/templates/FrictionLab_Blank_Template.xlsx), and [synthetic training XLSX](docs/templates/FrictionLab_Training_Example_600.xlsx). Previous App 2.0 is preserved as `docs/legacy-v2.html`. All earlier scientific archives are unchanged.
