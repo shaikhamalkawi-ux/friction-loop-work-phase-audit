@@ -2,6 +2,8 @@
 
 ## FrictionLab Standalone U4 — English, offline Excel/CSV and EP26 mathematics
 
+**Title refresh (13 December 2026):** The current application displays the exact manuscript title in the page heading and browser tab, without personal author names. Calculation scripts and embedded Excel templates are unchanged. [Current source and verification](verification/browser-app-u4/TitleRefresh_README.md). The original U4 is retained at the preceding commit.
+
 [Open the current browser application](https://shaikhamalkawi-ux.github.io/friction-loop-work-phase-audit/) · [Download the single HTML source](docs/index.html) · [Blank Excel template](docs/templates/FrictionLab_Blank_Template.xlsx) · [600-pair synthetic Excel example](docs/templates/FrictionLab_Training_Example_600.xlsx).
 
 The new default complete-record route performs local XLSX/CSV intake, exact binary64 extended-contract verification, matched browser frame-plus-receipt size comparison, full retention when necessary, and local exports/re-verification. The preserved small sparse solver, new shifted-grid phase lab, missing-coordinate and shape-necessity examples, and EP26 evidence are accessible from the tabs. The app and Excel instructions are English only. No server, external JavaScript, or data upload is required; current Chrome/Edge with local HTML permitted is recommended.
