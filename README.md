@@ -97,4 +97,6 @@ This public GitHub location does **not** itself grant a blanket software or data
 
 **Citation:** Refer to the published paper once its final bibliographic metadata exist. Until then, use the full study title and repository URL; no permanent DOI is claimed.
 
+## Separate-grid work integration — Supplement S29
 
+[Ghassan Malkawi / Stuttgart S29 reproducibility](external-validation/stuttgart-s29/README.md) provides the executable one-record replay, source checksum lock, expected numerical results, independent cell-integration verifier and figure generator. The original MAT data remain with the provider; further unchecked archival members are excluded. See the [scope and access conditions](external-validation/stuttgart-s29/README.md#scope-and-access).

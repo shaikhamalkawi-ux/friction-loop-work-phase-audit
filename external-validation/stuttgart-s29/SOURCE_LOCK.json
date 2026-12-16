@@ -1,0 +1,13 @@
+{
+  "dataset_doi": "10.18419/DARUS-3003",
+  "dataset_version": 1,
+  "license": "CC BY 4.0",
+  "provider_file_id": 135497,
+  "filename": "F_mot_sine_F200_0_1Hz.mat",
+  "bytes": 2509232,
+  "archived_publisher_md5": "85167523b5027e46abf4a72cf5a5cf38",
+  "local_sha256": "9d0924d0f74e03a152e76acbb0677301472a88011ef27decfb2efa8d10034e06",
+  "provider_access": "https://doi.org/10.18419/DARUS-3003",
+  "file_access": "https://darus.uni-stuttgart.de/api/access/datafile/135497",
+  "status": "archived publisher checksum matched; fresh provider download not independently verified"
+}

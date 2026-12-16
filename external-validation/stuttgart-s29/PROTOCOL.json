@@ -1,0 +1,28 @@
+{
+  "scope": "Supplement S29 checksum-matched recorded-channel example only; all complete force cells within position support; no extrapolation or artificial closure.",
+  "expected_sizes": {
+    "F_mot_sine_F200_0_1Hz.mat": 2509232
+  },
+  "publisher_md5_sample": {
+    "F_mot_sine_F200_0_1Hz.mat": "85167523b5027e46abf4a72cf5a5cf38"
+  },
+  "channels": [
+    "F_nut_sum",
+    "x_meas_table"
+  ],
+  "comparison": [
+    "coarse endpoint trapezoid",
+    "direct merged union trapezoid",
+    "streamed area correction",
+    "fixed-grid global hat coefficients (strong repeated-query comparator)"
+  ],
+  "tolerance": "abs discrepancy <= 1e-10*max(1,sum absolute merged cell work), numerical check only; controls exact rational",
+  "denominators": [
+    "absolute signed merged integral if > 1e-12 * max(1,sum abs cell work)",
+    "sum abs merged cell work if > 0"
+  ],
+  "storage": "gzip-6 deterministic binary frames, header includes units, count, schema, source hash; raw positions/time plus fixed force t and F; area moments and optional B include force t and F and endpoint x; global weights include t,F; one scalar comparator only fixed total work; no shape preservation",
+  "repeated_queries": "deterministic transformed force vectors on fixed grid, 8 queries: f, -f, constant, linear time, alternating, sin, affine scaling/offset, linear combination; not new measured forces",
+  "raw_policy": "Original data obtained separately from the provider; not redistributed.",
+  "record_disposition": "One example matched the archived publisher member MD5; no fresh provider download or admission of further records."
+}
